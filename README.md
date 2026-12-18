@@ -16,6 +16,10 @@ PS/LDPE polymer blend and a Nb₃Sn superconducting wire. CLEAR checks the data,
 contrast, anchors SEM heights to AFM, and recommends the next measurement. Each step is a tested Python component, and
 Claude can drive them in plain language, asking before every AFM tile.
 
+**Walkthrough.** A 90-second annotated screen recording of the app on brass, from checking and linking the channels to
+the planner's decision to stop: [media/clear_walkthrough.mp4](media/clear_walkthrough.mp4). To run the app yourself,
+see [Usage](#usage) (`make app`).
+
 ## Results on the challenge tasks
 
 | Part of the brief | What CLEAR delivers | Result on the challenge data | Baseline | Notebook |
@@ -139,6 +143,7 @@ results/                every number in the README, notebooks and reports, as JS
 figures/                Figures 1–8 (PNG and PDF)
 data/                   processed arrays; raw data go here (see data/README.md)
 tests/                  unit tests and a headless test of every app page
+media/                  an annotated walkthrough of the app (MP4)
 ```
 
 ## Citation
