@@ -1,0 +1,717 @@
+{
+ "protocol": "(fixed before the first run, Dec 17, 2026):\n- Universe and target as in benchmarks/beps.py: 2500 candidates (2 x 2 pixel blocks), eight cheap image features, the\n  hidden hysteresis-loop area; the task is to find the true top 25.\n- Every arm starts from the planner's four space-filling measurements (seeds 0-4, the starts of benchmarks/beps.py)\n  and then measures 96 more in 12 rounds of 8, so every arm makes the same decisions at the same times.\n- Arms:\n  1. the planner alone, in the same rounds: refitted each round, it measures its 8 highest acquisition values;\n  2. Claude alone: the table of every candidate's position and features, then each round the values measured so far;\n  3. Claude with the planner: as arm 2, plus each round the planner's 24 best candidates with predicted value,\n     68% interval and probability of beating the current 25th best, and the 8 it would measure.\n  The sequential planner of benchmarks/beps.py (one candidate per step) is quoted for reference.\n- Claude Opus 5.5 and Sonnet 5.5, adaptive thinking at high effort, frozen prompts, no tools. Each answer must list\n  8 unmeasured candidate ids; invalid or repeated ids are replaced by random unmeasured candidates and counted.\n- Metrics per seed: the fraction of the true top 25 found after 100 measurements and the value ratio (as in beps.py);\n  invalid picks; the share of arm 3's picks taken from the planner's 8; tokens, list-price cost and wall time.\n- Added after the first run, because the arms did not come out in the expected order: seeds 5-9 (same protocol),\n  pooled with seeds 0-4 by --pool; the registered five-seed summary is kept alongside the ten-seed one.\n- No gate. Arm 3 matching arm 1 and both beating arm 2 supports \"the mathematics decides, the language model\n  orchestrates\"; any other ordering is reported as found.",
+ "sequential_planner_recall_at_100": 0.924,
+ "summary": [
+  {
+   "arm": "claude_alone",
+   "model": "claude-opus-5-5",
+   "runs": 10,
+   "recall_mean": 0.9719999999999999,
+   "recall_ci95": [
+    0.9559999999999998,
+    0.9879999999999999
+   ],
+   "value_mean": 0.9993119758967683,
+   "invalid_picks": 0,
+   "share_from_planner": null,
+   "cost_usd": 6.611756,
+   "seconds_median": 67.26397800445557
+  },
+  {
+   "arm": "claude_alone",
+   "model": "claude-sonnet-5-5",
+   "runs": 10,
+   "recall_mean": 0.8400000000000001,
+   "recall_ci95": [
+    0.6479999999999999,
+    0.952
+   ],
+   "value_mean": 0.9645102520846083,
+   "invalid_picks": 2,
+   "share_from_planner": null,
+   "cost_usd": 3.6775519999999995,
+   "seconds_median": 82.45339691638947
+  },
+  {
+   "arm": "claude_with_planner",
+   "model": "claude-opus-5-5",
+   "runs": 10,
+   "recall_mean": 0.884,
+   "recall_ci95": [
+    0.808,
+    0.932
+   ],
+   "value_mean": 0.9916099231728653,
+   "invalid_picks": 0,
+   "share_from_planner": 0.4520833333333333,
+   "cost_usd": 8.476372,
+   "seconds_median": 66.59005153179169
+  },
+  {
+   "arm": "claude_with_planner",
+   "model": "claude-sonnet-5-5",
+   "runs": 10,
+   "recall_mean": 0.9400000000000002,
+   "recall_ci95": [
+    0.9040000000000001,
+    0.9719999999999999
+   ],
+   "value_mean": 0.9978688388559288,
+   "invalid_picks": 0,
+   "share_from_planner": 0.46875,
+   "cost_usd": 4.279612,
+   "seconds_median": 63.411134481430054
+  },
+  {
+   "arm": "planner",
+   "model": "none",
+   "runs": 10,
+   "recall_mean": 0.9120000000000001,
+   "recall_ci95": [
+    0.792,
+    0.984
+   ],
+   "value_mean": 0.985592889715645,
+   "invalid_picks": 0,
+   "share_from_planner": null,
+   "cost_usd": 0.0,
+   "seconds_median": 0.0
+  }
+ ],
+ "runs": [
+  {
+   "arm": "claude_alone",
+   "model": "claude-opus-5-5",
+   "seed": 0,
+   "recall": 1.0,
+   "value": 1.0000000000000002,
+   "invalid_picks": 0,
+   "share_from_planner": NaN,
+   "cost_usd": 0.6584791999999999,
+   "seconds": 63.5223069190979
+  },
+  {
+   "arm": "claude_alone",
+   "model": "claude-opus-5-5",
+   "seed": 1,
+   "recall": 1.0,
+   "value": 1.0000000000000002,
+   "invalid_picks": 0,
+   "share_from_planner": NaN,
+   "cost_usd": 0.6855112,
+   "seconds": 78.79713892936707
+  },
+  {
+   "arm": "claude_alone",
+   "model": "claude-opus-5-5",
+   "seed": 2,
+   "recall": 0.96,
+   "value": 0.998661491764563,
+   "invalid_picks": 0,
+   "share_from_planner": NaN,
+   "cost_usd": 0.6635392,
+   "seconds": 65.85895800590515
+  },
+  {
+   "arm": "claude_alone",
+   "model": "claude-opus-5-5",
+   "seed": 3,
+   "recall": 1.0,
+   "value": 1.0000000000000002,
+   "invalid_picks": 0,
+   "share_from_planner": NaN,
+   "cost_usd": 0.6483312,
+   "seconds": 58.23674297332764
+  },
+  {
+   "arm": "claude_alone",
+   "model": "claude-opus-5-5",
+   "seed": 4,
+   "recall": 0.96,
+   "value": 0.9999623872830147,
+   "invalid_picks": 0,
+   "share_from_planner": NaN,
+   "cost_usd": 0.6519512,
+   "seconds": 74.89440083503723
+  },
+  {
+   "arm": "claude_alone",
+   "model": "claude-sonnet-5-5",
+   "seed": 0,
+   "recall": 0.96,
+   "value": 0.9999623872830147,
+   "invalid_picks": 0,
+   "share_from_planner": NaN,
+   "cost_usd": 0.33532959999999995,
+   "seconds": 67.59645986557007
+  },
+  {
+   "arm": "claude_alone",
+   "model": "claude-sonnet-5-5",
+   "seed": 1,
+   "recall": 0.96,
+   "value": 0.998661491764563,
+   "invalid_picks": 2,
+   "share_from_planner": NaN,
+   "cost_usd": 0.3570736,
+   "seconds": 73.8342010974884
+  },
+  {
+   "arm": "claude_alone",
+   "model": "claude-sonnet-5-5",
+   "seed": 2,
+   "recall": 0.96,
+   "value": 0.998661491764563,
+   "invalid_picks": 0,
+   "share_from_planner": NaN,
+   "cost_usd": 0.3682196,
+   "seconds": 82.2739188671112
+  },
+  {
+   "arm": "claude_alone",
+   "model": "claude-sonnet-5-5",
+   "seed": 3,
+   "recall": 0.0,
+   "value": 0.656880622739746,
+   "invalid_picks": 0,
+   "share_from_planner": NaN,
+   "cost_usd": 0.3639396,
+   "seconds": 62.885658979415894
+  },
+  {
+   "arm": "claude_alone",
+   "model": "claude-sonnet-5-5",
+   "seed": 4,
+   "recall": 0.92,
+   "value": 0.9985114046264155,
+   "invalid_picks": 0,
+   "share_from_planner": NaN,
+   "cost_usd": 0.4081436,
+   "seconds": 108.47500801086426
+  },
+  {
+   "arm": "claude_with_planner",
+   "model": "claude-opus-5-5",
+   "seed": 0,
+   "recall": 0.92,
+   "value": 0.9985114046264155,
+   "invalid_picks": 0,
+   "share_from_planner": 0.3645833333333333,
+   "cost_usd": 0.8221151999999999,
+   "seconds": 65.32189393043518
+  },
+  {
+   "arm": "claude_with_planner",
+   "model": "claude-opus-5-5",
+   "seed": 1,
+   "recall": 0.92,
+   "value": 0.9985114046264155,
+   "invalid_picks": 0,
+   "share_from_planner": 0.4270833333333333,
+   "cost_usd": 0.9223511999999999,
+   "seconds": 89.5871639251709
+  },
+  {
+   "arm": "claude_with_planner",
+   "model": "claude-opus-5-5",
+   "seed": 2,
+   "recall": 0.96,
+   "value": 0.998661491764563,
+   "invalid_picks": 0,
+   "share_from_planner": 0.34375,
+   "cost_usd": 0.8637912,
+   "seconds": 64.04588580131531
+  },
+  {
+   "arm": "claude_with_planner",
+   "model": "claude-opus-5-5",
+   "seed": 3,
+   "recall": 0.56,
+   "value": 0.9392045327977692,
+   "invalid_picks": 0,
+   "share_from_planner": 0.6458333333333334,
+   "cost_usd": 0.7601232,
+   "seconds": 41.69459581375122
+  },
+  {
+   "arm": "claude_with_planner",
+   "model": "claude-opus-5-5",
+   "seed": 4,
+   "recall": 0.92,
+   "value": 0.9985114046264155,
+   "invalid_picks": 0,
+   "share_from_planner": 0.4166666666666667,
+   "cost_usd": 0.8463752,
+   "seconds": 61.93219590187073
+  },
+  {
+   "arm": "claude_with_planner",
+   "model": "claude-sonnet-5-5",
+   "seed": 0,
+   "recall": 0.92,
+   "value": 0.9985114046264155,
+   "invalid_picks": 0,
+   "share_from_planner": 0.3229166666666667,
+   "cost_usd": 0.4603676,
+   "seconds": 78.12279772758484
+  },
+  {
+   "arm": "claude_with_planner",
+   "model": "claude-sonnet-5-5",
+   "seed": 1,
+   "recall": 0.92,
+   "value": 0.9985114046264155,
+   "invalid_picks": 0,
+   "share_from_planner": 0.40625,
+   "cost_usd": 0.4574156,
+   "seconds": 93.25054693222046
+  },
+  {
+   "arm": "claude_with_planner",
+   "model": "claude-sonnet-5-5",
+   "seed": 2,
+   "recall": 0.96,
+   "value": 0.998661491764563,
+   "invalid_picks": 0,
+   "share_from_planner": 0.3229166666666667,
+   "cost_usd": 0.4272356,
+   "seconds": 63.24126195907593
+  },
+  {
+   "arm": "claude_with_planner",
+   "model": "claude-sonnet-5-5",
+   "seed": 3,
+   "recall": 0.8,
+   "value": 0.9885082076217878,
+   "invalid_picks": 0,
+   "share_from_planner": 0.5208333333333334,
+   "cost_usd": 0.3977076,
+   "seconds": 43.35807514190674
+  },
+  {
+   "arm": "claude_with_planner",
+   "model": "claude-sonnet-5-5",
+   "seed": 4,
+   "recall": 1.0,
+   "value": 1.0000000000000002,
+   "invalid_picks": 0,
+   "share_from_planner": 0.3645833333333333,
+   "cost_usd": 0.4823456,
+   "seconds": 91.42491912841797
+  },
+  {
+   "arm": "planner",
+   "model": "none",
+   "seed": 0,
+   "recall": 0.96,
+   "value": 0.998661491764563,
+   "invalid_picks": 0,
+   "share_from_planner": NaN,
+   "cost_usd": 0.0,
+   "seconds": 0.0
+  },
+  {
+   "arm": "planner",
+   "model": "none",
+   "seed": 1,
+   "recall": 0.96,
+   "value": 0.998661491764563,
+   "invalid_picks": 0,
+   "share_from_planner": NaN,
+   "cost_usd": 0.0,
+   "seconds": 0.0
+  },
+  {
+   "arm": "planner",
+   "model": "none",
+   "seed": 2,
+   "recall": 1.0,
+   "value": 1.0000000000000002,
+   "invalid_picks": 0,
+   "share_from_planner": NaN,
+   "cost_usd": 0.0,
+   "seconds": 0.0
+  },
+  {
+   "arm": "planner",
+   "model": "none",
+   "seed": 3,
+   "recall": 0.4,
+   "value": 0.8671566321594337,
+   "invalid_picks": 0,
+   "share_from_planner": NaN,
+   "cost_usd": 0.0,
+   "seconds": 0.0
+  },
+  {
+   "arm": "planner",
+   "model": "none",
+   "seed": 4,
+   "recall": 0.96,
+   "value": 0.998661491764563,
+   "invalid_picks": 0,
+   "share_from_planner": NaN,
+   "cost_usd": 0.0,
+   "seconds": 0.0
+  },
+  {
+   "arm": "claude_alone",
+   "model": "claude-opus-5-5",
+   "seed": 5,
+   "recall": 0.96,
+   "value": 0.998661491764563,
+   "invalid_picks": 0,
+   "share_from_planner": NaN,
+   "cost_usd": 0.7216032,
+   "seconds": 83.67244005203247
+  },
+  {
+   "arm": "claude_alone",
+   "model": "claude-opus-5-5",
+   "seed": 6,
+   "recall": 1.0,
+   "value": 1.0000000000000002,
+   "invalid_picks": 0,
+   "share_from_planner": NaN,
+   "cost_usd": 0.6435072,
+   "seconds": 59.13542723655701
+  },
+  {
+   "arm": "claude_alone",
+   "model": "claude-opus-5-5",
+   "seed": 7,
+   "recall": 0.96,
+   "value": 0.998661491764563,
+   "invalid_picks": 0,
+   "share_from_planner": NaN,
+   "cost_usd": 0.6688951999999999,
+   "seconds": 63.71503019332886
+  },
+  {
+   "arm": "claude_alone",
+   "model": "claude-opus-5-5",
+   "seed": 8,
+   "recall": 0.92,
+   "value": 0.9985114046264155,
+   "invalid_picks": 0,
+   "share_from_planner": NaN,
+   "cost_usd": 0.6435312,
+   "seconds": 68.66899800300598
+  },
+  {
+   "arm": "claude_alone",
+   "model": "claude-opus-5-5",
+   "seed": 9,
+   "recall": 0.96,
+   "value": 0.998661491764563,
+   "invalid_picks": 0,
+   "share_from_planner": NaN,
+   "cost_usd": 0.6264071999999999,
+   "seconds": 79.16065001487732
+  },
+  {
+   "arm": "claude_alone",
+   "model": "claude-sonnet-5-5",
+   "seed": 5,
+   "recall": 0.88,
+   "value": 0.9977011567074743,
+   "invalid_picks": 0,
+   "share_from_planner": NaN,
+   "cost_usd": 0.3511756,
+   "seconds": 59.668243169784546
+  },
+  {
+   "arm": "claude_alone",
+   "model": "claude-sonnet-5-5",
+   "seed": 6,
+   "recall": 0.92,
+   "value": 0.9985114046264155,
+   "invalid_picks": 0,
+   "share_from_planner": NaN,
+   "cost_usd": 0.37796959999999996,
+   "seconds": 82.63287496566772
+  },
+  {
+   "arm": "claude_alone",
+   "model": "claude-sonnet-5-5",
+   "seed": 7,
+   "recall": 1.0,
+   "value": 1.0000000000000002,
+   "invalid_picks": 0,
+   "share_from_planner": NaN,
+   "cost_usd": 0.3683936,
+   "seconds": 89.52369999885559
+  },
+  {
+   "arm": "claude_alone",
+   "model": "claude-sonnet-5-5",
+   "seed": 8,
+   "recall": 0.88,
+   "value": 0.9977011567074743,
+   "invalid_picks": 0,
+   "share_from_planner": NaN,
+   "cost_usd": 0.38346959999999997,
+   "seconds": 86.26023387908936
+  },
+  {
+   "arm": "claude_alone",
+   "model": "claude-sonnet-5-5",
+   "seed": 9,
+   "recall": 0.92,
+   "value": 0.9985114046264155,
+   "invalid_picks": 0,
+   "share_from_planner": NaN,
+   "cost_usd": 0.3638376,
+   "seconds": 87.1150426864624
+  },
+  {
+   "arm": "claude_with_planner",
+   "model": "claude-opus-5-5",
+   "seed": 5,
+   "recall": 0.96,
+   "value": 0.998661491764563,
+   "invalid_picks": 0,
+   "share_from_planner": 0.6979166666666666,
+   "cost_usd": 0.7739992,
+   "seconds": 54.201908111572266
+  },
+  {
+   "arm": "claude_with_planner",
+   "model": "claude-opus-5-5",
+   "seed": 6,
+   "recall": 0.92,
+   "value": 0.9985114046264155,
+   "invalid_picks": 0,
+   "share_from_planner": 0.3645833333333333,
+   "cost_usd": 0.8221432,
+   "seconds": 73.03538393974304
+  },
+  {
+   "arm": "claude_with_planner",
+   "model": "claude-opus-5-5",
+   "seed": 7,
+   "recall": 0.92,
+   "value": 0.9985114046264155,
+   "invalid_picks": 0,
+   "share_from_planner": 0.4166666666666667,
+   "cost_usd": 0.8616111999999999,
+   "seconds": 67.8582091331482
+  },
+  {
+   "arm": "claude_with_planner",
+   "model": "claude-opus-5-5",
+   "seed": 8,
+   "recall": 0.84,
+   "value": 0.9885032876432652,
+   "invalid_picks": 0,
+   "share_from_planner": 0.59375,
+   "cost_usd": 0.8463672,
+   "seconds": 70.08586883544922
+  },
+  {
+   "arm": "claude_with_planner",
+   "model": "claude-opus-5-5",
+   "seed": 9,
+   "recall": 0.92,
+   "value": 0.9985114046264155,
+   "invalid_picks": 0,
+   "share_from_planner": 0.25,
+   "cost_usd": 0.9574952,
+   "seconds": 88.86910319328308
+  },
+  {
+   "arm": "claude_with_planner",
+   "model": "claude-sonnet-5-5",
+   "seed": 5,
+   "recall": 0.96,
+   "value": 0.998661491764563,
+   "invalid_picks": 0,
+   "share_from_planner": 0.6354166666666666,
+   "cost_usd": 0.38822959999999995,
+   "seconds": 54.65124821662903
+  },
+  {
+   "arm": "claude_with_planner",
+   "model": "claude-sonnet-5-5",
+   "seed": 6,
+   "recall": 1.0,
+   "value": 1.0000000000000002,
+   "invalid_picks": 0,
+   "share_from_planner": 0.4895833333333333,
+   "cost_usd": 0.44880159999999997,
+   "seconds": 63.58100700378418
+  },
+  {
+   "arm": "claude_with_planner",
+   "model": "claude-sonnet-5-5",
+   "seed": 7,
+   "recall": 0.92,
+   "value": 0.9985114046264155,
+   "invalid_picks": 0,
+   "share_from_planner": 0.65625,
+   "cost_usd": 0.3895516,
+   "seconds": 38.82809495925903
+  },
+  {
+   "arm": "claude_with_planner",
+   "model": "claude-sonnet-5-5",
+   "seed": 8,
+   "recall": 0.96,
+   "value": 0.998661491764563,
+   "invalid_picks": 0,
+   "share_from_planner": 0.5520833333333334,
+   "cost_usd": 0.3975916,
+   "seconds": 53.090542793273926
+  },
+  {
+   "arm": "claude_with_planner",
+   "model": "claude-sonnet-5-5",
+   "seed": 9,
+   "recall": 0.96,
+   "value": 0.998661491764563,
+   "invalid_picks": 0,
+   "share_from_planner": 0.4166666666666667,
+   "cost_usd": 0.43036559999999996,
+   "seconds": 65.70130681991577
+  },
+  {
+   "arm": "planner",
+   "model": "none",
+   "seed": 5,
+   "recall": 0.96,
+   "value": 0.998661491764563,
+   "invalid_picks": 0,
+   "share_from_planner": NaN,
+   "cost_usd": 0.0,
+   "seconds": 0.0
+  },
+  {
+   "arm": "planner",
+   "model": "none",
+   "seed": 6,
+   "recall": 1.0,
+   "value": 1.0000000000000002,
+   "invalid_picks": 0,
+   "share_from_planner": NaN,
+   "cost_usd": 0.0,
+   "seconds": 0.0
+  },
+  {
+   "arm": "planner",
+   "model": "none",
+   "seed": 7,
+   "recall": 1.0,
+   "value": 1.0000000000000002,
+   "invalid_picks": 0,
+   "share_from_planner": NaN,
+   "cost_usd": 0.0,
+   "seconds": 0.0
+  },
+  {
+   "arm": "planner",
+   "model": "none",
+   "seed": 8,
+   "recall": 0.88,
+   "value": 0.9941262979387628,
+   "invalid_picks": 0,
+   "share_from_planner": NaN,
+   "cost_usd": 0.0,
+   "seconds": 0.0
+  },
+  {
+   "arm": "planner",
+   "model": "none",
+   "seed": 9,
+   "recall": 1.0,
+   "value": 1.0000000000000002,
+   "invalid_picks": 0,
+   "share_from_planner": NaN,
+   "cost_usd": 0.0,
+   "seconds": 0.0
+  }
+ ],
+ "errors": [],
+ "warm_up_cost_usd": 0.7093242000000001,
+ "cost_usd_total": 23.754616199999994,
+ "summary_registered": [
+  {
+   "arm": "claude_alone",
+   "model": "claude-opus-5-5",
+   "runs": 5,
+   "recall_mean": 0.984,
+   "recall_ci95": [
+    0.968,
+    1.0
+   ],
+   "value_mean": 0.9997247758095156,
+   "invalid_picks": 0,
+   "share_from_planner": null,
+   "cost_usd": 3.3078119999999998,
+   "seconds_median": 65.85895800590515
+  },
+  {
+   "arm": "claude_alone",
+   "model": "claude-sonnet-5-5",
+   "runs": 5,
+   "recall_mean": 0.76,
+   "recall_ci95": [
+    0.376,
+    0.96
+   ],
+   "value_mean": 0.9305354796356605,
+   "invalid_picks": 2,
+   "share_from_planner": null,
+   "cost_usd": 1.832706,
+   "seconds_median": 73.8342010974884
+  },
+  {
+   "arm": "claude_with_planner",
+   "model": "claude-opus-5-5",
+   "runs": 5,
+   "recall_mean": 0.8560000000000001,
+   "recall_ci95": [
+    0.704,
+    0.944
+   ],
+   "value_mean": 0.9866800476883156,
+   "invalid_picks": 0,
+   "share_from_planner": 0.4395833333333333,
+   "cost_usd": 4.2147559999999995,
+   "seconds_median": 64.04588580131531
+  },
+  {
+   "arm": "claude_with_planner",
+   "model": "claude-sonnet-5-5",
+   "runs": 5,
+   "recall_mean": 0.9199999999999999,
+   "recall_ci95": [
+    0.8560000000000001,
+    0.968
+   ],
+   "value_mean": 0.9968385017278363,
+   "invalid_picks": 0,
+   "share_from_planner": 0.38750000000000007,
+   "cost_usd": 2.225072,
+   "seconds_median": 78.12279772758484
+  },
+  {
+   "arm": "planner",
+   "model": "none",
+   "runs": 5,
+   "recall_mean": 0.8559999999999999,
+   "recall_ci95": [
+    0.624,
+    0.984
+   ],
+   "value_mean": 0.9726282214906246,
+   "invalid_picks": 0,
+   "share_from_planner": null,
+   "cost_usd": 0.0,
+   "seconds_median": 0.0
+  }
+ ],
+ "pooled_from": [
+  "llm_planning_seeds_0_4",
+  "llm_planning_seeds_5_9"
+ ]
+}

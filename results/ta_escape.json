@@ -1,0 +1,66 @@
+{
+ "field": "supplementary wire EDS, 440 um spectrum image, 15 kV",
+ "filament_pixels": 106462,
+ "free_fit": {
+  "ta_m_counts": 12268.326292837623,
+  "ta_m_se": 3852.774066811896,
+  "sn_l_counts": 1354613.7922494377,
+  "ta_m_over_sn_l": 0.009056696722735376
+ },
+ "ta_l": {
+  "counts": 0.0,
+  "se": 751.2531633497902
+ },
+ "reed_ware_escape_fraction": {
+  "Sn L-alpha 3.444 keV": 0.009351268413025006,
+  "Nb L-alpha 2.166 keV": 0.014879910937646167
+ },
+ "measured_nb_escape_fraction": {
+  "barrier": 0.016940938029091857,
+  "filaments": 0.014556423637361997
+ },
+ "escape_scan": [
+  {
+   "escape_fraction": 0.0,
+   "ta_m_counts": 13014.080024740078,
+   "ta_m_se": 1750.3074037568745,
+   "si_counts": 35939.25403018609,
+   "chi2_per_dof": 1.184571722720212
+  },
+  {
+   "escape_fraction": 0.0025,
+   "ta_m_counts": 7611.835314757496,
+   "ta_m_se": 1767.5424678514855,
+   "si_counts": 39688.159621947765,
+   "chi2_per_dof": 1.2207900663897553
+  },
+  {
+   "escape_fraction": 0.005,
+   "ta_m_counts": 2206.2114704832297,
+   "ta_m_se": 1847.6667088402473,
+   "si_counts": 43435.690395303296,
+   "chi2_per_dof": 1.3482715826502483
+  },
+  {
+   "escape_fraction": 0.0075,
+   "ta_m_counts": 0.0,
+   "ta_m_se": 2020.473632949614,
+   "si_counts": 44082.21222572016,
+   "chi2_per_dof": 1.6297736516131123
+  },
+  {
+   "escape_fraction": 0.01,
+   "ta_m_counts": 0.0,
+   "ta_m_se": 2404.5826359557127,
+   "si_counts": 42590.86061209663,
+   "chi2_per_dof": 2.3337528795301647
+  }
+ ],
+ "at_predicted_escape": {
+  "escape_fraction": 0.009351268413025006,
+  "ta_m_counts": 0.0,
+  "ta_m_se": 2288.017898933991,
+  "si_counts": 42978.074265279276,
+  "chi2_per_dof": 2.106950326892366
+ }
+}

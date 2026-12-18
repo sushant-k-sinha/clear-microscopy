@@ -1,0 +1,385 @@
+{
+ "brass": {
+  "note": "element maps of the EDS export",
+  "info": {
+   "matrix": [
+    "Cu",
+    "Zn"
+   ],
+   "escape_counts": 11174.054467788801,
+   "total_counts": 59800058.0,
+   "shape_from": "typical SDD (reference fit not physical)",
+   "fwhm_ev_at_1p74_kev": 85.87782018658834
+  },
+  "rows": [
+   {
+    "element": "Cu",
+    "line_family": "K",
+    "main_line_kev": 8.048,
+    "z_raw": 153.4,
+    "z_after_artifacts": 153.3,
+    "dchi2_after": 3179003.0,
+    "counts_after": 4180620,
+    "confirming_line_kev": 8.905,
+    "z_confirm": 48.0,
+    "z_confirm_expected": 20.2,
+    "spatial_autocorr": 0.8,
+    "matrix_lines_in_window": "Zn",
+    "verdict": "real (matrix element)"
+   },
+   {
+    "element": "Zn",
+    "line_family": "K",
+    "main_line_kev": 8.639,
+    "z_raw": 104.4,
+    "z_after_artifacts": 104.4,
+    "dchi2_after": 1348997.4,
+    "counts_after": 2108925,
+    "confirming_line_kev": 9.572,
+    "z_confirm": 193.2,
+    "z_confirm_expected": 13.2,
+    "spatial_autocorr": 0.8,
+    "matrix_lines_in_window": "Cu",
+    "verdict": "real (matrix element)"
+   }
+  ],
+  "summary": {
+   "maps_tested": 2,
+   "unsupported": []
+  }
+ },
+ "polymer": {
+  "note": "element maps of the fine-area EDS export",
+  "info": {
+   "matrix": [
+    "Si"
+   ],
+   "escape_counts": 0.0,
+   "total_counts": 80848948.0,
+   "shape_from": "Si",
+   "fwhm_ev_at_1p74_kev": 75.56363317069615
+  },
+  "rows": [
+   {
+    "element": "N",
+    "line_family": "K",
+    "main_line_kev": 0.392,
+    "z_raw": 0.0,
+    "z_after_artifacts": 0.0,
+    "dchi2_after": 0.0,
+    "counts_after": 0,
+    "confirming_line_kev": null,
+    "z_confirm": null,
+    "z_confirm_expected": null,
+    "spatial_autocorr": -0.0,
+    "matrix_lines_in_window": null,
+    "verdict": "not detected"
+   },
+   {
+    "element": "Ne",
+    "line_family": "K",
+    "main_line_kev": 0.849,
+    "z_raw": 4.2,
+    "z_after_artifacts": 4.2,
+    "dchi2_after": 536.9,
+    "counts_after": 17651,
+    "confirming_line_kev": null,
+    "z_confirm": null,
+    "z_confirm_expected": null,
+    "spatial_autocorr": 0.01,
+    "matrix_lines_in_window": null,
+    "verdict": "uncertain"
+   },
+   {
+    "element": "Mg",
+    "line_family": "K",
+    "main_line_kev": 1.254,
+    "z_raw": 1.9,
+    "z_after_artifacts": 1.9,
+    "dchi2_after": 228.5,
+    "counts_after": 14990,
+    "confirming_line_kev": null,
+    "z_confirm": null,
+    "z_confirm_expected": null,
+    "spatial_autocorr": 0.01,
+    "matrix_lines_in_window": null,
+    "verdict": "not detected"
+   },
+   {
+    "element": "Al",
+    "line_family": "K",
+    "main_line_kev": 1.486,
+    "z_raw": 2.2,
+    "z_after_artifacts": 2.2,
+    "dchi2_after": 1611.4,
+    "counts_after": 47726,
+    "confirming_line_kev": null,
+    "z_confirm": null,
+    "z_confirm_expected": null,
+    "spatial_autocorr": 0.11,
+    "matrix_lines_in_window": "Si",
+    "verdict": "not detected"
+   },
+   {
+    "element": "Si",
+    "line_family": "K",
+    "main_line_kev": 1.74,
+    "z_raw": 187.0,
+    "z_after_artifacts": 187.0,
+    "dchi2_after": 62713740.4,
+    "counts_after": 65568004,
+    "confirming_line_kev": null,
+    "z_confirm": null,
+    "z_confirm_expected": null,
+    "spatial_autocorr": 0.31,
+    "matrix_lines_in_window": null,
+    "verdict": "real (matrix element)"
+   },
+   {
+    "element": "Sc",
+    "line_family": "K",
+    "main_line_kev": 4.091,
+    "z_raw": 0.5,
+    "z_after_artifacts": 0.5,
+    "dchi2_after": 0.3,
+    "counts_after": 242,
+    "confirming_line_kev": 4.46,
+    "z_confirm": 1.8,
+    "z_confirm_expected": 0.1,
+    "spatial_autocorr": 0.02,
+    "matrix_lines_in_window": null,
+    "verdict": "not detected"
+   },
+   {
+    "element": "Fe",
+    "line_family": "K",
+    "main_line_kev": 6.404,
+    "z_raw": 1.8,
+    "z_after_artifacts": 1.8,
+    "dchi2_after": 3.7,
+    "counts_after": 622,
+    "confirming_line_kev": 7.058,
+    "z_confirm": 1.1,
+    "z_confirm_expected": 0.2,
+    "spatial_autocorr": -0.0,
+    "matrix_lines_in_window": null,
+    "verdict": "not detected"
+   },
+   {
+    "element": "Co",
+    "line_family": "K",
+    "main_line_kev": 6.93,
+    "z_raw": 2.2,
+    "z_after_artifacts": 2.2,
+    "dchi2_after": 4.8,
+    "counts_after": 653,
+    "confirming_line_kev": 7.649,
+    "z_confirm": 0.0,
+    "z_confirm_expected": 0.3,
+    "spatial_autocorr": 0.01,
+    "matrix_lines_in_window": null,
+    "verdict": "not detected"
+   },
+   {
+    "element": "Ni",
+    "line_family": "K",
+    "main_line_kev": 7.478,
+    "z_raw": 2.5,
+    "z_after_artifacts": 2.5,
+    "dchi2_after": 6.2,
+    "counts_after": 684,
+    "confirming_line_kev": 8.265,
+    "z_confirm": 1.2,
+    "z_confirm_expected": 0.3,
+    "spatial_autocorr": -0.02,
+    "matrix_lines_in_window": null,
+    "verdict": "not detected"
+   },
+   {
+    "element": "Zn",
+    "line_family": "K",
+    "main_line_kev": 8.639,
+    "z_raw": 0.9,
+    "z_after_artifacts": 0.9,
+    "dchi2_after": 0.8,
+    "counts_after": 201,
+    "confirming_line_kev": 9.572,
+    "z_confirm": 0.1,
+    "z_confirm_expected": 0.1,
+    "spatial_autocorr": 0.02,
+    "matrix_lines_in_window": null,
+    "verdict": "not detected"
+   },
+   {
+    "element": "Rh",
+    "line_family": "L",
+    "main_line_kev": 2.697,
+    "z_raw": 1.3,
+    "z_after_artifacts": 1.3,
+    "dchi2_after": 2.6,
+    "counts_after": 1011,
+    "confirming_line_kev": 3.001,
+    "z_confirm": 1.3,
+    "z_confirm_expected": 0.1,
+    "spatial_autocorr": -0.01,
+    "matrix_lines_in_window": null,
+    "verdict": "not detected"
+   },
+   {
+    "element": "Xe",
+    "line_family": "L",
+    "main_line_kev": 4.11,
+    "z_raw": 0.9,
+    "z_after_artifacts": 0.2,
+    "dchi2_after": 0.0,
+    "counts_after": 94,
+    "confirming_line_kev": 4.418,
+    "z_confirm": 1.2,
+    "z_confirm_expected": 0.1,
+    "spatial_autocorr": 0.01,
+    "matrix_lines_in_window": null,
+    "verdict": "not detected"
+   }
+  ],
+  "summary": {
+   "maps_tested": 12,
+   "unsupported": [
+    "N",
+    "Ne",
+    "Mg",
+    "Al",
+    "Sc",
+    "Fe",
+    "Co",
+    "Ni",
+    "Zn",
+    "Rh",
+    "Xe"
+   ]
+  }
+ },
+ "wire": {
+  "note": "maps covered by the supplementary 440 um spectrum image: Cu, Nb, Sn, Ta (60 um maps), Si (700 um map) and Ti. The 700 um C, O, N and Al maps include mounting resin and polishing residue outside this field.",
+  "info": {
+   "matrix": [
+    "Cu",
+    "Nb",
+    "Sn"
+   ],
+   "escape_counts": 119617.22979259056,
+   "total_counts": 30016866.0,
+   "shape_from": "Nb",
+   "fwhm_ev_at_1p74_kev": 87.87109790585954,
+   "second_pass_model_adds": [
+    "Si",
+    "Ti"
+   ]
+  },
+  "rows": [
+   {
+    "element": "Cu",
+    "line_family": "K",
+    "main_line_kev": 8.048,
+    "z_raw": 31.7,
+    "z_after_artifacts": 31.7,
+    "dchi2_after": 1310760.8,
+    "counts_after": 1549417,
+    "confirming_line_kev": 8.905,
+    "z_confirm": 27.4,
+    "z_confirm_expected": 4.2,
+    "spatial_autocorr": 0.58,
+    "matrix_lines_in_window": null,
+    "verdict": "real (matrix element)"
+   },
+   {
+    "element": "Nb",
+    "line_family": "L",
+    "main_line_kev": 2.166,
+    "z_raw": 86.3,
+    "z_after_artifacts": 85.9,
+    "dchi2_after": 3604621.0,
+    "counts_after": 4663502,
+    "confirming_line_kev": null,
+    "z_confirm": null,
+    "z_confirm_expected": null,
+    "spatial_autocorr": 0.64,
+    "matrix_lines_in_window": null,
+    "verdict": "real (matrix element)"
+   },
+   {
+    "element": "Sn",
+    "line_family": "L",
+    "main_line_kev": 3.444,
+    "z_raw": 64.4,
+    "z_after_artifacts": 64.4,
+    "dchi2_after": 407249.6,
+    "counts_after": 728563,
+    "confirming_line_kev": 3.663,
+    "z_confirm": 29.0,
+    "z_confirm_expected": 28.0,
+    "spatial_autocorr": 0.48,
+    "matrix_lines_in_window": null,
+    "verdict": "real (matrix element)"
+   },
+   {
+    "element": "Ta",
+    "line_family": "L",
+    "main_line_kev": 8.146,
+    "z_raw": 13.6,
+    "z_after_artifacts": 13.6,
+    "dchi2_after": 103859.1,
+    "counts_after": 385938,
+    "confirming_line_kev": 9.343,
+    "z_confirm": 1.8,
+    "z_confirm_expected": 6.3,
+    "spatial_autocorr": 0.57,
+    "matrix_lines_in_window": "Cu",
+    "verdict": "misidentified (confirming line absent)",
+    "first_pass_verdict": "misidentified (confirming line absent)"
+   },
+   {
+    "element": "Si",
+    "line_family": "K",
+    "main_line_kev": 1.74,
+    "z_raw": 34.1,
+    "z_after_artifacts": 28.8,
+    "dchi2_after": 10855.4,
+    "counts_after": 115862,
+    "confirming_line_kev": null,
+    "z_confirm": null,
+    "z_confirm_expected": null,
+    "spatial_autocorr": 0.23,
+    "matrix_lines_in_window": "Nb",
+    "verdict": "real",
+    "first_pass_verdict": "real"
+   },
+   {
+    "element": "Ti",
+    "line_family": "K",
+    "main_line_kev": 4.511,
+    "z_raw": 26.8,
+    "z_after_artifacts": 30.6,
+    "dchi2_after": 1884.5,
+    "counts_after": 27476,
+    "confirming_line_kev": 4.932,
+    "z_confirm": 5.7,
+    "z_confirm_expected": 3.6,
+    "spatial_autocorr": 0.01,
+    "matrix_lines_in_window": "Sn",
+    "verdict": "real",
+    "first_pass_verdict": "real"
+   }
+  ],
+  "summary": {
+   "maps_tested": 6,
+   "unsupported": [
+    "Ta"
+   ]
+  }
+ },
+ "summary": {
+  "maps_tested": 20,
+  "supported": 8,
+  "unsupported": 12
+ }
+}

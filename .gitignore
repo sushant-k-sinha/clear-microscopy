@@ -1,0 +1,20 @@
+# Environments and secrets
+.venv/
+.env
+
+# Data that is not redistributed (see data/README.md)
+data/challenge
+data/challenge_supplement
+data/public
+
+# Python and tooling
+__pycache__/
+*.egg-info/
+build/
+dist/
+.pytest_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+
+# Operating system
+.DS_Store

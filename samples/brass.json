@@ -1,0 +1,40 @@
+{
+  "name": "brass_described",
+  "title": "Brass, from a description file (check: should reproduce the built-in brass results)",
+  "root": "data/challenge/Brass/data/Brass",
+  "grid": {"channel": "SE", "bin": 2},
+  "channels": {
+    "SE": {"role": "electron", "file": "SEM_BSD_AFM/sem_secondary_electron.tif"},
+    "BSD NE": {"role": "quadrant", "quadrant": "NE", "file": "SEM_BSD_AFM/bsd_NE.tif"},
+    "BSD NW": {"role": "quadrant", "quadrant": "NW", "file": "SEM_BSD_AFM/bsd_NW.tif"},
+    "BSD SE": {"role": "quadrant", "quadrant": "SE", "file": "SEM_BSD_AFM/bsd_SE.tif"},
+    "BSD SW": {"role": "quadrant", "quadrant": "SW", "file": "SEM_BSD_AFM/bsd_SW.tif"},
+    "AFM height": {
+      "role": "height",
+      "file": "SEM_BSD_AFM/afm_height_trace_processed.tif",
+      "retrace_file": "SEM_BSD_AFM/afm_height_retrace_processed.tif",
+      "register": {
+        "fixed": {"file": "SEM_BSD_AFM/height_shape_from_shading_processed.tif"},
+        "prep_fixed": {"highpass_um": 1.3},
+        "prep_moving": {"highpass_um": 1.3},
+        "search_um": 14, "coarse_px_um": 0.2, "fine_px_um": 0.05
+      }
+    },
+    "EDS Zn/(Cu+Zn)": {
+      "role": "material",
+      "cube": "EDS/eds_spectral_cube_counts.npy",
+      "energy_ev": "EDS/eds_spectral_energy_eV.npy",
+      "sidecar": "EDS/eds_spectral_cube_metadata.json",
+      "line_ratio_kev": [8.639, 8.048],
+      "register": {
+        "fixed": {"file": "SEM_BSD_AFM/height_shape_from_shading_processed.tif"},
+        "moving": "total counts",
+        "prep_fixed": {"lowpass_um": 0.9},
+        "prep_moving": {},
+        "search_um": 8, "coarse_px_um": 0.45, "fine_px_um": 0.1
+      }
+    }
+  },
+  "baseline_height": {"file": "SEM_BSD_AFM/height_shape_from_shading_processed.tif"},
+  "request": {"k": 5}
+}

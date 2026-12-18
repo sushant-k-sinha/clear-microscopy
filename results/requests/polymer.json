@@ -1,0 +1,24 @@
+{
+ "sample": "polymer",
+ "request": "Find the soft polymer domains that protrude most and measure their height",
+ "target": "domain protrusion above the matrix (nm, FIRE topography)",
+ "feature_cols": [
+  "sfs_protrusion",
+  "bsd_slope",
+  "bsd_curvature",
+  "se_texture",
+  "bsd_darkness",
+  "domain_fraction"
+ ],
+ "proxy_col": "sfs_protrusion",
+ "tile_um": 2.0,
+ "cost_s": 244.0,
+ "cost_note": "46 lines at 0.25 Hz + 60 s approach and settle",
+ "notes": [
+  "Domains located from the BSD sum (lower mean Z); FIRE stays hidden until measured.",
+  "Cost uses the FIRE line rate (0.25 Hz)."
+ ],
+ "log_values": null,
+ "goal": "top_k",
+ "threshold": null
+}

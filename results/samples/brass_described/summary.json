@@ -1,0 +1,391 @@
+{
+ "name": "brass_described",
+ "title": "Brass, from a description file (check: should reproduce the built-in brass results)",
+ "pixel_um": 0.05579344908873717,
+ "grid": {
+  "channel": "SE",
+  "shape": [
+   500,
+   500
+  ],
+  "extent_um": [
+   516.8795789889507,
+   544.7205100842305,
+   -266.42046316345414,
+   -238.57953206817427
+  ]
+ },
+ "registrations": [
+  {
+   "pair": "brass_described: AFM height -> SEM_BSD_AFM/height_shape_from_shading_processed.tif",
+   "fixed": "SEM_BSD_AFM/height_shape_from_shading_processed.tif",
+   "moving": "AFM height",
+   "offset_um": [
+    -10.77409,
+    6.30189
+   ],
+   "cov_um2": [
+    [
+     0.00485,
+     -0.00036
+    ],
+    [
+     -0.00036,
+     0.00321
+    ]
+   ],
+   "sigma_um": [
+    0.06962,
+    0.05664
+   ],
+   "ncc_registered": 0.74958,
+   "ncc_nominal": -0.02587,
+   "trust": "high",
+   "similarity": {
+    "t_um": [
+     -10.41729,
+     6.29222
+    ],
+    "scale": 0.9774,
+    "rot_deg": -1.47603,
+    "pivot_um": [
+     522.57743,
+     -253.17043
+    ],
+    "cov": [
+     [
+      0.00312,
+      -8e-05,
+      -0.0001,
+      -0.00689
+     ],
+     [
+      -8e-05,
+      0.00156,
+      1e-05,
+      -0.00024
+     ],
+     [
+      -0.0001,
+      1e-05,
+      3e-05,
+      0.00039
+     ],
+     [
+      -0.00689,
+      -0.00024,
+      0.00039,
+      0.10123
+     ]
+    ],
+    "preferred": true
+   },
+   "transform": {
+    "shift_um": [
+     -10.41729,
+     6.29222
+    ],
+    "scale": 0.9774,
+    "rot_deg": -1.47603,
+    "center": [
+     522.57743,
+     -253.17043
+    ]
+   }
+  },
+  {
+   "pair": "brass_described: EDS Zn/(Cu+Zn) -> SEM_BSD_AFM/height_shape_from_shading_processed.tif",
+   "fixed": "SEM_BSD_AFM/height_shape_from_shading_processed.tif",
+   "moving": "EDS Zn/(Cu+Zn) (total counts)",
+   "offset_um": [
+    -4.5862,
+    -2.16214
+   ],
+   "cov_um2": [
+    [
+     0.09625,
+     -0.05252
+    ],
+    [
+     -0.05252,
+     0.09988
+    ]
+   ],
+   "sigma_um": [
+    0.31023,
+    0.31604
+   ],
+   "ncc_registered": 0.77462,
+   "ncc_nominal": -0.0854,
+   "trust": "medium",
+   "similarity": null,
+   "transform": {
+    "shift_um": [
+     -4.5862,
+     -2.16214
+    ],
+    "scale": 1.0,
+    "rot_deg": 0.0,
+    "center": null
+   }
+  }
+ ],
+ "checks": [
+  {
+   "channel": "SE",
+   "group": "electron",
+   "covered_fraction": 1.0,
+   "flat": false,
+   "saturated_fraction": 8e-06
+  },
+  {
+   "channel": "BSD sum",
+   "group": "electron",
+   "covered_fraction": 1.0,
+   "flat": false,
+   "saturated_fraction": 8e-06
+  },
+  {
+   "channel": "BSD x-slope",
+   "group": "electron",
+   "covered_fraction": 1.0,
+   "flat": false,
+   "saturated_fraction": 8e-06
+  },
+  {
+   "channel": "BSD y-slope",
+   "group": "electron",
+   "covered_fraction": 1.0,
+   "flat": false,
+   "saturated_fraction": 8e-06
+  },
+  {
+   "channel": "EDS Zn/(Cu+Zn)",
+   "group": "material",
+   "covered_fraction": 1.0,
+   "flat": false,
+   "saturated_fraction": 8e-06
+  },
+  {
+   "channel": "height",
+   "group": "height",
+   "covered_fraction": 0.723068,
+   "flat": false,
+   "saturated_fraction": 1.1063966321286519e-05
+  },
+  {
+   "channel": "brass_described: AFM height -> SEM_BSD_AFM/height_shape_from_shading_processed.tif",
+   "group": "registration",
+   "trust": "high",
+   "sigma_um": [
+    0.06962,
+    0.05664
+   ]
+  },
+  {
+   "channel": "brass_described: EDS Zn/(Cu+Zn) -> SEM_BSD_AFM/height_shape_from_shading_processed.tif",
+   "group": "registration",
+   "trust": "medium",
+   "sigma_um": [
+    0.31023,
+    0.31604
+   ]
+  }
+ ],
+ "explain": [
+  {
+   "channel": "SE",
+   "n_features": 71,
+   "n_explained": 39,
+   "label_counts": {
+    "missing evidence": 32,
+    "relief": 30,
+    "unexplained": 9
+   },
+   "cv_r2": 0.6070565535084183,
+   "evidence_weights": {
+    "material": 0.0028423581909505224,
+    "relief: slope": 0.49055341411624476,
+    "relief: shape": 0.2782714194549016,
+    "material x relief": 0.01689394669800487,
+    "total R2": 0.7885611384601018
+   }
+  },
+  {
+   "channel": "BSD sum",
+   "n_features": 68,
+   "n_explained": 37,
+   "label_counts": {
+    "missing evidence": 31,
+    "unexplained": 31,
+    "relief": 6
+   },
+   "cv_r2": 0.39491435496954097,
+   "evidence_weights": {
+    "material": 0.035021247107032354,
+    "relief: slope": 0.3573928450953241,
+    "relief: shape": 0.12623288035463565,
+    "material x relief": 0.21681235046961678,
+    "total R2": 0.7354593230266089
+   }
+  },
+  {
+   "channel": "BSD x-slope",
+   "n_features": 56,
+   "n_explained": 30,
+   "label_counts": {
+    "missing evidence": 26,
+    "relief": 19,
+    "unexplained": 11
+   },
+   "cv_r2": 0.8781518926349987,
+   "evidence_weights": {
+    "material": 0.0011161724098045223,
+    "relief: slope": 0.8484214700514268,
+    "relief: shape": 0.03716191583696009,
+    "material x relief": 0.036118070516622504,
+    "total R2": 0.922817628814814
+   }
+  },
+  {
+   "channel": "BSD y-slope",
+   "n_features": 49,
+   "n_explained": 34,
+   "label_counts": {
+    "unexplained": 24,
+    "missing evidence": 15,
+    "relief": 10
+   },
+   "cv_r2": 0.7886888498287277,
+   "evidence_weights": {
+    "material": 0.00012611683315127964,
+    "relief: slope": 0.8259891073015082,
+    "relief: shape": 0.0005292469114845562,
+    "material x relief": 0.005232166318935028,
+    "total R2": 0.8318766373650791
+   }
+  }
+ ],
+ "height": {
+  "baseline": "supplied map",
+  "folds": [
+   {
+    "fold": "NW",
+    "ref_std_nm": 40.518324107777254,
+    "ceiling_r": 0.9932885185850779,
+    "sfs_abs_shape_r": 0.9671984782084753,
+    "sfs_abs_shape_rmse_nm": 10.433853765935275,
+    "learned_shape_r": 0.9503645411801664,
+    "learned_shape_rmse_nm": 13.323445235657594,
+    "stacked_shape_r": 0.9661106251344316,
+    "stacked_shape_rmse_nm": 10.487853156391456,
+    "sfs_abs_abs_rmse_nm": 19.72645390637625,
+    "sfs_fused_abs_rmse_nm": 10.838619159650596,
+    "fused_abs_rmse_nm": 12.339667706505505
+   },
+   {
+    "fold": "NE",
+    "ref_std_nm": 60.04087109197844,
+    "ceiling_r": 0.9901788361775311,
+    "sfs_abs_shape_r": 0.947444338641913,
+    "sfs_abs_shape_rmse_nm": 19.22016110163354,
+    "learned_shape_r": 0.9377420961486481,
+    "learned_shape_rmse_nm": 21.578551308715596,
+    "stacked_shape_r": 0.9502527725673107,
+    "stacked_shape_rmse_nm": 18.735664906511186,
+    "sfs_abs_abs_rmse_nm": 30.491058077451196,
+    "sfs_fused_abs_rmse_nm": 32.24308618177516,
+    "fused_abs_rmse_nm": 33.065640563377464
+   },
+   {
+    "fold": "SW",
+    "ref_std_nm": 6.06645616672453,
+    "ceiling_r": 0.8266461879944862,
+    "sfs_abs_shape_r": 0.6233448833433756,
+    "sfs_abs_shape_rmse_nm": 4.775369323565267,
+    "learned_shape_r": 0.5599145170622875,
+    "learned_shape_rmse_nm": 5.2697076656836614,
+    "stacked_shape_r": 0.6421386808458587,
+    "stacked_shape_rmse_nm": 4.6845529101782875,
+    "sfs_abs_abs_rmse_nm": 16.941834450056053,
+    "sfs_fused_abs_rmse_nm": 11.87288667372753,
+    "fused_abs_rmse_nm": 4.899122312561728
+   },
+   {
+    "fold": "SE",
+    "ref_std_nm": 4.639562466957624,
+    "ceiling_r": 0.733484509366503,
+    "sfs_abs_shape_r": 0.6731033506234138,
+    "sfs_abs_shape_rmse_nm": 3.480124699843319,
+    "learned_shape_r": 0.6216614360627968,
+    "learned_shape_rmse_nm": 3.656798595613954,
+    "stacked_shape_r": 0.6811663222071117,
+    "stacked_shape_rmse_nm": 3.463999593058032,
+    "sfs_abs_abs_rmse_nm": 10.200939835345912,
+    "sfs_fused_abs_rmse_nm": 3.779713501098368,
+    "fused_abs_rmse_nm": 4.759863898914403
+   }
+  ],
+  "mean": {
+   "ref_std_nm": 27.816303458359464,
+   "ceiling_r": 0.8858995130308996,
+   "sfs_abs_shape_r": 0.8027727627042944,
+   "sfs_abs_shape_rmse_nm": 9.47737722274435,
+   "learned_shape_r": 0.7674206476134748,
+   "learned_shape_rmse_nm": 10.957125701417702,
+   "stacked_shape_r": 0.8099171001886782,
+   "stacked_shape_rmse_nm": 9.343017641534741,
+   "sfs_abs_abs_rmse_nm": 19.34007156730735,
+   "sfs_fused_abs_rmse_nm": 14.683576379062915,
+   "fused_abs_rmse_nm": 13.766073620339775
+  }
+ },
+ "recommend": {
+  "request": "the 5 features of the SE image that stand highest",
+  "candidates": 54,
+  "proxy": "bsd_height_contrast_nm",
+  "summary": [
+   {
+    "policy": "random",
+    "candidates": 54,
+    "k": 5,
+    "minutes_to_all_top_k": 142.98333333333335,
+    "tiles_to_all_top_k": 49.5,
+    "recall_when_ours_stops": 0.46666666666666673,
+    "value_when_ours_stops": 0.6454212500800173,
+    "ours_stop_tiles": NaN
+   },
+   {
+    "policy": "greedy_proxy",
+    "candidates": 54,
+    "k": 5,
+    "minutes_to_all_top_k": 142.0,
+    "tiles_to_all_top_k": 52.0,
+    "recall_when_ours_stops": 0.39999999999999997,
+    "value_when_ours_stops": 0.8046134670383381,
+    "ours_stop_tiles": NaN
+   },
+   {
+    "policy": "spatial_gp",
+    "candidates": 54,
+    "k": 5,
+    "minutes_to_all_top_k": 134.53333333333333,
+    "tiles_to_all_top_k": 48.0,
+    "recall_when_ours_stops": 0.16666666666666666,
+    "value_when_ours_stops": 0.41652519081281913,
+    "ours_stop_tiles": NaN
+   },
+   {
+    "policy": "ours",
+    "candidates": 54,
+    "k": 5,
+    "minutes_to_all_top_k": 148.03333333333333,
+    "tiles_to_all_top_k": 51.0,
+    "recall_when_ours_stops": 0.19999999999999998,
+    "value_when_ours_stops": 0.5560191956791711,
+    "ours_stop_tiles": 22.0
+   }
+  ]
+ },
+ "skipped": {}
+}

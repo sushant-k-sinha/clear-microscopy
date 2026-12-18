@@ -1,0 +1,66 @@
+{
+ "views": [
+  {
+   "scene": "lion",
+   "view": "001",
+   "r": 0.2959326931574344,
+   "pixels": 589824
+  },
+  {
+   "scene": "lion",
+   "view": "002",
+   "r": 0.43999537826844026,
+   "pixels": 589824
+  },
+  {
+   "scene": "lion",
+   "view": "003",
+   "r": 0.5984689680808327,
+   "pixels": 589824
+  },
+  {
+   "scene": "lion",
+   "view": "004",
+   "skipped": "unreadable lion/Q1/004.png"
+  },
+  {
+   "scene": "wukong",
+   "view": "001",
+   "r": 0.4846655790211305,
+   "pixels": 589824
+  },
+  {
+   "scene": "wukong",
+   "view": "002",
+   "r": 0.5591428710585445,
+   "pixels": 589824
+  },
+  {
+   "scene": "wukong",
+   "view": "003",
+   "r": 0.6655623952533822,
+   "pixels": 589824
+  },
+  {
+   "scene": "wukong",
+   "view": "004",
+   "r": 0.7510688107657716,
+   "pixels": 589824
+  },
+  {
+   "scene": "wukong",
+   "view": "005",
+   "r": 0.8165463965801034,
+   "pixels": 589824
+  },
+  {
+   "scene": "wukong",
+   "view": "006",
+   "skipped": "unreadable wukong/Q1/006.png"
+  }
+ ],
+ "n_scored": 8,
+ "r_min": 0.2959326931574344,
+ "r_median": 0.5788059195696886,
+ "r_max": 0.8165463965801034
+}

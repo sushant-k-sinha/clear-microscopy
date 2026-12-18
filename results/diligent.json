@@ -1,0 +1,110 @@
+{
+ "metric": "mean angular error (deg) inside the mask",
+ "light_sets": [
+  [
+   8,
+   28,
+   49,
+   77
+  ],
+  [
+   16,
+   27,
+   57,
+   78
+  ],
+  [
+   24,
+   26,
+   65,
+   79
+  ],
+  [
+   25,
+   32,
+   73,
+   80
+  ],
+  [
+   7,
+   20,
+   50,
+   69
+  ],
+  [
+   17,
+   31,
+   72,
+   74
+  ],
+  [
+   18,
+   23,
+   66,
+   71
+  ],
+  [
+   15,
+   19,
+   58,
+   70
+  ]
+ ],
+ "objects": {
+  "ball": {
+   "least_squares_96_published": 4.096163013672138,
+   "least_squares_4": 3.8295475968628603,
+   "quadrant_style_4": 3.8285406955094614
+  },
+  "bear": {
+   "least_squares_96_published": 8.388652143810765,
+   "least_squares_4": 12.012415832896714,
+   "quadrant_style_4": 12.013556347057353
+  },
+  "buddha": {
+   "least_squares_96_published": 14.920634526502964,
+   "least_squares_4": 15.364915733432461,
+   "quadrant_style_4": 15.363530902796631
+  },
+  "cat": {
+   "least_squares_96_published": 8.413178609145243,
+   "least_squares_4": 9.088224297930049,
+   "quadrant_style_4": 9.082035269134803
+  },
+  "cow": {
+   "least_squares_96_published": 25.59950061038339,
+   "least_squares_4": 26.83915444259575,
+   "quadrant_style_4": 26.84132544000812
+  },
+  "goblet": {
+   "least_squares_96_published": 18.499864942922756,
+   "least_squares_4": 19.97872143871337,
+   "quadrant_style_4": 19.97044919334043
+  },
+  "harvest": {
+   "least_squares_96_published": 30.624587833336278,
+   "least_squares_4": 31.6852117406413,
+   "quadrant_style_4": 31.68382394677399
+  },
+  "pot1": {
+   "least_squares_96_published": 8.894436676298483,
+   "least_squares_4": 9.611329794468176,
+   "quadrant_style_4": 9.615848075826758
+  },
+  "pot2": {
+   "least_squares_96_published": 14.650008955628605,
+   "least_squares_4": 15.179075237439292,
+   "quadrant_style_4": 15.178115972423193
+  },
+  "reading": {
+   "least_squares_96_published": 19.80311714617313,
+   "least_squares_4": 18.28759023467577,
+   "quadrant_style_4": 18.28823441321694
+  }
+ },
+ "mean": {
+  "least_squares_96_published": 15.389014445787373,
+  "least_squares_4": 16.187618634965574,
+  "quadrant_style_4": 16.18654602560877
+ }
+}

@@ -1,0 +1,24 @@
+{
+ "sample": "brass",
+ "request": "Find Cu-rich regions with notable surface relief and recommend where to measure roughness",
+ "target": "AFM roughness (nm RMS, wavelengths below 1 um)",
+ "feature_cols": [
+  "sfs_relief",
+  "bsd_slope",
+  "bsd_curvature",
+  "se_texture",
+  "se_edges",
+  "bsd_sum_texture"
+ ],
+ "proxy_col": "sfs_relief",
+ "tile_um": 2.0,
+ "cost_s": 144.0,
+ "cost_note": "42 lines at 0.5 Hz + 60 s approach and settle",
+ "notes": [
+  "Cu-rich: mean posterior of the alpha phase above 0.5, from the survey EDS Zn/(Cu+Zn) map.",
+  "Cheap features: shape-from-shading relief, BSD slope magnitude, SE texture and edges."
+ ],
+ "log_values": null,
+ "goal": "top_k",
+ "threshold": null
+}

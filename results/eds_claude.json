@@ -1,0 +1,229 @@
+{
+ "protocol": "(fixed before the first run, Dec 17, 2026):\n- Spectra: 60 drawn at random (seed 0) from the test split of benchmarks/eds_certified.py that pass its filters. The\n  tests are that benchmark's, with its frozen random controls (seed 0): each certified element when more than one is\n  present, and the impostors (overlap, artifact and random controls). C and O are modelled and never scored.\n- Arms:\n  1. peak identification and 2. the audit, both as in eds_certified.py;\n  3. Claude alone: the beam energy, the live time, a table of the spectrum's peaks (local maxima of the\n     background-subtracted spectrum above 3 standard deviations of the background, at most 30, with energy, net counts\n     and significance) and the candidate elements in random order;\n  4. Claude with tools: as arm 3, plus two tools: the X-ray lines an element emits at this beam energy, and the audit's\n     test of one element against the elements assumed present (its verdict and test statistics).\n- Claude Opus 5.5 and Sonnet 5.5, adaptive thinking at high effort, frozen prompts. The answer gives, for every\n  candidate, whether it is present; a missing answer counts as \"not present\".\n- Metrics: recall on certified elements and false-accept rate on impostors, overall and by impostor type, with Wilson\n  intervals; tool calls per spectrum; tokens, list-price cost and wall time.\n- No gate. If arm 4 matches the audit and arm 3 does not, the language model's place is to call the audit, not to\n  replace it; any other outcome is reported as found.",
+ "spectra": [
+  "NIST5/TESCAN_PulseTor/Cinnabar_HgS_5keV/SP28 Cinnabar15[2][2].msa",
+  "NIST5/JEOL8500f_Bruker_QUAD/Cu2O_5keV/MgO__StdC_5kV20nA_100s.msa",
+  "NIST5/TESCAN_PulseTor/Kyanite_Al2SiO5_5keV/Albite_5keV1nA1000s_TESCAN_MAC14896.msa",
+  "NIST5/TESCAN_PulseTor/Pyrite_FeS2_5keV/Pyrite_43_5keV1nA1000s_TESCAN_SP63.msa",
+  "NIST5/JEOL8500f_Bruker_QUAD/NIST-SRM482_AuCu-alloys_5keV/Au_SUM3_5kV10nA130kHz.msa",
+  "NIST5/JEOL8500f_Bruker_QUAD/FeS_5keV/FeS_sum_5keV20nA_300s.msa",
+  "NIST5/TESCAN_PulseTor/Wollastonite_CaSiO3_5keV/Wollastonite_56_5keV1nA1000s_TESCAN_SP63.msa",
+  "NIST5/TESCAN_PulseTor/Kyanite_Al2SiO5_5keV/SP28 Kyamite27[2][2].msa",
+  "NIST5/JEOL8500f_Bruker_QUAD/NiSi_5keV/EDITED_STDS_5keV25nA_Med5eV/Ni_ELE2_REP_r5kV25nAMed5eV64kHz4DT_100s.msa",
+  "NIST5/JEOL8500f_Bruker_QUAD/Al3Ni2_5keV/Al3Ni2_3_5V25nAMed5eV66kHz5DT_100s.msa",
+  "NIST5/JEOL8500f_Bruker_QUAD/Cu2O_5keV/EDITED_STANDARDS_5keV25nA/Cu_ELE2_5kV25nAMED77kHz6DT_100s.msa",
+  "NIST5/JEOL8500f_Bruker_QUAD/Al3Ni_5keV/EDITED_STDS_5keV25nA_Med5eV/TiSi2_GLR496_2_5kV25nAMed5eV34kHz3DT_100s.msa",
+  "NIST5/TESCAN_PulseTor/Galena_PbS_5keV/SP28 Galena23[1][2].msa",
+  "NIST5/JEOL8500f_Bruker_QUAD/TiB2_5keV/5keV_standards/B_ELE2_5kV30nAMed5eV31kHz2DT_100s.msa",
+  "NIST5/JEOL8500f_Bruker_QUAD/NIST-SRM482_AuCu-alloys_5keV/STANDARDS_5keV_20nA/Ag_StdC_1_5kV20nAMED38Hz3DT_100s.msa",
+  "NIST5/TESCAN_PulseTor/Cu2S_5keV/Cu2S_5keV1nA1000s_TESCAN_MAC14896.msa",
+  "NIST5/JEOL8500f_Bruker_QUAD/Al3Ni_5keV/EDITED_STDS_5keV25nA_Med5eV/DUMMY_TiNi_5keV25nA_500s.msa",
+  "NIST5/JEOL8500f_Bruker_QUAD/CuO_5keV/EDITED_STANDARDS_5keV/Ni_ELE2_5kV30nAMed5eV79kHz6DT_100s.msa",
+  "NIST5/JEOL8500f_Bruker_QUAD/FeS_5keV/FeS_3_StdC_5kV40nAMed5eV72kHz5DT_50s.msa",
+  "NIST5/TESCAN_PulseTor/Hematite_Fe2O3_5keV/SP28 Hematite24[0][2].msa",
+  "NIST5/JEOL8500f_Bruker_QUAD/Al3Ni2_5keV/Al3Ni2_6_5V25nAMed5eV66kHz5DT_100s.msa",
+  "NIST5/JEOL8500f_Bruker_QUAD/Fe2O3_5keV/Fe_ELE2_5kV20nA_100s.msa",
+  "NIST5/JEOL8500f_Bruker_QUAD/GaAS_5keV/GaP_StdC_5keV20nA130kHz5eV_700s.msa",
+  "NIST5/TESCAN_PulseTor/TiC_5keV/TiC_5keV1nA1000s_TESCAN_MAC14896.msa",
+  "NIST5/JEOL8500f_Bruker_QUAD/FeS_5keV/FeS_4_StdC_5kV40nAMed5eV72kHz5DT_50s.msa",
+  "NIST5/TESCAN_PulseTor/Arsenopyrite_FeAsS_5keV/SP28 Arsenopyrite5[1][2].msa",
+  "NIST5/TESCAN_PulseTor/Si3N4_5keV/AlN_5keV1nA1000s_TESCAN_Geller504.msa",
+  "NIST5/TESCAN_PulseTor/SiC_5keV/SiC_5keV1nA1000s_TESCAN_Geller504.msa",
+  "NIST5/JEOL8500f_Bruker_QUAD/TiO2_5keV/TiO2_Glr496_1_5kV30nAMed5eV46kHz3DT_100s.msa",
+  "NIST5/TESCAN_PulseTor/Jadeite_NaAlSi2O6_5keV/SP28 Jadeite25[0][2].msa",
+  "NIST5/TESCAN_PulseTor/Cryolite_Na3AlF6_5keV/SP28 Cryolite17[0][2].msa",
+  "NIST5/JEOL8500f_Bruker_QUAD/TiSi2_5keV/TiSi2_Glr496_2_5kV30nAMed5eV53kHz4DT_100s.msa",
+  "NIST5/JEOL8500f_Bruker_QUAD/Al3Ni2_5keV/EDITED_STDS_5keV25nA_Med5eV/TiSi2_GLr496_2_5kV9p95nASlow5eV17kHz8DT_500s.msa",
+  "NIST5/JEOL8500f_Bruker_QUAD/SiO2_5keV/NiO_GLR496_5keV20nA_300s.msa",
+  "NIST5/TESCAN_PulseTor/Diopside_MgCaSi2O6_5keV/Calcite_10_5keV1nA1000s_TESCAN_SP28.msa",
+  "NIST5/JEOL8500f_Bruker_QUAD/Cr2O3_5keV/Cr2O3_MMmin_1_5kV25nAMed5eV45kHz3DT_100s.msa",
+  "NIST5/TESCAN_PulseTor/Celestite_SrSO4_5keV/SP28 Celestite11[0][2].msa",
+  "NIST5/JEOL8500f_Bruker_QUAD/Cu2O_5keV/Cu2O_4_5kV25nAMED73kHz6DT_100s.msa",
+  "NIST5/TESCAN_PulseTor/Celestite_SrSO4_5keV/Pyrite_43_5keV1nA1000s_TESCAN_SP63.msa",
+  "NIST5/TESCAN_PulseTor/Cryolite_Na3AlF6_5keV/Cryolite_17_5keV1nA1000s_TESCAN_SP28.msa",
+  "NIST5/JEOL8500f_Bruker_QUAD/NiSi_5keV/NiSi-BR_6_5kV25nAMed5eV62kHz4DT_100s.msa",
+  "NIST5/TESCAN_PulseTor/Arsenopyrite_FeAsS_5keV/SP28 Arsenopyrite5[3][2].msa",
+  "NIST5/TESCAN_PulseTor/Kyanite_Al2SiO5_5keV/Kyanite_27_5keV1nA1000s_TESCAN_SP28.msa",
+  "NIST5/JEOL8500f_Bruker_QUAD/NiSi_5keV/NiSi-BR_3_5kV25nAMed5eV62kHz4DT_100s.msa",
+  "NIST5/JEOL8500f_Bruker_QUAD/NiSi_5keV/NiSi-BR_7_5kV25nAMed5eV62kHz4DT_100s.msa",
+  "NIST5/TESCAN_PulseTor/Molybdenite_MoS2_5keV/FeS2_5keV1nA1000s_TESCAN_MAC14896.msa",
+  "NIST5/TESCAN_PulseTor/Diopside_MgCaSi2O6_5keV/SP28 Diopside20[4][2].msa",
+  "NIST5/JEOL8500f_Bruker_QUAD/NiO_5keV/MgO_stdC_5kV5nA300s.msa",
+  "NIST5/JEOL8500f_Bruker_QUAD/Al3Ni2_5keV/EDITED_STDS_5keV25nA_Med5eV/Si_ELE2_REP_r5kV25nAMed5eV49kHz3DT_100s.msa",
+  "NIST5/JEOL8500f_Bruker_QUAD/TiO2_5keV/5keV_standards/TiO2_Glr496_5_5kV30nAMed5eV46kHz3DT_100s.msa",
+  "NIST5/TESCAN_PulseTor/SiO2_5keV/Si_5keV1.2nA1000s_TESCAN_ELE2.msa",
+  "NIST5/TESCAN_PulseTor/Cinnabar_HgS_5keV/Cinnabar_15_5keV1nA1000s_TESCAN_SP28.msa",
+  "NIST5/JEOL8500f_Bruker_QUAD/Bi2Se3_5keV/Se_StdC_5kV20nA130kHz5eV_300s.msa",
+  "NIST5/JEOL8500f_Bruker_QUAD/NIST-SRM482_AuCu-alloys_5keV/STANDARDS_5keV_20nA/Au_3_5kV20nAMED54kHz5DT_100s.msa",
+  "NIST5/TESCAN_PulseTor/Zircon_ZrSiO4_5keV/Quartz_45_5keV1nA1000s_TESCAN_SP63.msa",
+  "NIST5/TESCAN_PulseTor/Magnetite_Fe3O4_5keV/Hematite_24_5keV1nA1000s_TESCAN_SP28.msa",
+  "NIST5/JEOL8500f_Bruker_QUAD/Al3Ni2_5keV/EDITED_STDS_5keV25nA_Med5eV/Sum_Al3Ni_5keV25nAMed5eV_700s.msa",
+  "NIST5/JEOL8500f_Bruker_QUAD/Fe3C_5keV/Fe3C_6_EU_5kV25nASLOW46kH14DT_60s.msa",
+  "NIST5/JEOL8500f_Bruker_QUAD/Cu2O_5keV/EDITED_STANDARDS_5keV25nA/MgO_SC_5kV25nAMED66kHz5DT_100s.msa",
+  "NIST5/JEOL8500f_Bruker_QUAD/Cr2O3_5keV/Cr2O3_MMmin_5_5kV25nAMed5eV45kHz3DT_100s.msa"
+ ],
+ "summary": {
+  "peak identification": {
+   "recall": [
+    0.8724245521342497,
+    0.9752047278432054
+   ],
+   "n_true": 87,
+   "false_accept": [
+    0.46157042076733484,
+    0.5576676737378807
+   ],
+   "n_impostor": 412,
+   "false_accept_overlap": 0.8826530612244898,
+   "false_accept_artifact": 0.2604166666666667,
+   "false_accept_random": 0.1,
+   "recall_point": 0.9425287356321839,
+   "false_accept_point": 0.5097087378640777
+  },
+  "audit": {
+   "recall": [
+    0.9200052672522923,
+    0.9936730475286013
+   ],
+   "n_true": 87,
+   "false_accept": [
+    0.047435140770899525,
+    0.09646965374701305
+   ],
+   "n_impostor": 412,
+   "false_accept_overlap": 0.061224489795918366,
+   "false_accept_artifact": 0.09375,
+   "false_accept_random": 0.058333333333333334,
+   "recall_point": 0.9770114942528736,
+   "false_accept_point": 0.06796116504854369
+  },
+  "claude_alone | claude-opus-5-5": {
+   "recall": [
+    0.8149483835215049,
+    0.9446155167180331
+   ],
+   "n_true": 87,
+   "false_accept": [
+    0.02971913242385052,
+    0.07089994945732732
+   ],
+   "n_impostor": 412,
+   "false_accept_overlap": 0.05102040816326531,
+   "false_accept_artifact": 0.020833333333333332,
+   "false_accept_random": 0.058333333333333334,
+   "recall_point": 0.896551724137931,
+   "false_accept_point": 0.04611650485436893,
+   "spectra": 60,
+   "tool_calls_mean": 0.0,
+   "cost_usd": 3.026488,
+   "seconds_median": 20.976706981658936
+  },
+  "claude_alone | claude-sonnet-5-5": {
+   "recall": [
+    0.7876199981340796,
+    0.9279112122364997
+   ],
+   "n_true": 87,
+   "false_accept": [
+    0.03945433287240815,
+    0.08521236714028899
+   ],
+   "n_impostor": 412,
+   "false_accept_overlap": 0.04591836734693878,
+   "false_accept_artifact": 0.07291666666666667,
+   "false_accept_random": 0.06666666666666667,
+   "recall_point": 0.8735632183908046,
+   "false_accept_point": 0.05825242718446602,
+   "spectra": 60,
+   "tool_calls_mean": 0.0,
+   "cost_usd": 1.2987939999999998,
+   "seconds_median": 15.341131925582886
+  },
+  "claude_with_tools | claude-opus-5-5": {
+   "recall": [
+    0.903457576607831,
+    0.9882043932385831
+   ],
+   "n_true": 87,
+   "false_accept": [
+    0.03945433287240815,
+    0.08521236714028899
+   ],
+   "n_impostor": 412,
+   "false_accept_overlap": 0.08163265306122448,
+   "false_accept_artifact": 0.0625,
+   "false_accept_random": 0.016666666666666666,
+   "recall_point": 0.9655172413793104,
+   "false_accept_point": 0.05825242718446602,
+   "spectra": 60,
+   "tool_calls_mean": 11.516666666666667,
+   "cost_usd": 5.5318879999999995,
+   "seconds_median": 22.413896679878235
+  },
+  "claude_with_tools | claude-sonnet-5-5": {
+   "recall": [
+    0.9200052672522923,
+    0.9936730475286013
+   ],
+   "n_true": 87,
+   "false_accept": [
+    0.0454261508532725,
+    0.09366912003833622
+   ],
+   "n_impostor": 412,
+   "false_accept_overlap": 0.08673469387755102,
+   "false_accept_artifact": 0.07291666666666667,
+   "false_accept_random": 0.025,
+   "recall_point": 0.9770114942528736,
+   "false_accept_point": 0.06553398058252427,
+   "spectra": 60,
+   "tool_calls_mean": 11.85,
+   "cost_usd": 2.4247800000000006,
+   "seconds_median": 15.950982093811035
+  }
+ },
+ "errors": [],
+ "cost_usd_total": 12.281949999999995,
+ "paired_with_audit": {
+  "claude_alone | claude-opus-5-5 | certified": {
+   "claude_only": 2,
+   "audit_only": 9,
+   "mcnemar_exact_p": 0.0654296875
+  },
+  "claude_alone | claude-opus-5-5 | impostors": {
+   "claude_only": 18,
+   "audit_only": 27,
+   "mcnemar_exact_p": 0.23269319190831084
+  },
+  "claude_alone | claude-sonnet-5-5 | certified": {
+   "claude_only": 2,
+   "audit_only": 11,
+   "mcnemar_exact_p": 0.0224609375
+  },
+  "claude_alone | claude-sonnet-5-5 | impostors": {
+   "claude_only": 22,
+   "audit_only": 26,
+   "mcnemar_exact_p": 0.6654658120766186
+  },
+  "claude_with_tools | claude-opus-5-5 | certified": {
+   "claude_only": 0,
+   "audit_only": 1,
+   "mcnemar_exact_p": 1.0
+  },
+  "claude_with_tools | claude-opus-5-5 | impostors": {
+   "claude_only": 10,
+   "audit_only": 14,
+   "mcnemar_exact_p": 0.5412561893463135
+  },
+  "claude_with_tools | claude-sonnet-5-5 | certified": {
+   "claude_only": 0,
+   "audit_only": 0,
+   "mcnemar_exact_p": 1.0
+  },
+  "claude_with_tools | claude-sonnet-5-5 | impostors": {
+   "claude_only": 11,
+   "audit_only": 12,
+   "mcnemar_exact_p": 1.0
+  }
+ }
+}

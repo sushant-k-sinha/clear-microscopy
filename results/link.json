@@ -1,0 +1,100 @@
+{
+ "brass_bsd_height_vs_afm_r": {
+  "sidecar coordinates": -0.414,
+  "supplied landmark alignment": 0.241,
+  "our registration": 0.887
+ },
+ "wire_bundle_relief": {
+  "package coordinates": {
+   "difference_nm": -8.83013326696416,
+   "r": -0.049838480172202854,
+   "fraction_dominant": 0.5628781935088242,
+   "pixels": 110889
+  },
+  "our registration": {
+   "difference_nm": 121.04402399418696,
+   "r": 0.6640657567930336,
+   "fraction_dominant": 0.5362856626941134,
+   "pixels": 110760,
+   "ci95_nm": [
+    115.24898141290743,
+    124.52609324711729
+   ]
+  },
+  "draws": 20,
+  "seed": 0
+ },
+ "offsets": [
+  {
+   "sample": "brass",
+   "pair": "brass: SE vs BSD sum (control)",
+   "offset_um": 0.03163226359273076,
+   "sigma_um": 0.026254875737660614,
+   "trust": "high"
+  },
+  {
+   "sample": "brass",
+   "pair": "brass: AFM height -> BSD height",
+   "offset_um": 12.481780037326407,
+   "sigma_um": 0.08974984122548631,
+   "trust": "high"
+  },
+  {
+   "sample": "brass",
+   "pair": "brass: EDS counts -> BSD height",
+   "offset_um": 5.070313581978929,
+   "sigma_um": 0.4428588200544277,
+   "trust": "medium"
+  },
+  {
+   "sample": "polymer",
+   "pair": "polymer: SE 7.5 kV vs BSD composition (control)",
+   "offset_um": 0.5076751018121728,
+   "sigma_um": 0.048586668953530865,
+   "trust": "high"
+  },
+  {
+   "sample": "polymer",
+   "pair": "polymer: FIRE stiffness -> BSD composition",
+   "offset_um": 4.947151643360046,
+   "sigma_um": 0.06518633369042931,
+   "trust": "high"
+  },
+  {
+   "sample": "polymer",
+   "pair": "polymer: AFM topography -> FIRE topography",
+   "offset_um": 0.1768538707520986,
+   "sigma_um": 0.04023010067101498,
+   "trust": "high"
+  },
+  {
+   "sample": "polymer",
+   "pair": "polymer: broad AFM -> broad BSD height",
+   "offset_um": 1.778871734021315,
+   "sigma_um": 0.4427966865278014,
+   "trust": "medium"
+  },
+  {
+   "sample": "wire",
+   "pair": "wire: AFM 20 um -> SE 60 um",
+   "offset_um": 19.41408702195908,
+   "sigma_um": 0.0979684612515681,
+   "trust": "medium"
+  },
+  {
+   "sample": "wire",
+   "pair": "wire: EDS Nb 60 um -> SE 60 um",
+   "offset_um": 1.5324884411962134,
+   "sigma_um": 0.10066849358165642,
+   "trust": "high"
+  },
+  {
+   "sample": "wire",
+   "pair": "wire: 'AFM 60 um' (as labelled) -> SE 60 um",
+   "offset_um": 8.348255613000838,
+   "sigma_um": 0.32222833053597255,
+   "trust": "low"
+  }
+ ],
+ "note": "r is the Pearson correlation between the shape-from-shading baseline height and AFM height on the SEM grid."
+}

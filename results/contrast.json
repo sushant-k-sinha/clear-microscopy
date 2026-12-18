@@ -1,0 +1,703 @@
+{
+ "common_sigma_um": 0.25,
+ "draws": 24,
+ "seed": 0,
+ "channels": [
+  {
+   "sample": "brass",
+   "channel": "SE",
+   "n_features": 71,
+   "n_explained": 39,
+   "label_counts": {
+    "missing evidence": 32,
+    "relief": 30,
+    "unexplained": 9
+   },
+   "mean_p_label": 0.8856837606837608,
+   "cv_r2": 0.6070565535084183,
+   "evidence_weights": {
+    "material": 0.0028423581909505224,
+    "relief: slope": 0.49055341411624476,
+    "relief: shape": 0.2782714194549016,
+    "material x relief": 0.01689394669800487,
+    "total R2": 0.7885611384601018
+   },
+   "top_features": [
+    {
+     "id": 41,
+     "polarity": "dark",
+     "area_um2": 16.797256754729666,
+     "x_um": 527.6560485251907,
+     "y_um": -259.87569306158275,
+     "label": "relief",
+     "p_label": 1.0,
+     "composition_share": -0.04427722349629379,
+     "relief_share": 1.029612160626443
+    },
+    {
+     "id": 28,
+     "polarity": "bright",
+     "area_um2": 2.166584637007385,
+     "x_um": 521.2438932831146,
+     "y_um": -247.63634798490637,
+     "label": "relief",
+     "p_label": 1.0,
+     "composition_share": 0.029067207032892957,
+     "relief_share": 1.1477701829998825
+    },
+    {
+     "id": 68,
+     "polarity": "dark",
+     "area_um2": 0.8311466926450743,
+     "x_um": 520.3818194635845,
+     "y_um": -247.2057843971337,
+     "label": "relief",
+     "p_label": 1.0,
+     "composition_share": -0.012050130921515948,
+     "relief_share": 1.0161712865059864
+    },
+    {
+     "id": 16,
+     "polarity": "bright",
+     "area_um2": 0.7159690610800266,
+     "x_um": 519.8507014430327,
+     "y_um": -258.8599656515034,
+     "label": "unexplained",
+     "p_label": 1.0,
+     "composition_share": 0.015495496876371024,
+     "relief_share": 0.05114228582906198
+    },
+    {
+     "id": 19,
+     "polarity": "bright",
+     "area_um2": 1.6747450211350186,
+     "x_um": 523.2954108129727,
+     "y_um": -255.5671854415549,
+     "label": "relief",
+     "p_label": 1.0,
+     "composition_share": 0.01722967901824208,
+     "relief_share": 0.8084377248093562
+    }
+   ]
+  },
+  {
+   "sample": "brass",
+   "channel": "BSD sum",
+   "n_features": 68,
+   "n_explained": 37,
+   "label_counts": {
+    "missing evidence": 31,
+    "unexplained": 31,
+    "relief": 6
+   },
+   "mean_p_label": 0.8885135135135135,
+   "cv_r2": 0.39491435496954097,
+   "evidence_weights": {
+    "material": 0.035021247107032354,
+    "relief: slope": 0.3573928450953241,
+    "relief: shape": 0.12623288035463565,
+    "material x relief": 0.21681235046961678,
+    "total R2": 0.7354593230266089
+   },
+   "top_features": [
+    {
+     "id": 36,
+     "polarity": "dark",
+     "area_um2": 0.5945656115925438,
+     "x_um": 519.4647728341619,
+     "y_um": -258.66984753690195,
+     "label": "unexplained",
+     "p_label": 1.0,
+     "composition_share": 0.03351019378778375,
+     "relief_share": -0.0007355625018044
+    },
+    {
+     "id": 7,
+     "polarity": "bright",
+     "area_um2": 1.565793207492406,
+     "x_um": 529.1530285747733,
+     "y_um": -260.8508793351367,
+     "label": "unexplained",
+     "p_label": 0.7916666666666666,
+     "composition_share": 0.016934053167974864,
+     "relief_share": 0.33141187013391965
+    },
+    {
+     "id": 46,
+     "polarity": "dark",
+     "area_um2": 1.0832923185036925,
+     "x_um": 537.0503537685573,
+     "y_um": -252.9035381656888,
+     "label": "unexplained",
+     "p_label": 1.0,
+     "composition_share": -0.05810225213784829,
+     "relief_share": -0.05016240955174908
+    },
+    {
+     "id": 30,
+     "polarity": "dark",
+     "area_um2": 1.0459374109690822,
+     "x_um": 536.9600730510099,
+     "y_um": -260.78233587071907,
+     "label": "unexplained",
+     "p_label": 0.6666666666666666,
+     "composition_share": -0.08006700670713912,
+     "relief_share": 0.6248853610633294
+    },
+    {
+     "id": 40,
+     "polarity": "dark",
+     "area_um2": 0.7035174252351566,
+     "x_um": 521.1766620634576,
+     "y_um": -255.5790060097732,
+     "label": "unexplained",
+     "p_label": 1.0,
+     "composition_share": 0.0384829760943626,
+     "relief_share": 0.27116758654045914
+    }
+   ]
+  },
+  {
+   "sample": "brass",
+   "channel": "BSD x-slope",
+   "n_features": 56,
+   "n_explained": 30,
+   "label_counts": {
+    "missing evidence": 26,
+    "relief": 19,
+    "unexplained": 11
+   },
+   "mean_p_label": 0.8763888888888889,
+   "cv_r2": 0.8781518926349987,
+   "evidence_weights": {
+    "material": 0.0011161724098045223,
+    "relief: slope": 0.8484214700514268,
+    "relief: shape": 0.03716191583696009,
+    "material x relief": 0.036118070516622504,
+    "total R2": 0.922817628814814
+   },
+   "top_features": [
+    {
+     "id": 42,
+     "polarity": "dark",
+     "area_um2": 0.6319205191271539,
+     "x_um": 519.9039687119678,
+     "y_um": -258.714920608519,
+     "label": "unexplained",
+     "p_label": 1.0,
+     "composition_share": 0.006979183568049593,
+     "relief_share": -0.22946278153208027
+    },
+    {
+     "id": 13,
+     "polarity": "bright",
+     "area_um2": 2.126116820511557,
+     "x_um": 522.5160243676825,
+     "y_um": -256.41056291310775,
+     "label": "relief",
+     "p_label": 1.0,
+     "composition_share": -0.010394213185742338,
+     "relief_share": 0.9740356750583835
+    },
+    {
+     "id": 16,
+     "polarity": "bright",
+     "area_um2": 1.0054695944732548,
+     "x_um": 520.697543710958,
+     "y_um": -255.39909777922233,
+     "label": "unexplained",
+     "p_label": 0.875,
+     "composition_share": -0.001953375090554919,
+     "relief_share": 0.44484146828214055
+    },
+    {
+     "id": 8,
+     "polarity": "bright",
+     "area_um2": 0.687952880429069,
+     "x_um": 523.495520739265,
+     "y_um": -261.1120068105633,
+     "label": "relief",
+     "p_label": 1.0,
+     "composition_share": -0.008681312883740413,
+     "relief_share": 0.8722201029408684
+    },
+    {
+     "id": 10,
+     "polarity": "bright",
+     "area_um2": 0.7253077879636791,
+     "x_um": 522.2295242230304,
+     "y_um": -259.9230406416782,
+     "label": "relief",
+     "p_label": 0.9583333333333334,
+     "composition_share": 0.0004035069267014158,
+     "relief_share": 0.6077653639713775
+    }
+   ]
+  },
+  {
+   "sample": "brass",
+   "channel": "BSD y-slope",
+   "n_features": 49,
+   "n_explained": 34,
+   "label_counts": {
+    "unexplained": 24,
+    "missing evidence": 15,
+    "relief": 10
+   },
+   "mean_p_label": 0.8835784313725491,
+   "cv_r2": 0.7886888498287277,
+   "evidence_weights": {
+    "material": 0.00012611683315127964,
+    "relief: slope": 0.8259891073015082,
+    "relief: shape": 0.0005292469114845562,
+    "material x relief": 0.005232166318935028,
+    "total R2": 0.8318766373650791
+   },
+   "top_features": [
+    {
+     "id": 8,
+     "polarity": "bright",
+     "area_um2": 13.360605261545539,
+     "x_um": 528.1133793725962,
+     "y_um": -258.74018031077253,
+     "label": "relief",
+     "p_label": 1.0,
+     "composition_share": -0.054694565284834636,
+     "relief_share": 0.9929116697119164
+    },
+    {
+     "id": 38,
+     "polarity": "dark",
+     "area_um2": 0.6443721549720239,
+     "x_um": 525.4537113993943,
+     "y_um": -257.1401527983609,
+     "label": "unexplained",
+     "p_label": 0.75,
+     "composition_share": 0.07607343099059667,
+     "relief_share": 0.30383241308139886
+    },
+    {
+     "id": 33,
+     "polarity": "dark",
+     "area_um2": 1.4786317565783158,
+     "x_um": 523.1789530408012,
+     "y_um": -260.3040916246147,
+     "label": "unexplained",
+     "p_label": 1.0,
+     "composition_share": 0.04034288154236415,
+     "relief_share": 0.3478261953987346
+    },
+    {
+     "id": 17,
+     "polarity": "bright",
+     "area_um2": 1.5097608461904908,
+     "x_um": 536.8317765352406,
+     "y_um": -252.58920961533653,
+     "label": "unexplained",
+     "p_label": 1.0,
+     "composition_share": -0.007235302086947303,
+     "relief_share": -0.2961075657255081
+    },
+    {
+     "id": 41,
+     "polarity": "dark",
+     "area_um2": 2.412504444943568,
+     "x_um": 535.1697514734469,
+     "y_um": -252.76093097868147,
+     "label": "unexplained",
+     "p_label": 1.0,
+     "composition_share": 0.004874450542133517,
+     "relief_share": 0.20603464355964146
+    }
+   ]
+  },
+  {
+   "sample": "polymer",
+   "channel": "SE 7.5 kV",
+   "n_features": 265,
+   "n_explained": 57,
+   "label_counts": {
+    "missing evidence": 208,
+    "unexplained": 31,
+    "composition": 15,
+    "both": 11
+   },
+   "mean_p_label": 0.8516081871345029,
+   "cv_r2": 0.42778600182572235,
+   "evidence_weights": {
+    "material": 0.1707208542265831,
+    "relief: slope": 0.0837386091751266,
+    "relief: shape": 0.14032204052840944,
+    "material x relief": 0.06076021735888036,
+    "total R2": 0.4555417212889995
+   },
+   "top_features": [
+    {
+     "id": 57,
+     "polarity": "bright",
+     "area_um2": 0.6797588379169961,
+     "x_um": -510.855857443827,
+     "y_um": -65.6728352882835,
+     "label": "unexplained",
+     "p_label": 1.0,
+     "composition_share": -0.03052502817659565,
+     "relief_share": 0.16353538407056523
+    },
+    {
+     "id": 50,
+     "polarity": "bright",
+     "area_um2": 0.6092178264350436,
+     "x_um": -510.5062009352827,
+     "y_um": -66.90676832757899,
+     "label": "unexplained",
+     "p_label": 1.0,
+     "composition_share": 0.026412486298422636,
+     "relief_share": 0.23708399157581278
+    },
+    {
+     "id": 172,
+     "polarity": "dark",
+     "area_um2": 4.136268400532665,
+     "x_um": -509.84253931364475,
+     "y_um": -64.8232813318113,
+     "label": "both",
+     "p_label": 0.5833333333333334,
+     "composition_share": 0.504629881055701,
+     "relief_share": 0.18467081933246568
+    },
+    {
+     "id": 202,
+     "polarity": "dark",
+     "area_um2": 2.6997968939910884,
+     "x_um": -503.965401353353,
+     "y_um": -55.16602946394977,
+     "label": "both",
+     "p_label": 0.75,
+     "composition_share": 0.5154622694710528,
+     "relief_share": 0.2813094349808409
+    },
+    {
+     "id": 61,
+     "polarity": "bright",
+     "area_um2": 1.4300586873159447,
+     "x_um": -505.2271980711961,
+     "y_um": -64.0673445280419,
+     "label": "unexplained",
+     "p_label": 1.0,
+     "composition_share": 0.07069594093463065,
+     "relief_share": 0.13172715984317027
+    }
+   ]
+  },
+  {
+   "sample": "polymer",
+   "channel": "BSD sum",
+   "n_features": 213,
+   "n_explained": 53,
+   "label_counts": {
+    "missing evidence": 160,
+    "both": 34,
+    "unexplained": 13,
+    "composition": 6
+   },
+   "mean_p_label": 0.9119496855345913,
+   "cv_r2": 0.813155524070071,
+   "evidence_weights": {
+    "material": 0.2931831790273755,
+    "relief: slope": 0.13602980500021244,
+    "relief: shape": 0.2793099974669783,
+    "material x relief": 0.12824249723925313,
+    "total R2": 0.8367654787338195
+   },
+   "top_features": [
+    {
+     "id": 153,
+     "polarity": "dark",
+     "area_um2": 5.303401499597696,
+     "x_um": -504.2302863775633,
+     "y_um": -54.502350162834986,
+     "label": "both",
+     "p_label": 1.0,
+     "composition_share": 0.4667354336659761,
+     "relief_share": 0.4774428423622502
+    },
+    {
+     "id": 111,
+     "polarity": "dark",
+     "area_um2": 3.7514992469947424,
+     "x_um": -509.9189902428089,
+     "y_um": -66.1775244638322,
+     "label": "both",
+     "p_label": 0.9583333333333334,
+     "composition_share": 0.4940456926546218,
+     "relief_share": 0.5139421289888739
+    },
+    {
+     "id": 96,
+     "polarity": "dark",
+     "area_um2": 3.527050574097621,
+     "x_um": -507.99380911762773,
+     "y_um": -70.37375301561632,
+     "label": "both",
+     "p_label": 1.0,
+     "composition_share": 0.4669152881360051,
+     "relief_share": 0.49260487453213114
+    },
+    {
+     "id": 156,
+     "polarity": "dark",
+     "area_um2": 1.7122227332437543,
+     "x_um": -506.71059140894187,
+     "y_um": -55.05213190523116,
+     "label": "both",
+     "p_label": 0.9583333333333334,
+     "composition_share": 0.39594109038666087,
+     "relief_share": 0.4766674042244326
+    },
+    {
+     "id": 105,
+     "polarity": "dark",
+     "area_um2": 1.4749484218953688,
+     "x_um": -505.9830141329197,
+     "y_um": -68.1102784738809,
+     "label": "both",
+     "p_label": 1.0,
+     "composition_share": 0.406997626937965,
+     "relief_share": 0.4906218123260162
+    }
+   ]
+  },
+  {
+   "sample": "polymer",
+   "channel": "BSD x-slope",
+   "n_features": 344,
+   "n_explained": 84,
+   "label_counts": {
+    "missing evidence": 260,
+    "relief": 66,
+    "unexplained": 18
+   },
+   "mean_p_label": 0.9499007936507937,
+   "cv_r2": 0.7843527407443501,
+   "evidence_weights": {
+    "material": 0.006246544524297811,
+    "relief: slope": 0.7739322775723986,
+    "relief: shape": 0.007850064878750332,
+    "material x relief": 0.0075801301077550445,
+    "total R2": 0.7956090170832018
+   },
+   "top_features": [
+    {
+     "id": 47,
+     "polarity": "bright",
+     "area_um2": 2.0264508752997243,
+     "x_um": -509.4026296758154,
+     "y_um": -66.72835940566574,
+     "label": "relief",
+     "p_label": 1.0,
+     "composition_share": 0.003659727541685257,
+     "relief_share": 1.0235762570947056
+    },
+    {
+     "id": 223,
+     "polarity": "dark",
+     "area_um2": 2.0905790675560447,
+     "x_um": -510.43851684822505,
+     "y_um": -65.96426689815473,
+     "label": "relief",
+     "p_label": 1.0,
+     "composition_share": -0.0052449459335605145,
+     "relief_share": 0.9696475623723337
+    },
+    {
+     "id": 93,
+     "polarity": "bright",
+     "area_um2": 1.5198381564747931,
+     "x_um": -503.3676495480083,
+     "y_um": -55.01107249850541,
+     "label": "relief",
+     "p_label": 1.0,
+     "composition_share": -0.01986354045269931,
+     "relief_share": 0.8284027295586393
+    },
+    {
+     "id": 48,
+     "polarity": "bright",
+     "area_um2": 0.8913818723628534,
+     "x_um": -506.86130499807325,
+     "y_um": -66.89161345290121,
+     "label": "relief",
+     "p_label": 1.0,
+     "composition_share": -0.021197191387196508,
+     "relief_share": 0.9783021406604862
+    },
+    {
+     "id": 92,
+     "polarity": "bright",
+     "area_um2": 1.1927843759675592,
+     "x_um": -506.2626092961053,
+     "y_um": -55.13798313038406,
+     "label": "relief",
+     "p_label": 1.0,
+     "composition_share": -0.025859846967556662,
+     "relief_share": 0.898489204073353
+    }
+   ]
+  },
+  {
+   "sample": "polymer",
+   "channel": "BSD y-slope",
+   "n_features": 370,
+   "n_explained": 88,
+   "label_counts": {
+    "missing evidence": 282,
+    "relief": 59,
+    "unexplained": 29
+   },
+   "mean_p_label": 0.9237689393939394,
+   "cv_r2": 0.6285574313292775,
+   "evidence_weights": {
+    "material": 0.009089745758178419,
+    "relief: slope": 0.6691702745752717,
+    "relief: shape": 0.0015916288019094391,
+    "material x relief": 0.004791620275287788,
+    "total R2": 0.6846432694106473
+   },
+   "top_features": [
+    {
+     "id": 226,
+     "polarity": "dark",
+     "area_um2": 2.481761040319599,
+     "x_um": -507.6736727726852,
+     "y_um": -70.04057097287355,
+     "label": "relief",
+     "p_label": 1.0,
+     "composition_share": -0.0002201516351768469,
+     "relief_share": 0.8536034624156073
+    },
+    {
+     "id": 60,
+     "polarity": "bright",
+     "area_um2": 1.1478946413881348,
+     "x_um": -510.69954217419877,
+     "y_um": -66.34366950396856,
+     "label": "relief",
+     "p_label": 1.0,
+     "composition_share": -0.019628754670621362,
+     "relief_share": 0.9855123301293343
+    },
+    {
+     "id": 245,
+     "polarity": "dark",
+     "area_um2": 1.1030049068087107,
+     "x_um": -509.4012918646454,
+     "y_um": -66.7921028665243,
+     "label": "relief",
+     "p_label": 0.9583333333333334,
+     "composition_share": 0.024626748689234142,
+     "relief_share": 0.6652175008698809
+    },
+    {
+     "id": 55,
+     "polarity": "bright",
+     "area_um2": 1.1991971951931912,
+     "x_um": -509.6001127474608,
+     "y_um": -67.4071414842989,
+     "label": "relief",
+     "p_label": 1.0,
+     "composition_share": -0.019853269931717085,
+     "relief_share": 0.8391911798781989
+    },
+    {
+     "id": 38,
+     "polarity": "bright",
+     "area_um2": 2.1162303444585726,
+     "x_um": -508.06204705253236,
+     "y_um": -70.75236192755855,
+     "label": "relief",
+     "p_label": 1.0,
+     "composition_share": -0.01095728949460152,
+     "relief_share": 0.820545664069635
+    }
+   ]
+  },
+  {
+   "sample": "wire",
+   "channel": "SE",
+   "n_features": 204,
+   "n_explained": 15,
+   "label_counts": {
+    "missing evidence": 189,
+    "relief": 8,
+    "both": 5,
+    "unexplained": 2
+   },
+   "mean_p_label": 0.9083333333333335,
+   "cv_r2": 0.8747080328333449,
+   "evidence_weights": {
+    "material": 0.3467565731320346,
+    "relief: slope": 0.08288270050184877,
+    "relief: shape": 0.3420672471017047,
+    "material x relief": 0.11136169431454454,
+    "total R2": 0.8830682150501327
+   },
+   "top_features": [
+    {
+     "id": 83,
+     "polarity": "dark",
+     "area_um2": 2.1744,
+     "x_um": -10.204596826838738,
+     "y_um": -43.85508801893683,
+     "label": "relief",
+     "p_label": 1.0,
+     "composition_share": -0.05585772016432707,
+     "relief_share": 0.8045660187861055
+    },
+    {
+     "id": 85,
+     "polarity": "dark",
+     "area_um2": 1.0296,
+     "x_um": -6.466348551934832,
+     "y_um": -43.17022926841583,
+     "label": "unexplained",
+     "p_label": 1.0,
+     "composition_share": 0.13953233183599997,
+     "relief_share": 0.23576807281349296
+    },
+    {
+     "id": 4,
+     "polarity": "bright",
+     "area_um2": 1.1844,
+     "x_um": -9.767317795457267,
+     "y_um": -44.60673871641464,
+     "label": "relief",
+     "p_label": 0.8333333333333334,
+     "composition_share": 0.1810540706153882,
+     "relief_share": 0.5133707758139371
+    },
+    {
+     "id": 115,
+     "polarity": "dark",
+     "area_um2": 0.6408,
+     "x_um": 1.318435764871957,
+     "y_um": -35.088448015960424,
+     "label": "unexplained",
+     "p_label": 1.0,
+     "composition_share": 0.09460647304513975,
+     "relief_share": -0.06371169861447659
+    },
+    {
+     "id": 121,
+     "polarity": "dark",
+     "area_um2": 0.6408,
+     "x_um": -3.0288676059145594,
+     "y_um": -33.75159408337615,
+     "label": "relief",
+     "p_label": 0.7083333333333334,
+     "composition_share": 0.23491308629922997,
+     "relief_share": 0.6392933307216655
+    }
+   ]
+  }
+ ]
+}

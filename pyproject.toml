@@ -1,0 +1,57 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "clear-microscopy"
+version = "1.0.0"
+description = "Check, link, explain, anchor, recommend: a physics-guided AI workflow for correlative SEM, EDS and AFM."
+readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE"]
+authors = [{ name = "Sushant Sinha" }]
+requires-python = ">=3.11,<3.12"
+classifiers = [
+    "Programming Language :: Python :: 3.11",
+    "Topic :: Scientific/Engineering :: Physics",
+    "Topic :: Scientific/Engineering :: Image Processing",
+]
+dependencies = [
+    "numpy>=2.4,<3",
+    "scipy>=1.17,<2",
+    "pandas>=3.1,<4",
+    "matplotlib>=3.11,<4",
+    "scikit-image>=0.26,<0.27",
+    "tifffile>=2026.3",
+    "h5py>=3.16,<4",
+    "pillow>=13,<14",
+    "anthropic>=2.21,<3",
+    "python-dotenv>=1,<2",
+    "streamlit>=1.68,<2",
+]
+
+[project.optional-dependencies]
+dev = ["pytest", "ruff", "jupyter", "nbconvert", "ipykernel"]
+
+[project.urls]
+Repository = "https://github.com/sushant-k-sinha/clear-microscopy"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+clear_microscopy = ["*.json"]
+
+[tool.ruff]
+line-length = 120
+target-version = "py311"
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I", "B", "UP", "NPY", "SIM"]
+
+[tool.ruff.lint.isort]
+known-first-party = ["clear_microscopy", "common"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"

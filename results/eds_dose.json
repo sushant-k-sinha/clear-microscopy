@@ -1,0 +1,986 @@
+{
+ "protocol": "(fixed before the first run, Dec 17, 2026):\n- The audit works on the summed spectrum of each spectrum image. That sum is binomially thinned to 1, 3, 10 and 30%\n  of its counts, 10 seeds per dose, with the live time scaled alike: a shorter acquisition at the same count rate.\n  The recorded spectrum is the 100% point.\n- The audit of scripts/run_eds_audit.py runs unchanged on each thinned spectrum, for all three samples.\n- On the wire, the filament spectrum of scripts/run_ta_escape.py is thinned the same way, and the free Ta M fit, the\n  Ta L fit and the fit with the Sn L escape fixed at the Reed-Ware fraction are repeated. The line shape stays the one\n  fitted on the full field, so only counting statistics change.\n- Metrics: per element and dose, the share of seeds that keep the full-dose verdict and the verdicts seen; for Ta, the\n  free-fit Ta M / Sn L ratio, the Ta M counts at the predicted escape and the Ta L counts, each in standard errors.\n- The certified-spectra half of the plan is not run.\n- No gate: the result states below which dose the audit's verdicts stop being stable.",
+ "stability": [
+  {
+   "sample": "brass",
+   "element": "Cu",
+   "dose": 0.01,
+   "full_dose_verdict": "real (matrix element)",
+   "kept": 1.0,
+   "verdicts": {
+    "real (matrix element)": 10
+   },
+   "median_counts": 598235.5
+  },
+  {
+   "sample": "brass",
+   "element": "Cu",
+   "dose": 0.03,
+   "full_dose_verdict": "real (matrix element)",
+   "kept": 1.0,
+   "verdicts": {
+    "real (matrix element)": 10
+   },
+   "median_counts": 1794247.5
+  },
+  {
+   "sample": "brass",
+   "element": "Cu",
+   "dose": 0.1,
+   "full_dose_verdict": "real (matrix element)",
+   "kept": 1.0,
+   "verdicts": {
+    "real (matrix element)": 10
+   },
+   "median_counts": 5979948.0
+  },
+  {
+   "sample": "brass",
+   "element": "Cu",
+   "dose": 0.3,
+   "full_dose_verdict": "real (matrix element)",
+   "kept": 1.0,
+   "verdicts": {
+    "real (matrix element)": 10
+   },
+   "median_counts": 17937257.5
+  },
+  {
+   "sample": "brass",
+   "element": "Zn",
+   "dose": 0.01,
+   "full_dose_verdict": "real (matrix element)",
+   "kept": 1.0,
+   "verdicts": {
+    "real (matrix element)": 10
+   },
+   "median_counts": 598235.5
+  },
+  {
+   "sample": "brass",
+   "element": "Zn",
+   "dose": 0.03,
+   "full_dose_verdict": "real (matrix element)",
+   "kept": 1.0,
+   "verdicts": {
+    "real (matrix element)": 10
+   },
+   "median_counts": 1794247.5
+  },
+  {
+   "sample": "brass",
+   "element": "Zn",
+   "dose": 0.1,
+   "full_dose_verdict": "real (matrix element)",
+   "kept": 1.0,
+   "verdicts": {
+    "real (matrix element)": 10
+   },
+   "median_counts": 5979948.0
+  },
+  {
+   "sample": "brass",
+   "element": "Zn",
+   "dose": 0.3,
+   "full_dose_verdict": "real (matrix element)",
+   "kept": 1.0,
+   "verdicts": {
+    "real (matrix element)": 10
+   },
+   "median_counts": 17937257.5
+  },
+  {
+   "sample": "polymer",
+   "element": "Al",
+   "dose": 0.01,
+   "full_dose_verdict": "not detected",
+   "kept": 0.9,
+   "verdicts": {
+    "not detected": 9,
+    "uncertain": 1
+   },
+   "median_counts": 808718.0
+  },
+  {
+   "sample": "polymer",
+   "element": "Al",
+   "dose": 0.03,
+   "full_dose_verdict": "not detected",
+   "kept": 1.0,
+   "verdicts": {
+    "not detected": 10
+   },
+   "median_counts": 2424165.0
+  },
+  {
+   "sample": "polymer",
+   "element": "Al",
+   "dose": 0.1,
+   "full_dose_verdict": "not detected",
+   "kept": 0.9,
+   "verdicts": {
+    "not detected": 9,
+    "uncertain": 1
+   },
+   "median_counts": 8086205.5
+  },
+  {
+   "sample": "polymer",
+   "element": "Al",
+   "dose": 0.3,
+   "full_dose_verdict": "not detected",
+   "kept": 1.0,
+   "verdicts": {
+    "not detected": 10
+   },
+   "median_counts": 24255560.0
+  },
+  {
+   "sample": "polymer",
+   "element": "Co",
+   "dose": 0.01,
+   "full_dose_verdict": "not detected",
+   "kept": 1.0,
+   "verdicts": {
+    "not detected": 10
+   },
+   "median_counts": 808718.0
+  },
+  {
+   "sample": "polymer",
+   "element": "Co",
+   "dose": 0.03,
+   "full_dose_verdict": "not detected",
+   "kept": 1.0,
+   "verdicts": {
+    "not detected": 10
+   },
+   "median_counts": 2424165.0
+  },
+  {
+   "sample": "polymer",
+   "element": "Co",
+   "dose": 0.1,
+   "full_dose_verdict": "not detected",
+   "kept": 1.0,
+   "verdicts": {
+    "not detected": 10
+   },
+   "median_counts": 8086205.5
+  },
+  {
+   "sample": "polymer",
+   "element": "Co",
+   "dose": 0.3,
+   "full_dose_verdict": "not detected",
+   "kept": 1.0,
+   "verdicts": {
+    "not detected": 10
+   },
+   "median_counts": 24255560.0
+  },
+  {
+   "sample": "polymer",
+   "element": "Fe",
+   "dose": 0.01,
+   "full_dose_verdict": "not detected",
+   "kept": 1.0,
+   "verdicts": {
+    "not detected": 10
+   },
+   "median_counts": 808718.0
+  },
+  {
+   "sample": "polymer",
+   "element": "Fe",
+   "dose": 0.03,
+   "full_dose_verdict": "not detected",
+   "kept": 0.9,
+   "verdicts": {
+    "not detected": 9,
+    "uncertain": 1
+   },
+   "median_counts": 2424165.0
+  },
+  {
+   "sample": "polymer",
+   "element": "Fe",
+   "dose": 0.1,
+   "full_dose_verdict": "not detected",
+   "kept": 1.0,
+   "verdicts": {
+    "not detected": 10
+   },
+   "median_counts": 8086205.5
+  },
+  {
+   "sample": "polymer",
+   "element": "Fe",
+   "dose": 0.3,
+   "full_dose_verdict": "not detected",
+   "kept": 1.0,
+   "verdicts": {
+    "not detected": 10
+   },
+   "median_counts": 24255560.0
+  },
+  {
+   "sample": "polymer",
+   "element": "Mg",
+   "dose": 0.01,
+   "full_dose_verdict": "not detected",
+   "kept": 1.0,
+   "verdicts": {
+    "not detected": 10
+   },
+   "median_counts": 808718.0
+  },
+  {
+   "sample": "polymer",
+   "element": "Mg",
+   "dose": 0.03,
+   "full_dose_verdict": "not detected",
+   "kept": 1.0,
+   "verdicts": {
+    "not detected": 10
+   },
+   "median_counts": 2424165.0
+  },
+  {
+   "sample": "polymer",
+   "element": "Mg",
+   "dose": 0.1,
+   "full_dose_verdict": "not detected",
+   "kept": 1.0,
+   "verdicts": {
+    "not detected": 10
+   },
+   "median_counts": 8086205.5
+  },
+  {
+   "sample": "polymer",
+   "element": "Mg",
+   "dose": 0.3,
+   "full_dose_verdict": "not detected",
+   "kept": 1.0,
+   "verdicts": {
+    "not detected": 10
+   },
+   "median_counts": 24255560.0
+  },
+  {
+   "sample": "polymer",
+   "element": "N",
+   "dose": 0.01,
+   "full_dose_verdict": "not detected",
+   "kept": 1.0,
+   "verdicts": {
+    "not detected": 10
+   },
+   "median_counts": 808718.0
+  },
+  {
+   "sample": "polymer",
+   "element": "N",
+   "dose": 0.03,
+   "full_dose_verdict": "not detected",
+   "kept": 1.0,
+   "verdicts": {
+    "not detected": 10
+   },
+   "median_counts": 2424165.0
+  },
+  {
+   "sample": "polymer",
+   "element": "N",
+   "dose": 0.1,
+   "full_dose_verdict": "not detected",
+   "kept": 1.0,
+   "verdicts": {
+    "not detected": 10
+   },
+   "median_counts": 8086205.5
+  },
+  {
+   "sample": "polymer",
+   "element": "N",
+   "dose": 0.3,
+   "full_dose_verdict": "not detected",
+   "kept": 1.0,
+   "verdicts": {
+    "not detected": 10
+   },
+   "median_counts": 24255560.0
+  },
+  {
+   "sample": "polymer",
+   "element": "Ne",
+   "dose": 0.01,
+   "full_dose_verdict": "uncertain",
+   "kept": 0.5,
+   "verdicts": {
+    "uncertain": 5,
+    "not detected": 5
+   },
+   "median_counts": 808718.0
+  },
+  {
+   "sample": "polymer",
+   "element": "Ne",
+   "dose": 0.03,
+   "full_dose_verdict": "uncertain",
+   "kept": 0.3,
+   "verdicts": {
+    "not detected": 7,
+    "uncertain": 3
+   },
+   "median_counts": 2424165.0
+  },
+  {
+   "sample": "polymer",
+   "element": "Ne",
+   "dose": 0.1,
+   "full_dose_verdict": "uncertain",
+   "kept": 0.9,
+   "verdicts": {
+    "uncertain": 9,
+    "not detected": 1
+   },
+   "median_counts": 8086205.5
+  },
+  {
+   "sample": "polymer",
+   "element": "Ne",
+   "dose": 0.3,
+   "full_dose_verdict": "uncertain",
+   "kept": 1.0,
+   "verdicts": {
+    "uncertain": 10
+   },
+   "median_counts": 24255560.0
+  },
+  {
+   "sample": "polymer",
+   "element": "Ni",
+   "dose": 0.01,
+   "full_dose_verdict": "not detected",
+   "kept": 1.0,
+   "verdicts": {
+    "not detected": 10
+   },
+   "median_counts": 808718.0
+  },
+  {
+   "sample": "polymer",
+   "element": "Ni",
+   "dose": 0.03,
+   "full_dose_verdict": "not detected",
+   "kept": 1.0,
+   "verdicts": {
+    "not detected": 10
+   },
+   "median_counts": 2424165.0
+  },
+  {
+   "sample": "polymer",
+   "element": "Ni",
+   "dose": 0.1,
+   "full_dose_verdict": "not detected",
+   "kept": 1.0,
+   "verdicts": {
+    "not detected": 10
+   },
+   "median_counts": 8086205.5
+  },
+  {
+   "sample": "polymer",
+   "element": "Ni",
+   "dose": 0.3,
+   "full_dose_verdict": "not detected",
+   "kept": 1.0,
+   "verdicts": {
+    "not detected": 10
+   },
+   "median_counts": 24255560.0
+  },
+  {
+   "sample": "polymer",
+   "element": "Rh",
+   "dose": 0.01,
+   "full_dose_verdict": "not detected",
+   "kept": 1.0,
+   "verdicts": {
+    "not detected": 10
+   },
+   "median_counts": 808718.0
+  },
+  {
+   "sample": "polymer",
+   "element": "Rh",
+   "dose": 0.03,
+   "full_dose_verdict": "not detected",
+   "kept": 0.9,
+   "verdicts": {
+    "not detected": 9,
+    "uncertain": 1
+   },
+   "median_counts": 2424165.0
+  },
+  {
+   "sample": "polymer",
+   "element": "Rh",
+   "dose": 0.1,
+   "full_dose_verdict": "not detected",
+   "kept": 1.0,
+   "verdicts": {
+    "not detected": 10
+   },
+   "median_counts": 8086205.5
+  },
+  {
+   "sample": "polymer",
+   "element": "Rh",
+   "dose": 0.3,
+   "full_dose_verdict": "not detected",
+   "kept": 1.0,
+   "verdicts": {
+    "not detected": 10
+   },
+   "median_counts": 24255560.0
+  },
+  {
+   "sample": "polymer",
+   "element": "Sc",
+   "dose": 0.01,
+   "full_dose_verdict": "not detected",
+   "kept": 1.0,
+   "verdicts": {
+    "not detected": 10
+   },
+   "median_counts": 808718.0
+  },
+  {
+   "sample": "polymer",
+   "element": "Sc",
+   "dose": 0.03,
+   "full_dose_verdict": "not detected",
+   "kept": 1.0,
+   "verdicts": {
+    "not detected": 10
+   },
+   "median_counts": 2424165.0
+  },
+  {
+   "sample": "polymer",
+   "element": "Sc",
+   "dose": 0.1,
+   "full_dose_verdict": "not detected",
+   "kept": 1.0,
+   "verdicts": {
+    "not detected": 10
+   },
+   "median_counts": 8086205.5
+  },
+  {
+   "sample": "polymer",
+   "element": "Sc",
+   "dose": 0.3,
+   "full_dose_verdict": "not detected",
+   "kept": 1.0,
+   "verdicts": {
+    "not detected": 10
+   },
+   "median_counts": 24255560.0
+  },
+  {
+   "sample": "polymer",
+   "element": "Si",
+   "dose": 0.01,
+   "full_dose_verdict": "real (matrix element)",
+   "kept": 1.0,
+   "verdicts": {
+    "real (matrix element)": 10
+   },
+   "median_counts": 808718.0
+  },
+  {
+   "sample": "polymer",
+   "element": "Si",
+   "dose": 0.03,
+   "full_dose_verdict": "real (matrix element)",
+   "kept": 1.0,
+   "verdicts": {
+    "real (matrix element)": 10
+   },
+   "median_counts": 2424165.0
+  },
+  {
+   "sample": "polymer",
+   "element": "Si",
+   "dose": 0.1,
+   "full_dose_verdict": "real (matrix element)",
+   "kept": 1.0,
+   "verdicts": {
+    "real (matrix element)": 10
+   },
+   "median_counts": 8086205.5
+  },
+  {
+   "sample": "polymer",
+   "element": "Si",
+   "dose": 0.3,
+   "full_dose_verdict": "real (matrix element)",
+   "kept": 1.0,
+   "verdicts": {
+    "real (matrix element)": 10
+   },
+   "median_counts": 24255560.0
+  },
+  {
+   "sample": "polymer",
+   "element": "Xe",
+   "dose": 0.01,
+   "full_dose_verdict": "not detected",
+   "kept": 1.0,
+   "verdicts": {
+    "not detected": 10
+   },
+   "median_counts": 808718.0
+  },
+  {
+   "sample": "polymer",
+   "element": "Xe",
+   "dose": 0.03,
+   "full_dose_verdict": "not detected",
+   "kept": 1.0,
+   "verdicts": {
+    "not detected": 10
+   },
+   "median_counts": 2424165.0
+  },
+  {
+   "sample": "polymer",
+   "element": "Xe",
+   "dose": 0.1,
+   "full_dose_verdict": "not detected",
+   "kept": 1.0,
+   "verdicts": {
+    "not detected": 10
+   },
+   "median_counts": 8086205.5
+  },
+  {
+   "sample": "polymer",
+   "element": "Xe",
+   "dose": 0.3,
+   "full_dose_verdict": "not detected",
+   "kept": 1.0,
+   "verdicts": {
+    "not detected": 10
+   },
+   "median_counts": 24255560.0
+  },
+  {
+   "sample": "polymer",
+   "element": "Zn",
+   "dose": 0.01,
+   "full_dose_verdict": "not detected",
+   "kept": 1.0,
+   "verdicts": {
+    "not detected": 10
+   },
+   "median_counts": 808718.0
+  },
+  {
+   "sample": "polymer",
+   "element": "Zn",
+   "dose": 0.03,
+   "full_dose_verdict": "not detected",
+   "kept": 1.0,
+   "verdicts": {
+    "not detected": 10
+   },
+   "median_counts": 2424165.0
+  },
+  {
+   "sample": "polymer",
+   "element": "Zn",
+   "dose": 0.1,
+   "full_dose_verdict": "not detected",
+   "kept": 1.0,
+   "verdicts": {
+    "not detected": 10
+   },
+   "median_counts": 8086205.5
+  },
+  {
+   "sample": "polymer",
+   "element": "Zn",
+   "dose": 0.3,
+   "full_dose_verdict": "not detected",
+   "kept": 1.0,
+   "verdicts": {
+    "not detected": 10
+   },
+   "median_counts": 24255560.0
+  },
+  {
+   "sample": "wire",
+   "element": "Cu",
+   "dose": 0.01,
+   "full_dose_verdict": "real (matrix element)",
+   "kept": 1.0,
+   "verdicts": {
+    "real (matrix element)": 10
+   },
+   "median_counts": 300185.5
+  },
+  {
+   "sample": "wire",
+   "element": "Cu",
+   "dose": 0.03,
+   "full_dose_verdict": "real (matrix element)",
+   "kept": 1.0,
+   "verdicts": {
+    "real (matrix element)": 10
+   },
+   "median_counts": 900495.0
+  },
+  {
+   "sample": "wire",
+   "element": "Cu",
+   "dose": 0.1,
+   "full_dose_verdict": "real (matrix element)",
+   "kept": 1.0,
+   "verdicts": {
+    "real (matrix element)": 10
+   },
+   "median_counts": 3001342.5
+  },
+  {
+   "sample": "wire",
+   "element": "Cu",
+   "dose": 0.3,
+   "full_dose_verdict": "real (matrix element)",
+   "kept": 1.0,
+   "verdicts": {
+    "real (matrix element)": 10
+   },
+   "median_counts": 9003326.0
+  },
+  {
+   "sample": "wire",
+   "element": "Nb",
+   "dose": 0.01,
+   "full_dose_verdict": "real (matrix element)",
+   "kept": 1.0,
+   "verdicts": {
+    "real (matrix element)": 10
+   },
+   "median_counts": 300185.5
+  },
+  {
+   "sample": "wire",
+   "element": "Nb",
+   "dose": 0.03,
+   "full_dose_verdict": "real (matrix element)",
+   "kept": 1.0,
+   "verdicts": {
+    "real (matrix element)": 10
+   },
+   "median_counts": 900495.0
+  },
+  {
+   "sample": "wire",
+   "element": "Nb",
+   "dose": 0.1,
+   "full_dose_verdict": "real (matrix element)",
+   "kept": 1.0,
+   "verdicts": {
+    "real (matrix element)": 10
+   },
+   "median_counts": 3001342.5
+  },
+  {
+   "sample": "wire",
+   "element": "Nb",
+   "dose": 0.3,
+   "full_dose_verdict": "real (matrix element)",
+   "kept": 1.0,
+   "verdicts": {
+    "real (matrix element)": 10
+   },
+   "median_counts": 9003326.0
+  },
+  {
+   "sample": "wire",
+   "element": "Si",
+   "dose": 0.01,
+   "full_dose_verdict": "real",
+   "kept": 1.0,
+   "verdicts": {
+    "real": 10
+   },
+   "median_counts": 300185.5
+  },
+  {
+   "sample": "wire",
+   "element": "Si",
+   "dose": 0.03,
+   "full_dose_verdict": "real",
+   "kept": 1.0,
+   "verdicts": {
+    "real": 10
+   },
+   "median_counts": 900495.0
+  },
+  {
+   "sample": "wire",
+   "element": "Si",
+   "dose": 0.1,
+   "full_dose_verdict": "real",
+   "kept": 1.0,
+   "verdicts": {
+    "real": 10
+   },
+   "median_counts": 3001342.5
+  },
+  {
+   "sample": "wire",
+   "element": "Si",
+   "dose": 0.3,
+   "full_dose_verdict": "real",
+   "kept": 1.0,
+   "verdicts": {
+    "real": 10
+   },
+   "median_counts": 9003326.0
+  },
+  {
+   "sample": "wire",
+   "element": "Sn",
+   "dose": 0.01,
+   "full_dose_verdict": "real (matrix element)",
+   "kept": 1.0,
+   "verdicts": {
+    "real (matrix element)": 10
+   },
+   "median_counts": 300185.5
+  },
+  {
+   "sample": "wire",
+   "element": "Sn",
+   "dose": 0.03,
+   "full_dose_verdict": "real (matrix element)",
+   "kept": 1.0,
+   "verdicts": {
+    "real (matrix element)": 10
+   },
+   "median_counts": 900495.0
+  },
+  {
+   "sample": "wire",
+   "element": "Sn",
+   "dose": 0.1,
+   "full_dose_verdict": "real (matrix element)",
+   "kept": 1.0,
+   "verdicts": {
+    "real (matrix element)": 10
+   },
+   "median_counts": 3001342.5
+  },
+  {
+   "sample": "wire",
+   "element": "Sn",
+   "dose": 0.3,
+   "full_dose_verdict": "real (matrix element)",
+   "kept": 1.0,
+   "verdicts": {
+    "real (matrix element)": 10
+   },
+   "median_counts": 9003326.0
+  },
+  {
+   "sample": "wire",
+   "element": "Ta",
+   "dose": 0.01,
+   "full_dose_verdict": "misidentified (confirming line absent)",
+   "kept": 1.0,
+   "verdicts": {
+    "misidentified (confirming line absent)": 10
+   },
+   "median_counts": 300185.5
+  },
+  {
+   "sample": "wire",
+   "element": "Ta",
+   "dose": 0.03,
+   "full_dose_verdict": "misidentified (confirming line absent)",
+   "kept": 1.0,
+   "verdicts": {
+    "misidentified (confirming line absent)": 10
+   },
+   "median_counts": 900495.0
+  },
+  {
+   "sample": "wire",
+   "element": "Ta",
+   "dose": 0.1,
+   "full_dose_verdict": "misidentified (confirming line absent)",
+   "kept": 1.0,
+   "verdicts": {
+    "misidentified (confirming line absent)": 10
+   },
+   "median_counts": 3001342.5
+  },
+  {
+   "sample": "wire",
+   "element": "Ta",
+   "dose": 0.3,
+   "full_dose_verdict": "misidentified (confirming line absent)",
+   "kept": 1.0,
+   "verdicts": {
+    "misidentified (confirming line absent)": 10
+   },
+   "median_counts": 9003326.0
+  },
+  {
+   "sample": "wire",
+   "element": "Ti",
+   "dose": 0.01,
+   "full_dose_verdict": "real",
+   "kept": 0.1,
+   "verdicts": {
+    "uncertain": 8,
+    "not detected": 1,
+    "real": 1
+   },
+   "median_counts": 300185.5
+  },
+  {
+   "sample": "wire",
+   "element": "Ti",
+   "dose": 0.03,
+   "full_dose_verdict": "real",
+   "kept": 1.0,
+   "verdicts": {
+    "real": 10
+   },
+   "median_counts": 900495.0
+  },
+  {
+   "sample": "wire",
+   "element": "Ti",
+   "dose": 0.1,
+   "full_dose_verdict": "real",
+   "kept": 1.0,
+   "verdicts": {
+    "real": 10
+   },
+   "median_counts": 3001342.5
+  },
+  {
+   "sample": "wire",
+   "element": "Ti",
+   "dose": 0.3,
+   "full_dose_verdict": "real",
+   "kept": 1.0,
+   "verdicts": {
+    "real": 10
+   },
+   "median_counts": 9003326.0
+  }
+ ],
+ "tantalum": [
+  {
+   "dose": 0.01,
+   "filament_counts_median": 205377.0,
+   "filament_counts_min": 204044.0,
+   "filament_counts_max": 206583.0,
+   "ta_m_over_sn_l_median": 0.005050978311498085,
+   "ta_m_over_sn_l_min": 0.0,
+   "ta_m_over_sn_l_max": 0.029663397121988767,
+   "ta_m_free_z_median": 0.13840557579878052,
+   "ta_m_free_z_min": 0.0,
+   "ta_m_free_z_max": 1.064619285180658,
+   "ta_m_at_predicted_escape_z_median": 0.0,
+   "ta_m_at_predicted_escape_z_min": 0.0,
+   "ta_m_at_predicted_escape_z_max": 2.0339929288650125,
+   "ta_l_z_median": 0.0,
+   "ta_l_z_min": 0.0,
+   "ta_l_z_max": 0.7922799855657059
+  },
+  {
+   "dose": 0.03,
+   "filament_counts_median": 616255.5,
+   "filament_counts_min": 615499.0,
+   "filament_counts_max": 617246.0,
+   "ta_m_over_sn_l_median": 0.00897063831940461,
+   "ta_m_over_sn_l_min": 0.0,
+   "ta_m_over_sn_l_max": 0.042958283239966054,
+   "ta_m_free_z_median": 0.5555085764589232,
+   "ta_m_free_z_min": 0.0,
+   "ta_m_free_z_max": 1.5078952150187763,
+   "ta_m_at_predicted_escape_z_median": 0.0,
+   "ta_m_at_predicted_escape_z_min": 0.0,
+   "ta_m_at_predicted_escape_z_max": 2.153041799812408,
+   "ta_l_z_median": 0.0,
+   "ta_l_z_min": 0.0,
+   "ta_l_z_max": 0.0
+  },
+  {
+   "dose": 0.1,
+   "filament_counts_median": 2054389.5,
+   "filament_counts_min": 2053039.0,
+   "filament_counts_max": 2057439.0,
+   "ta_m_over_sn_l_median": 0.007715004459779601,
+   "ta_m_over_sn_l_min": 0.0,
+   "ta_m_over_sn_l_max": 0.01742028436728684,
+   "ta_m_free_z_median": 0.8677367735255346,
+   "ta_m_free_z_min": 0.0,
+   "ta_m_free_z_max": 1.628709031440414,
+   "ta_m_at_predicted_escape_z_median": 0.0,
+   "ta_m_at_predicted_escape_z_min": 0.0,
+   "ta_m_at_predicted_escape_z_max": 0.5226371040735047,
+   "ta_l_z_median": 0.0,
+   "ta_l_z_min": 0.0,
+   "ta_l_z_max": 0.0
+  },
+  {
+   "dose": 0.3,
+   "filament_counts_median": 6162609.5,
+   "filament_counts_min": 6159087.0,
+   "filament_counts_max": 6164660.0,
+   "ta_m_over_sn_l_median": 0.01590173875048722,
+   "ta_m_over_sn_l_min": 0.005791368693011033,
+   "ta_m_over_sn_l_max": 0.023191171911493697,
+   "ta_m_free_z_median": 2.1598431842527264,
+   "ta_m_free_z_min": 1.0748639804507663,
+   "ta_m_free_z_max": 3.0061380179007364,
+   "ta_m_at_predicted_escape_z_median": 0.2973873269576212,
+   "ta_m_at_predicted_escape_z_min": 0.0,
+   "ta_m_at_predicted_escape_z_max": 2.227066825972744,
+   "ta_l_z_median": 0.0,
+   "ta_l_z_min": 0.0,
+   "ta_l_z_max": 0.0
+  },
+  {
+   "dose": 1.0,
+   "filament_counts_median": 20546071.0,
+   "filament_counts_min": 20546071.0,
+   "filament_counts_max": 20546071.0,
+   "ta_m_over_sn_l_median": 0.009056696722735376,
+   "ta_m_over_sn_l_min": 0.009056696722735376,
+   "ta_m_over_sn_l_max": 0.009056696722735376,
+   "ta_m_free_z_median": 3.1842838640651077,
+   "ta_m_free_z_min": 3.1842838640651077,
+   "ta_m_free_z_max": 3.1842838640651077,
+   "ta_m_at_predicted_escape_z_median": 0.0,
+   "ta_m_at_predicted_escape_z_min": 0.0,
+   "ta_m_at_predicted_escape_z_max": 0.0,
+   "ta_l_z_median": 0.0,
+   "ta_l_z_min": 0.0,
+   "ta_l_z_max": 0.0
+  }
+ ]
+}

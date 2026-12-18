@@ -1,0 +1,195 @@
+[
+ {
+  "sample": "brass",
+  "task": "alpha phase from BSD sum, 2 um",
+  "metric": "auc",
+  "as_shipped": 0.6275067384417281,
+  "registered": 0.8806593601506741,
+  "ci95": [
+   0.8648627958636548,
+   0.8867500821982075
+  ]
+ },
+ {
+  "sample": "brass",
+  "task": "alpha phase from BSD sum, 2 um",
+  "metric": "iou",
+  "as_shipped": 0.3942019889929516,
+  "registered": 0.7404696871763864,
+  "ci95": [
+   0.7194652450767302,
+   0.7432248731902288
+  ]
+ },
+ {
+  "sample": "brass",
+  "task": "alpha phase from SE, 2 um",
+  "metric": "auc",
+  "as_shipped": 0.43106276536143695,
+  "registered": 0.35980855271907797,
+  "ci95": [
+   0.357233522510749,
+   0.3636868677812258
+  ]
+ },
+ {
+  "sample": "brass",
+  "task": "alpha phase from SE, 2 um",
+  "metric": "iou",
+  "as_shipped": 0.2505940749481707,
+  "registered": 0.23965526629737985,
+  "ci95": [
+   0.2380152658578443,
+   0.24088683997745575
+  ]
+ },
+ {
+  "sample": "brass",
+  "task": "steep relief from BSD slope magnitude",
+  "metric": "auc",
+  "as_shipped": 0.3975704364252593,
+  "registered": 0.6311219242915028,
+  "ci95": [
+   0.6202385054606431,
+   0.6382229256382087
+  ]
+ },
+ {
+  "sample": "brass",
+  "task": "steep relief from BSD slope magnitude",
+  "metric": "iou",
+  "as_shipped": 0.107300403852128,
+  "registered": 0.29610668961066894,
+  "ci95": [
+   0.2856601865987467,
+   0.30134136792902294
+  ]
+ },
+ {
+  "sample": "brass",
+  "task": "steep relief from SE edges",
+  "metric": "auc",
+  "as_shipped": 0.4964476372607681,
+  "registered": 0.7618977820352832,
+  "ci95": [
+   0.7555090821080352,
+   0.7675878975088292
+  ]
+ },
+ {
+  "sample": "brass",
+  "task": "steep relief from SE edges",
+  "metric": "iou",
+  "as_shipped": 0.14958395149325937,
+  "registered": 0.38847240997910776,
+  "ci95": [
+   0.3796370754421145,
+   0.39422155156573374
+  ]
+ },
+ {
+  "sample": "polymer",
+  "task": "LDPE domains from BSD sum",
+  "metric": "auc",
+  "as_shipped": 0.5090149473682788,
+  "registered": 0.9669032757207248,
+  "ci95": [
+   0.9585012802536906,
+   0.9659661399106733
+  ],
+  "n_domains": 40
+ },
+ {
+  "sample": "polymer",
+  "task": "LDPE domains from BSD sum",
+  "metric": "iou",
+  "as_shipped": 0.06544165054803353,
+  "registered": 0.5762203436051269,
+  "ci95": [
+   0.5411908878604617,
+   0.5795959857397942
+  ],
+  "n_domains": 40
+ },
+ {
+  "sample": "polymer",
+  "task": "LDPE domains from BSD sum",
+  "metric": "domain_recall",
+  "as_shipped": 0.1,
+  "registered": 0.975,
+  "ci95": [
+   0.9523809523809523,
+   1.0
+  ],
+  "n_domains": 40
+ },
+ {
+  "sample": "polymer",
+  "task": "LDPE domains from SE 7.5 kV",
+  "metric": "auc",
+  "as_shipped": 0.4747978023198205,
+  "registered": 0.8753463195090944,
+  "ci95": [
+   0.8540365904814642,
+   0.882210395267556
+  ],
+  "n_domains": 40
+ },
+ {
+  "sample": "polymer",
+  "task": "LDPE domains from SE 7.5 kV",
+  "metric": "iou",
+  "as_shipped": 0.05438051067733551,
+  "registered": 0.38337056941005976,
+  "ci95": [
+   0.36082258347821944,
+   0.38959083102607767
+  ],
+  "n_domains": 40
+ },
+ {
+  "sample": "polymer",
+  "task": "LDPE domains from SE 7.5 kV",
+  "metric": "domain_recall",
+  "as_shipped": 0.075,
+  "registered": 0.925,
+  "ci95": [
+   0.8884756097560975,
+   0.9285714285714286
+  ],
+  "n_domains": 40
+ },
+ {
+  "sample": "wire",
+  "task": "Nb bundles from SE",
+  "metric": "auc",
+  "as_shipped": 0.5535996852123418,
+  "registered": 0.9029839486497121,
+  "ci95": [
+   0.8965776510837288,
+   0.9032776877663947
+  ]
+ },
+ {
+  "sample": "wire",
+  "task": "Nb bundles from SE",
+  "metric": "iou",
+  "as_shipped": 0.4468923839893772,
+  "registered": 0.7454910519978524,
+  "ci95": [
+   0.7354507216819148,
+   0.7488122553141224
+  ]
+ },
+ {
+  "sample": "wire",
+  "task": "Nb bundles from SE",
+  "metric": "boundary_um",
+  "as_shipped": 0.32278773553399526,
+  "registered": 0.2066070820318568,
+  "ci95": [
+   0.20440284872634115,
+   0.21153908959900936
+  ]
+ }
+]

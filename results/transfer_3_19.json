@@ -1,0 +1,689 @@
+{
+ "starter_baselines": {
+  "fitted": {
+   "always_high": {
+    "mae_pp": 20.972919464111328,
+    "iou": 0.4972110746865172,
+    "coverage": 1.0,
+    "wrong_stop_fraction_of_all": 0.8333333333333334,
+    "cost_proxy": 10905190.4,
+    "per_specimen": [
+     {
+      "specimen": "AsCast",
+      "n_rois": 4,
+      "coverage": 1.0,
+      "mae_pp": 16.714906692504883,
+      "iou": 0.5454272445074473,
+      "wrong_stop_fraction_of_all": 0.75,
+      "wrong_stop_fraction_of_accepted": 0.75,
+      "cost_proxy": 10905190.4
+     },
+     {
+      "specimen": "Q980_0h_WC",
+      "n_rois": 4,
+      "coverage": 1.0,
+      "mae_pp": 33.72492790222168,
+      "iou": 0.4712660161955369,
+      "wrong_stop_fraction_of_all": 1.0,
+      "wrong_stop_fraction_of_accepted": 1.0,
+      "cost_proxy": 10905190.4
+     },
+     {
+      "specimen": "Q980_9h_AC",
+      "n_rois": 4,
+      "coverage": 1.0,
+      "mae_pp": 12.478923797607422,
+      "iou": 0.4749399633565674,
+      "wrong_stop_fraction_of_all": 0.75,
+      "wrong_stop_fraction_of_accepted": 0.75,
+      "cost_proxy": 10905190.4
+     }
+    ]
+   },
+   "always_low": {
+    "mae_pp": 20.058671633402508,
+    "iou": 0.4457670154537163,
+    "coverage": 1.0,
+    "wrong_stop_fraction_of_all": 0.75,
+    "cost_proxy": 419430.4000000001,
+    "per_specimen": [
+     {
+      "specimen": "AsCast",
+      "n_rois": 4,
+      "coverage": 1.0,
+      "mae_pp": 17.662954330444336,
+      "iou": 0.43058180370338645,
+      "wrong_stop_fraction_of_all": 0.5,
+      "wrong_stop_fraction_of_accepted": 0.5,
+      "cost_proxy": 419430.4
+     },
+     {
+      "specimen": "Q980_0h_WC",
+      "n_rois": 4,
+      "coverage": 1.0,
+      "mae_pp": 29.609036445617676,
+      "iou": 0.45843439977508327,
+      "wrong_stop_fraction_of_all": 1.0,
+      "wrong_stop_fraction_of_accepted": 1.0,
+      "cost_proxy": 419430.4
+     },
+     {
+      "specimen": "Q980_9h_AC",
+      "n_rois": 4,
+      "coverage": 1.0,
+      "mae_pp": 12.904024124145508,
+      "iou": 0.448284842882679,
+      "wrong_stop_fraction_of_all": 0.75,
+      "wrong_stop_fraction_of_accepted": 0.75,
+      "cost_proxy": 419430.4
+     }
+    ]
+   },
+   "quality_gate": {
+    "mae_pp": 22.349127133687336,
+    "iou": 0.4676039646743349,
+    "coverage": 1.0,
+    "wrong_stop_fraction_of_all": 0.9166666666666666,
+    "cost_proxy": 5662310.400000001,
+    "per_specimen": [
+     {
+      "specimen": "AsCast",
+      "n_rois": 4,
+      "coverage": 1.0,
+      "mae_pp": 19.694852828979492,
+      "iou": 0.48023766571302495,
+      "wrong_stop_fraction_of_all": 1.0,
+      "wrong_stop_fraction_of_accepted": 1.0,
+      "cost_proxy": 5662310.4
+     },
+     {
+      "specimen": "Q980_0h_WC",
+      "n_rois": 4,
+      "coverage": 1.0,
+      "mae_pp": 33.66539478302002,
+      "iou": 0.4525427772246924,
+      "wrong_stop_fraction_of_all": 1.0,
+      "wrong_stop_fraction_of_accepted": 1.0,
+      "cost_proxy": 5662310.4
+     },
+     {
+      "specimen": "Q980_9h_AC",
+      "n_rois": 4,
+      "coverage": 1.0,
+      "mae_pp": 13.6871337890625,
+      "iou": 0.47003145108528754,
+      "wrong_stop_fraction_of_all": 0.75,
+      "wrong_stop_fraction_of_accepted": 0.75,
+      "cost_proxy": 5662310.4
+     }
+    ]
+   },
+   "quality_gate_abstain": {
+    "mae_pp": 50.9033203125,
+    "iou": 0.12991003272741727,
+    "coverage": 0.08333333333333333,
+    "wrong_stop_fraction_of_all": 0.08333333333333333,
+    "cost_proxy": 5662310.400000001,
+    "per_specimen": [
+     {
+      "specimen": "AsCast",
+      "n_rois": 4,
+      "coverage": 0.25,
+      "mae_pp": 50.9033203125,
+      "iou": 0.12991003272741727,
+      "wrong_stop_fraction_of_all": 0.25,
+      "wrong_stop_fraction_of_accepted": 1.0,
+      "cost_proxy": 5662310.4
+     },
+     {
+      "specimen": "Q980_0h_WC",
+      "n_rois": 4,
+      "coverage": 0.0,
+      "mae_pp": null,
+      "iou": null,
+      "wrong_stop_fraction_of_all": 0.0,
+      "wrong_stop_fraction_of_accepted": null,
+      "cost_proxy": 5662310.4
+     },
+     {
+      "specimen": "Q980_9h_AC",
+      "n_rois": 4,
+      "coverage": 0.0,
+      "mae_pp": null,
+      "iou": null,
+      "wrong_stop_fraction_of_all": 0.0,
+      "wrong_stop_fraction_of_accepted": null,
+      "cost_proxy": 5662310.4
+     }
+    ]
+   },
+   "random_upgrade": {
+    "mae_pp": 19.47953701019287,
+    "iou": 0.4832498638705737,
+    "coverage": 1.0,
+    "wrong_stop_fraction_of_all": 0.6666666666666666,
+    "cost_proxy": 5662310.400000001,
+    "per_specimen": [
+     {
+      "specimen": "AsCast",
+      "n_rois": 4,
+      "coverage": 1.0,
+      "mae_pp": 14.683008193969727,
+      "iou": 0.49577138249780883,
+      "wrong_stop_fraction_of_all": 0.25,
+      "wrong_stop_fraction_of_accepted": 0.25,
+      "cost_proxy": 5662310.4
+     },
+     {
+      "specimen": "Q980_0h_WC",
+      "n_rois": 4,
+      "coverage": 1.0,
+      "mae_pp": 30.068469047546387,
+      "iou": 0.48394675802862464,
+      "wrong_stop_fraction_of_all": 1.0,
+      "wrong_stop_fraction_of_accepted": 1.0,
+      "cost_proxy": 5662310.4
+     },
+     {
+      "specimen": "Q980_9h_AC",
+      "n_rois": 4,
+      "coverage": 1.0,
+      "mae_pp": 13.6871337890625,
+      "iou": 0.47003145108528754,
+      "wrong_stop_fraction_of_all": 0.75,
+      "wrong_stop_fraction_of_accepted": 0.75,
+      "cost_proxy": 5662310.4
+     }
+    ]
+   },
+   "training_mean": {
+    "mae_pp": 14.259135723114014,
+    "iou": null,
+    "coverage": 1.0,
+    "wrong_stop_fraction_of_all": 1.0,
+    "cost_proxy": 419430.4000000001,
+    "per_specimen": [
+     {
+      "specimen": "AsCast",
+      "n_rois": 4,
+      "coverage": 1.0,
+      "mae_pp": 17.91452169418335,
+      "iou": null,
+      "wrong_stop_fraction_of_all": 1.0,
+      "wrong_stop_fraction_of_accepted": 1.0,
+      "cost_proxy": 419430.4
+     },
+     {
+      "specimen": "Q980_0h_WC",
+      "n_rois": 4,
+      "coverage": 1.0,
+      "mae_pp": 8.328080177307129,
+      "iou": null,
+      "wrong_stop_fraction_of_all": 1.0,
+      "wrong_stop_fraction_of_accepted": 1.0,
+      "cost_proxy": 419430.4
+     },
+     {
+      "specimen": "Q980_9h_AC",
+      "n_rois": 4,
+      "coverage": 1.0,
+      "mae_pp": 16.534805297851562,
+      "iou": null,
+      "wrong_stop_fraction_of_all": 1.0,
+      "wrong_stop_fraction_of_accepted": 1.0,
+      "cost_proxy": 419430.4
+     }
+    ]
+   }
+  },
+  "otsu": {
+   "always_high": {
+    "mae_pp": 14.40585454305013,
+    "iou": 0.5664042357552195,
+    "coverage": 1.0,
+    "wrong_stop_fraction_of_all": 0.6666666666666666,
+    "cost_proxy": 10905190.4,
+    "per_specimen": [
+     {
+      "specimen": "AsCast",
+      "n_rois": 4,
+      "coverage": 1.0,
+      "mae_pp": 15.277981758117676,
+      "iou": 0.5558049754893001,
+      "wrong_stop_fraction_of_all": 0.5,
+      "wrong_stop_fraction_of_accepted": 0.5,
+      "cost_proxy": 10905190.4
+     },
+     {
+      "specimen": "Q980_0h_WC",
+      "n_rois": 4,
+      "coverage": 1.0,
+      "mae_pp": 18.543291091918945,
+      "iou": 0.5583767675536843,
+      "wrong_stop_fraction_of_all": 1.0,
+      "wrong_stop_fraction_of_accepted": 1.0,
+      "cost_proxy": 10905190.4
+     },
+     {
+      "specimen": "Q980_9h_AC",
+      "n_rois": 4,
+      "coverage": 1.0,
+      "mae_pp": 9.39629077911377,
+      "iou": 0.5850309642226741,
+      "wrong_stop_fraction_of_all": 0.5,
+      "wrong_stop_fraction_of_accepted": 0.5,
+      "cost_proxy": 10905190.4
+     }
+    ]
+   },
+   "always_low": {
+    "mae_pp": 15.6678835550944,
+    "iou": 0.48010420753070665,
+    "coverage": 1.0,
+    "wrong_stop_fraction_of_all": 0.75,
+    "cost_proxy": 419430.4000000001,
+    "per_specimen": [
+     {
+      "specimen": "AsCast",
+      "n_rois": 4,
+      "coverage": 1.0,
+      "mae_pp": 15.412712097167969,
+      "iou": 0.4954582411781572,
+      "wrong_stop_fraction_of_all": 0.25,
+      "wrong_stop_fraction_of_accepted": 0.25,
+      "cost_proxy": 419430.4
+     },
+     {
+      "specimen": "Q980_0h_WC",
+      "n_rois": 4,
+      "coverage": 1.0,
+      "mae_pp": 18.874168395996094,
+      "iou": 0.4871628553983745,
+      "wrong_stop_fraction_of_all": 1.0,
+      "wrong_stop_fraction_of_accepted": 1.0,
+      "cost_proxy": 419430.4
+     },
+     {
+      "specimen": "Q980_9h_AC",
+      "n_rois": 4,
+      "coverage": 1.0,
+      "mae_pp": 12.71677017211914,
+      "iou": 0.45769152601558827,
+      "wrong_stop_fraction_of_all": 1.0,
+      "wrong_stop_fraction_of_accepted": 1.0,
+      "cost_proxy": 419430.4
+     }
+    ]
+   },
+   "quality_gate": {
+    "mae_pp": 15.090123812357584,
+    "iou": 0.5247488953633119,
+    "coverage": 1.0,
+    "wrong_stop_fraction_of_all": 0.75,
+    "cost_proxy": 5662310.400000001,
+    "per_specimen": [
+     {
+      "specimen": "AsCast",
+      "n_rois": 4,
+      "coverage": 1.0,
+      "mae_pp": 15.279126167297363,
+      "iou": 0.5417751522165739,
+      "wrong_stop_fraction_of_all": 0.5,
+      "wrong_stop_fraction_of_accepted": 0.5,
+      "cost_proxy": 5662310.4
+     },
+     {
+      "specimen": "Q980_0h_WC",
+      "n_rois": 4,
+      "coverage": 1.0,
+      "mae_pp": 18.18368434906006,
+      "iou": 0.5103442997991646,
+      "wrong_stop_fraction_of_all": 1.0,
+      "wrong_stop_fraction_of_accepted": 1.0,
+      "cost_proxy": 5662310.4
+     },
+     {
+      "specimen": "Q980_9h_AC",
+      "n_rois": 4,
+      "coverage": 1.0,
+      "mae_pp": 11.807560920715332,
+      "iou": 0.5221272340741974,
+      "wrong_stop_fraction_of_all": 0.75,
+      "wrong_stop_fraction_of_accepted": 0.75,
+      "cost_proxy": 5662310.4
+     }
+    ]
+   },
+   "quality_gate_abstain": {
+    "mae_pp": 35.33369700113932,
+    "iou": 0.2965876460975363,
+    "coverage": 0.3333333333333333,
+    "wrong_stop_fraction_of_all": 0.3333333333333333,
+    "cost_proxy": 5662310.400000001,
+    "per_specimen": [
+     {
+      "specimen": "AsCast",
+      "n_rois": 4,
+      "coverage": 0.25,
+      "mae_pp": 51.0528564453125,
+      "iou": 0.1282776501090095,
+      "wrong_stop_fraction_of_all": 0.25,
+      "wrong_stop_fraction_of_accepted": 1.0,
+      "cost_proxy": 5662310.4
+     },
+     {
+      "specimen": "Q980_0h_WC",
+      "n_rois": 4,
+      "coverage": 0.75,
+      "mae_pp": 19.614537556966145,
+      "iou": 0.4648976420860631,
+      "wrong_stop_fraction_of_all": 0.75,
+      "wrong_stop_fraction_of_accepted": 1.0,
+      "cost_proxy": 5662310.4
+     },
+     {
+      "specimen": "Q980_9h_AC",
+      "n_rois": 4,
+      "coverage": 0.0,
+      "mae_pp": null,
+      "iou": null,
+      "wrong_stop_fraction_of_all": 0.0,
+      "wrong_stop_fraction_of_accepted": null,
+      "cost_proxy": 5662310.4
+     }
+    ]
+   },
+   "random_upgrade": {
+    "mae_pp": 14.429012934366861,
+    "iou": 0.5524767748445497,
+    "coverage": 1.0,
+    "wrong_stop_fraction_of_all": 0.5833333333333334,
+    "cost_proxy": 5662310.400000001,
+    "per_specimen": [
+     {
+      "specimen": "AsCast",
+      "n_rois": 4,
+      "coverage": 1.0,
+      "mae_pp": 14.844536781311035,
+      "iou": 0.5299368363430793,
+      "wrong_stop_fraction_of_all": 0.25,
+      "wrong_stop_fraction_of_accepted": 0.25,
+      "cost_proxy": 5662310.4
+     },
+     {
+      "specimen": "Q980_0h_WC",
+      "n_rois": 4,
+      "coverage": 1.0,
+      "mae_pp": 19.23377513885498,
+      "iou": 0.5351953231528942,
+      "wrong_stop_fraction_of_all": 1.0,
+      "wrong_stop_fraction_of_accepted": 1.0,
+      "cost_proxy": 5662310.4
+     },
+     {
+      "specimen": "Q980_9h_AC",
+      "n_rois": 4,
+      "coverage": 1.0,
+      "mae_pp": 9.20872688293457,
+      "iou": 0.5922981650376755,
+      "wrong_stop_fraction_of_all": 0.5,
+      "wrong_stop_fraction_of_accepted": 0.5,
+      "cost_proxy": 5662310.4
+     }
+    ]
+   },
+   "training_mean": {
+    "mae_pp": 14.259135723114014,
+    "iou": null,
+    "coverage": 1.0,
+    "wrong_stop_fraction_of_all": 1.0,
+    "cost_proxy": 419430.4000000001,
+    "per_specimen": [
+     {
+      "specimen": "AsCast",
+      "n_rois": 4,
+      "coverage": 1.0,
+      "mae_pp": 17.91452169418335,
+      "iou": null,
+      "wrong_stop_fraction_of_all": 1.0,
+      "wrong_stop_fraction_of_accepted": 1.0,
+      "cost_proxy": 419430.4
+     },
+     {
+      "specimen": "Q980_0h_WC",
+      "n_rois": 4,
+      "coverage": 1.0,
+      "mae_pp": 8.328080177307129,
+      "iou": null,
+      "wrong_stop_fraction_of_all": 1.0,
+      "wrong_stop_fraction_of_accepted": 1.0,
+      "cost_proxy": 419430.4
+     },
+     {
+      "specimen": "Q980_9h_AC",
+      "n_rois": 4,
+      "coverage": 1.0,
+      "mae_pp": 16.534805297851562,
+      "iou": null,
+      "wrong_stop_fraction_of_all": 1.0,
+      "wrong_stop_fraction_of_accepted": 1.0,
+      "cost_proxy": 419430.4
+     }
+    ]
+   }
+  }
+ },
+ "policies": {
+  "ours_abstain_calibrated": {
+   "n_rois": 12,
+   "per_specimen": [
+    {
+     "specimen": "AsCast",
+     "n_rois": 4,
+     "coverage": 1.0,
+     "mae_pp": 17.994999885559082,
+     "iou": 0.6391037881356546,
+     "wrong_stop_fraction_of_all": 1.0,
+     "wrong_stop_fraction_of_accepted": 1.0,
+     "cost_proxy": 419430.4
+    },
+    {
+     "specimen": "Q980_0h_WC",
+     "n_rois": 4,
+     "coverage": 0.25,
+     "mae_pp": 8.063793182373047,
+     "iou": 0.6579253240254656,
+     "wrong_stop_fraction_of_all": 0.25,
+     "wrong_stop_fraction_of_accepted": 1.0,
+     "cost_proxy": 419430.4
+    },
+    {
+     "specimen": "Q980_9h_AC",
+     "n_rois": 4,
+     "coverage": 0.0,
+     "mae_pp": null,
+     "iou": null,
+     "wrong_stop_fraction_of_all": 0.0,
+     "wrong_stop_fraction_of_accepted": null,
+     "cost_proxy": 419430.4
+    }
+   ],
+   "coverage": 0.4166666666666667,
+   "mae_pp": 13.029396533966064,
+   "iou": 0.6485145560805601,
+   "wrong_stop_fraction_of_all": 0.4166666666666667,
+   "wrong_stop_fraction_of_accepted": 1.0,
+   "cost_proxy": 419430.4000000001
+  },
+  "ours_always_high": {
+   "n_rois": 12,
+   "per_specimen": [
+    {
+     "specimen": "AsCast",
+     "n_rois": 4,
+     "coverage": 1.0,
+     "mae_pp": 16.88988208770752,
+     "iou": 0.6505615185154046,
+     "wrong_stop_fraction_of_all": 1.0,
+     "wrong_stop_fraction_of_accepted": 1.0,
+     "cost_proxy": 10905190.4
+    },
+    {
+     "specimen": "Q980_0h_WC",
+     "n_rois": 4,
+     "coverage": 1.0,
+     "mae_pp": 7.415223121643066,
+     "iou": 0.7172136143844848,
+     "wrong_stop_fraction_of_all": 0.5,
+     "wrong_stop_fraction_of_accepted": 0.5,
+     "cost_proxy": 10905190.4
+    },
+    {
+     "specimen": "Q980_9h_AC",
+     "n_rois": 4,
+     "coverage": 1.0,
+     "mae_pp": 4.545021057128906,
+     "iou": 0.6922569435487528,
+     "wrong_stop_fraction_of_all": 0.5,
+     "wrong_stop_fraction_of_accepted": 0.5,
+     "cost_proxy": 10905190.4
+    }
+   ],
+   "coverage": 1.0,
+   "mae_pp": 9.616708755493164,
+   "iou": 0.6866773588162141,
+   "wrong_stop_fraction_of_all": 0.6666666666666666,
+   "wrong_stop_fraction_of_accepted": 0.6666666666666666,
+   "cost_proxy": 10905190.4
+  },
+  "ours_always_low": {
+   "n_rois": 12,
+   "per_specimen": [
+    {
+     "specimen": "AsCast",
+     "n_rois": 4,
+     "coverage": 1.0,
+     "mae_pp": 17.994999885559082,
+     "iou": 0.6391037881356546,
+     "wrong_stop_fraction_of_all": 1.0,
+     "wrong_stop_fraction_of_accepted": 1.0,
+     "cost_proxy": 419430.4
+    },
+    {
+     "specimen": "Q980_0h_WC",
+     "n_rois": 4,
+     "coverage": 1.0,
+     "mae_pp": 8.678650856018066,
+     "iou": 0.6792593014562188,
+     "wrong_stop_fraction_of_all": 0.75,
+     "wrong_stop_fraction_of_accepted": 0.75,
+     "cost_proxy": 419430.4
+    },
+    {
+     "specimen": "Q980_9h_AC",
+     "n_rois": 4,
+     "coverage": 1.0,
+     "mae_pp": 5.384635925292969,
+     "iou": 0.6603717956828079,
+     "wrong_stop_fraction_of_all": 0.5,
+     "wrong_stop_fraction_of_accepted": 0.5,
+     "cost_proxy": 419430.4
+    }
+   ],
+   "coverage": 1.0,
+   "mae_pp": 10.686095555623373,
+   "iou": 0.6595782950915604,
+   "wrong_stop_fraction_of_all": 0.75,
+   "wrong_stop_fraction_of_accepted": 0.75,
+   "cost_proxy": 419430.4000000001
+  },
+  "ours_risk_ranked_upgrade": {
+   "n_rois": 12,
+   "per_specimen": [
+    {
+     "specimen": "AsCast",
+     "n_rois": 4,
+     "coverage": 1.0,
+     "mae_pp": 17.376255989074707,
+     "iou": 0.6438523407940445,
+     "wrong_stop_fraction_of_all": 1.0,
+     "wrong_stop_fraction_of_accepted": 1.0,
+     "cost_proxy": 5662310.4
+    },
+    {
+     "specimen": "Q980_0h_WC",
+     "n_rois": 4,
+     "coverage": 1.0,
+     "mae_pp": 8.849167823791504,
+     "iou": 0.6848166448205493,
+     "wrong_stop_fraction_of_all": 0.75,
+     "wrong_stop_fraction_of_accepted": 0.75,
+     "cost_proxy": 5662310.4
+    },
+    {
+     "specimen": "Q980_9h_AC",
+     "n_rois": 4,
+     "coverage": 1.0,
+     "mae_pp": 4.346275329589844,
+     "iou": 0.7002115377033187,
+     "wrong_stop_fraction_of_all": 0.5,
+     "wrong_stop_fraction_of_accepted": 0.5,
+     "cost_proxy": 5662310.4
+    }
+   ],
+   "coverage": 1.0,
+   "mae_pp": 10.190566380818685,
+   "iou": 0.6762935077726375,
+   "wrong_stop_fraction_of_all": 0.75,
+   "wrong_stop_fraction_of_accepted": 0.75,
+   "cost_proxy": 5662310.400000001
+  },
+  "training_mean": {
+   "n_rois": 12,
+   "per_specimen": [
+    {
+     "specimen": "AsCast",
+     "n_rois": 4,
+     "coverage": 1.0,
+     "mae_pp": 17.91452169418335,
+     "iou": null,
+     "wrong_stop_fraction_of_all": 1.0,
+     "wrong_stop_fraction_of_accepted": 1.0,
+     "cost_proxy": 419430.4
+    },
+    {
+     "specimen": "Q980_0h_WC",
+     "n_rois": 4,
+     "coverage": 1.0,
+     "mae_pp": 8.328080177307129,
+     "iou": null,
+     "wrong_stop_fraction_of_all": 1.0,
+     "wrong_stop_fraction_of_accepted": 1.0,
+     "cost_proxy": 419430.4
+    },
+    {
+     "specimen": "Q980_9h_AC",
+     "n_rois": 4,
+     "coverage": 1.0,
+     "mae_pp": 16.534805297851562,
+     "iou": null,
+     "wrong_stop_fraction_of_all": 1.0,
+     "wrong_stop_fraction_of_accepted": 1.0,
+     "cost_proxy": 419430.4
+    }
+   ],
+   "coverage": 1.0,
+   "mae_pp": 14.259135723114014,
+   "iou": null,
+   "wrong_stop_fraction_of_all": 1.0,
+   "wrong_stop_fraction_of_accepted": 1.0,
+   "cost_proxy": 419430.4000000001
+  }
+ },
+ "random_upgrade_20_seeds": {
+  "mae_pp_mean": 10.329052607218424,
+  "mae_pp_min": 9.49107805887858,
+  "mae_pp_max": 10.811726252237955,
+  "cost_proxy": 5662310.400000002
+ }
+}

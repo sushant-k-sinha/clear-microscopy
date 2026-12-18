@@ -1,0 +1,58 @@
+{
+ "seeds": [
+  0,
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  9
+ ],
+ "n_features": 290,
+ "accuracy_mean": {
+  "cause_model": 0.9400430320873869,
+  "bsd_only": 0.8408397632833117,
+  "se_only": 0.3799785684745362,
+  "eds_only": 0.8584243963921384
+ },
+ "accuracy_sd": {
+  "cause_model": 0.03832884740335863,
+  "bsd_only": 0.053526941502420544,
+  "se_only": 0.060212768907859045,
+  "eds_only": 0.04191062297810465
+ },
+ "accuracy_pooled": {
+  "cause_model": 0.9379310344827586,
+  "bsd_only": 0.8413793103448276,
+  "se_only": 0.38275862068965516,
+  "eds_only": 0.8586206896551725
+ },
+ "p_label_when_right": 0.9672181372549021,
+ "p_label_when_wrong": 0.8611111111111112,
+ "brier": 0.05668103448275862,
+ "expected_calibration_error": 0.043965517241379315,
+ "confusion_truth_to_label": {
+  "both": {
+   "both": 25,
+   "composition": 0,
+   "relief": 2,
+   "unexplained": 1
+  },
+  "composition": {
+   "both": 4,
+   "composition": 140,
+   "relief": 0,
+   "unexplained": 7
+  },
+  "relief": {
+   "both": 0,
+   "composition": 0,
+   "relief": 107,
+   "unexplained": 4
+  }
+ },
+ "rule_threshold_sd": 1.0
+}

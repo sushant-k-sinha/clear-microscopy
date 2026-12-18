@@ -1,0 +1,587 @@
+{
+ "protocol": "(fixed before the first run, Dec 17, 2026):\n- Pairs: every registered channel pair of the three samples except the wire's mislabelled 60 um AFM scan, whose\n  content does not match its stated field (9 pairs).\n- Known truth: the moving channel's stage coordinates are shifted by a random offset d, drawn uniformly in a disc of\n  radius 0.6 times the pair's search range. This is exactly the kind of error registration corrects, and it needs no\n  resampling, so d is known exactly. 12 offsets per pair (seed 0), each at three noise levels: as recorded, and with\n  Gaussian noise of 0.5 and 1.0 times the moving image's standard deviation added (seed per draw).\n- Expected result: the offset registered on the unshifted, noise-free pair plus d.\n- Metrics: offset error |estimate - expected| (um); coverage of the reported 68% and 95% regions (Mahalanobis distance\n  under the reported covariance against the chi-square quantiles with 2 degrees of freedom, 2.28 and 5.99).\n- Baseline: the raw peak of the same masked cross-correlation on the same coarse canvas, without the posterior,\n  sub-pixel refinement or block spread.\n- Gate: coverage of the 95% region within 0.90-0.99, and median error at most the baseline's, at every noise level.",
+ "summary": [
+  {
+   "pair": "brass: SE vs BSD sum (control)",
+   "noise": 0.0,
+   "draws": 12,
+   "failed": 0,
+   "median_error_um": 0.04739431209008306,
+   "p90_error_um": 0.0697616788302466,
+   "median_sigma_um": 0.027079350866952,
+   "coverage_68": 0.08333333333333333,
+   "coverage_68_ci95": [
+    0.014864709450773478,
+    0.35388592179859524
+   ],
+   "coverage_95": 0.5,
+   "coverage_95_ci95": [
+    0.2537781703934222,
+    0.7462218296065778
+   ],
+   "baseline_median_error_um": 0.050533603661796975
+  },
+  {
+   "pair": "brass: SE vs BSD sum (control)",
+   "noise": 0.5,
+   "draws": 12,
+   "failed": 0,
+   "median_error_um": 0.04893180765397637,
+   "p90_error_um": 0.06975968916391824,
+   "median_sigma_um": 0.027381430022923293,
+   "coverage_68": 0.08333333333333333,
+   "coverage_68_ci95": [
+    0.014864709450773478,
+    0.35388592179859524
+   ],
+   "coverage_95": 0.5,
+   "coverage_95_ci95": [
+    0.2537781703934222,
+    0.7462218296065778
+   ],
+   "baseline_median_error_um": 0.050533603661796975
+  },
+  {
+   "pair": "brass: SE vs BSD sum (control)",
+   "noise": 1.0,
+   "draws": 12,
+   "failed": 0,
+   "median_error_um": 0.045907824702137834,
+   "p90_error_um": 0.06975997571585203,
+   "median_sigma_um": 0.02707935230612516,
+   "coverage_68": 0.16666666666666666,
+   "coverage_68_ci95": [
+    0.04696414761482223,
+    0.44803635738467273
+   ],
+   "coverage_95": 0.5,
+   "coverage_95_ci95": [
+    0.2537781703934222,
+    0.7462218296065778
+   ],
+   "baseline_median_error_um": 0.050533603661796975
+  },
+  {
+   "pair": "brass: AFM height -> BSD height",
+   "noise": 0.0,
+   "draws": 12,
+   "failed": 0,
+   "median_error_um": 0.019891397351176194,
+   "p90_error_um": 0.5158908855132925,
+   "median_sigma_um": 0.09406089606443674,
+   "coverage_68": 0.75,
+   "coverage_68_ci95": [
+    0.46768966087934005,
+    0.9110599603710386
+   ],
+   "coverage_95": 0.75,
+   "coverage_95_ci95": [
+    0.46768966087934005,
+    0.9110599603710386
+   ],
+   "baseline_median_error_um": 0.12506023638007446
+  },
+  {
+   "pair": "brass: AFM height -> BSD height",
+   "noise": 0.5,
+   "draws": 12,
+   "failed": 0,
+   "median_error_um": 0.012844535401853426,
+   "p90_error_um": 0.5409346616894708,
+   "median_sigma_um": 0.07918170403127048,
+   "coverage_68": 0.75,
+   "coverage_68_ci95": [
+    0.46768966087934005,
+    0.9110599603710386
+   ],
+   "coverage_95": 0.75,
+   "coverage_95_ci95": [
+    0.46768966087934005,
+    0.9110599603710386
+   ],
+   "baseline_median_error_um": 0.12506023638007446
+  },
+  {
+   "pair": "brass: AFM height -> BSD height",
+   "noise": 1.0,
+   "draws": 12,
+   "failed": 0,
+   "median_error_um": 0.010881372517813983,
+   "p90_error_um": 4.583941993078735,
+   "median_sigma_um": 0.15564511763975883,
+   "coverage_68": 0.75,
+   "coverage_68_ci95": [
+    0.46768966087934005,
+    0.9110599603710386
+   ],
+   "coverage_95": 0.75,
+   "coverage_95_ci95": [
+    0.46768966087934005,
+    0.9110599603710386
+   ],
+   "baseline_median_error_um": 0.12506023638007446
+  },
+  {
+   "pair": "brass: EDS counts -> BSD height",
+   "noise": 0.0,
+   "draws": 12,
+   "failed": 0,
+   "median_error_um": 0.005095134771582105,
+   "p90_error_um": 0.0117985423932513,
+   "median_sigma_um": 0.44140283535538316,
+   "coverage_68": 1.0,
+   "coverage_68_ci95": [
+    0.7574992425007574,
+    1.0
+   ],
+   "coverage_95": 1.0,
+   "coverage_95_ci95": [
+    0.7574992425007574,
+    1.0
+   ],
+   "baseline_median_error_um": 0.1320792491524639
+  },
+  {
+   "pair": "brass: EDS counts -> BSD height",
+   "noise": 0.5,
+   "draws": 12,
+   "failed": 0,
+   "median_error_um": 0.021072613808584325,
+   "p90_error_um": 0.03145839065885756,
+   "median_sigma_um": 0.48587305393624103,
+   "coverage_68": 1.0,
+   "coverage_68_ci95": [
+    0.7574992425007574,
+    1.0
+   ],
+   "coverage_95": 1.0,
+   "coverage_95_ci95": [
+    0.7574992425007574,
+    1.0
+   ],
+   "baseline_median_error_um": 0.1320792491524639
+  },
+  {
+   "pair": "brass: EDS counts -> BSD height",
+   "noise": 1.0,
+   "draws": 12,
+   "failed": 0,
+   "median_error_um": 0.025878937363962844,
+   "p90_error_um": 0.12504025974206398,
+   "median_sigma_um": 0.5907845195349599,
+   "coverage_68": 1.0,
+   "coverage_68_ci95": [
+    0.7574992425007574,
+    1.0
+   ],
+   "coverage_95": 1.0,
+   "coverage_95_ci95": [
+    0.7574992425007574,
+    1.0
+   ],
+   "baseline_median_error_um": 0.1320792491524639
+  },
+  {
+   "pair": "polymer: SE 7.5 kV vs BSD composition (control)",
+   "noise": 0.0,
+   "draws": 12,
+   "failed": 0,
+   "median_error_um": 0.013313648670858325,
+   "p90_error_um": 0.02392720652480575,
+   "median_sigma_um": 0.04293560715465717,
+   "coverage_68": 1.0,
+   "coverage_68_ci95": [
+    0.7574992425007574,
+    1.0
+   ],
+   "coverage_95": 1.0,
+   "coverage_95_ci95": [
+    0.7574992425007574,
+    1.0
+   ],
+   "baseline_median_error_um": 0.03925446813883203
+  },
+  {
+   "pair": "polymer: SE 7.5 kV vs BSD composition (control)",
+   "noise": 0.5,
+   "draws": 12,
+   "failed": 0,
+   "median_error_um": 0.012536241874826711,
+   "p90_error_um": 0.022984916489107356,
+   "median_sigma_um": 0.04306583669320025,
+   "coverage_68": 1.0,
+   "coverage_68_ci95": [
+    0.7574992425007574,
+    1.0
+   ],
+   "coverage_95": 1.0,
+   "coverage_95_ci95": [
+    0.7574992425007574,
+    1.0
+   ],
+   "baseline_median_error_um": 0.03925446813883203
+  },
+  {
+   "pair": "polymer: SE 7.5 kV vs BSD composition (control)",
+   "noise": 1.0,
+   "draws": 12,
+   "failed": 0,
+   "median_error_um": 0.011605800275872295,
+   "p90_error_um": 0.024567026608975664,
+   "median_sigma_um": 0.043674597102810096,
+   "coverage_68": 1.0,
+   "coverage_68_ci95": [
+    0.7574992425007574,
+    1.0
+   ],
+   "coverage_95": 1.0,
+   "coverage_95_ci95": [
+    0.7574992425007574,
+    1.0
+   ],
+   "baseline_median_error_um": 0.03925446813883203
+  },
+  {
+   "pair": "polymer: FIRE stiffness -> BSD composition",
+   "noise": 0.0,
+   "draws": 12,
+   "failed": 0,
+   "median_error_um": 0.010446027179716225,
+   "p90_error_um": 0.01553499598816733,
+   "median_sigma_um": 0.06399105157846185,
+   "coverage_68": 1.0,
+   "coverage_68_ci95": [
+    0.7574992425007574,
+    1.0
+   ],
+   "coverage_95": 1.0,
+   "coverage_95_ci95": [
+    0.7574992425007574,
+    1.0
+   ],
+   "baseline_median_error_um": 0.13106662336248254
+  },
+  {
+   "pair": "polymer: FIRE stiffness -> BSD composition",
+   "noise": 0.5,
+   "draws": 12,
+   "failed": 0,
+   "median_error_um": 0.007638868733518944,
+   "p90_error_um": 0.01374914032304468,
+   "median_sigma_um": 0.06488530968024896,
+   "coverage_68": 1.0,
+   "coverage_68_ci95": [
+    0.7574992425007574,
+    1.0
+   ],
+   "coverage_95": 1.0,
+   "coverage_95_ci95": [
+    0.7574992425007574,
+    1.0
+   ],
+   "baseline_median_error_um": 0.11758351244827867
+  },
+  {
+   "pair": "polymer: FIRE stiffness -> BSD composition",
+   "noise": 1.0,
+   "draws": 12,
+   "failed": 0,
+   "median_error_um": 0.005586861926716098,
+   "p90_error_um": 0.00874709248398509,
+   "median_sigma_um": 0.06832829711406922,
+   "coverage_68": 1.0,
+   "coverage_68_ci95": [
+    0.7574992425007574,
+    1.0
+   ],
+   "coverage_95": 1.0,
+   "coverage_95_ci95": [
+    0.7574992425007574,
+    1.0
+   ],
+   "baseline_median_error_um": 0.11299310205255716
+  },
+  {
+   "pair": "polymer: AFM topography -> FIRE topography",
+   "noise": 0.0,
+   "draws": 12,
+   "failed": 0,
+   "median_error_um": 0.025923187935355453,
+   "p90_error_um": 0.03247319765761431,
+   "median_sigma_um": 0.039650750175819524,
+   "coverage_68": 0.9166666666666666,
+   "coverage_68_ci95": [
+    0.6461140782014047,
+    0.9851352905492264
+   ],
+   "coverage_95": 1.0,
+   "coverage_95_ci95": [
+    0.7574992425007574,
+    1.0
+   ],
+   "baseline_median_error_um": 0.05671334140058822
+  },
+  {
+   "pair": "polymer: AFM topography -> FIRE topography",
+   "noise": 0.5,
+   "draws": 12,
+   "failed": 0,
+   "median_error_um": 0.025178746005052783,
+   "p90_error_um": 0.031081178262015344,
+   "median_sigma_um": 0.040336760342883374,
+   "coverage_68": 0.9166666666666666,
+   "coverage_68_ci95": [
+    0.6461140782014047,
+    0.9851352905492264
+   ],
+   "coverage_95": 1.0,
+   "coverage_95_ci95": [
+    0.7574992425007574,
+    1.0
+   ],
+   "baseline_median_error_um": 0.05671334140058822
+  },
+  {
+   "pair": "polymer: AFM topography -> FIRE topography",
+   "noise": 1.0,
+   "draws": 12,
+   "failed": 0,
+   "median_error_um": 0.025068057595857368,
+   "p90_error_um": 0.02968448141923067,
+   "median_sigma_um": 0.04145450300727433,
+   "coverage_68": 0.9166666666666666,
+   "coverage_68_ci95": [
+    0.6461140782014047,
+    0.9851352905492264
+   ],
+   "coverage_95": 1.0,
+   "coverage_95_ci95": [
+    0.7574992425007574,
+    1.0
+   ],
+   "baseline_median_error_um": 0.05671334140058822
+  },
+  {
+   "pair": "polymer: broad AFM -> broad BSD height",
+   "noise": 0.0,
+   "draws": 12,
+   "failed": 0,
+   "median_error_um": 0.05535615216786395,
+   "p90_error_um": 0.07028350200203441,
+   "median_sigma_um": 0.4426596869376981,
+   "coverage_68": 1.0,
+   "coverage_68_ci95": [
+    0.7574992425007574,
+    1.0
+   ],
+   "coverage_95": 1.0,
+   "coverage_95_ci95": [
+    0.7574992425007574,
+    1.0
+   ],
+   "baseline_median_error_um": 0.14958060948400487
+  },
+  {
+   "pair": "polymer: broad AFM -> broad BSD height",
+   "noise": 0.5,
+   "draws": 12,
+   "failed": 0,
+   "median_error_um": 0.08992731300827375,
+   "p90_error_um": 0.13002330035562507,
+   "median_sigma_um": 0.4702093547740641,
+   "coverage_68": 1.0,
+   "coverage_68_ci95": [
+    0.7574992425007574,
+    1.0
+   ],
+   "coverage_95": 1.0,
+   "coverage_95_ci95": [
+    0.7574992425007574,
+    1.0
+   ],
+   "baseline_median_error_um": 0.14958060948400487
+  },
+  {
+   "pair": "polymer: broad AFM -> broad BSD height",
+   "noise": 1.0,
+   "draws": 12,
+   "failed": 0,
+   "median_error_um": 0.1082471860301738,
+   "p90_error_um": 0.18971450960521294,
+   "median_sigma_um": 0.5046304810148936,
+   "coverage_68": 1.0,
+   "coverage_68_ci95": [
+    0.7574992425007574,
+    1.0
+   ],
+   "coverage_95": 1.0,
+   "coverage_95_ci95": [
+    0.7574992425007574,
+    1.0
+   ],
+   "baseline_median_error_um": 0.14601116181145557
+  },
+  {
+   "pair": "wire: AFM 20 um -> SE 60 um",
+   "noise": 0.0,
+   "draws": 12,
+   "failed": 0,
+   "median_error_um": 0.01832541495545887,
+   "p90_error_um": 13.331766444961623,
+   "median_sigma_um": 0.10567408828445472,
+   "coverage_68": 0.8333333333333334,
+   "coverage_68_ci95": [
+    0.5519636426153274,
+    0.9530358523851776
+   ],
+   "coverage_95": 0.8333333333333334,
+   "coverage_95_ci95": [
+    0.5519636426153274,
+    0.9530358523851776
+   ],
+   "baseline_median_error_um": 0.16391241614108376
+  },
+  {
+   "pair": "wire: AFM 20 um -> SE 60 um",
+   "noise": 0.5,
+   "draws": 12,
+   "failed": 0,
+   "median_error_um": 0.02631311165345187,
+   "p90_error_um": 13.315870467307676,
+   "median_sigma_um": 0.10881966757617945,
+   "coverage_68": 0.8333333333333334,
+   "coverage_68_ci95": [
+    0.5519636426153274,
+    0.9530358523851776
+   ],
+   "coverage_95": 0.8333333333333334,
+   "coverage_95_ci95": [
+    0.5519636426153274,
+    0.9530358523851776
+   ],
+   "baseline_median_error_um": 0.17144185218076738
+  },
+  {
+   "pair": "wire: AFM 20 um -> SE 60 um",
+   "noise": 1.0,
+   "draws": 12,
+   "failed": 0,
+   "median_error_um": 0.027156316468827334,
+   "p90_error_um": 13.265415234191346,
+   "median_sigma_um": 0.12170689319525214,
+   "coverage_68": 0.8333333333333334,
+   "coverage_68_ci95": [
+    0.5519636426153274,
+    0.9530358523851776
+   ],
+   "coverage_95": 0.8333333333333334,
+   "coverage_95_ci95": [
+    0.5519636426153274,
+    0.9530358523851776
+   ],
+   "baseline_median_error_um": 0.15253133269123795
+  },
+  {
+   "pair": "wire: EDS Nb 60 um -> SE 60 um",
+   "noise": 0.0,
+   "draws": 12,
+   "failed": 0,
+   "median_error_um": 0.050898840462037284,
+   "p90_error_um": 0.07783468570129552,
+   "median_sigma_um": 0.09525738689299676,
+   "coverage_68": 1.0,
+   "coverage_68_ci95": [
+    0.7574992425007574,
+    1.0
+   ],
+   "coverage_95": 1.0,
+   "coverage_95_ci95": [
+    0.7574992425007574,
+    1.0
+   ],
+   "baseline_median_error_um": 0.14917209410811222
+  },
+  {
+   "pair": "wire: EDS Nb 60 um -> SE 60 um",
+   "noise": 0.5,
+   "draws": 12,
+   "failed": 0,
+   "median_error_um": 0.05089884038958299,
+   "p90_error_um": 0.0783297907142763,
+   "median_sigma_um": 0.09493115218891789,
+   "coverage_68": 1.0,
+   "coverage_68_ci95": [
+    0.7574992425007574,
+    1.0
+   ],
+   "coverage_95": 1.0,
+   "coverage_95_ci95": [
+    0.7574992425007574,
+    1.0
+   ],
+   "baseline_median_error_um": 0.14917209410811222
+  },
+  {
+   "pair": "wire: EDS Nb 60 um -> SE 60 um",
+   "noise": 1.0,
+   "draws": 12,
+   "failed": 0,
+   "median_error_um": 0.056141476398709804,
+   "p90_error_um": 0.07725581613040818,
+   "median_sigma_um": 0.09549895591870652,
+   "coverage_68": 1.0,
+   "coverage_68_ci95": [
+    0.7574992425007574,
+    1.0
+   ],
+   "coverage_95": 1.0,
+   "coverage_95_ci95": [
+    0.7574992425007574,
+    1.0
+   ],
+   "baseline_median_error_um": 0.14917209410811222
+  },
+  {
+   "pair": "all pairs",
+   "noise": 0.0,
+   "draws": 108,
+   "failed": 0,
+   "median_error_um": 0.022522022875390173,
+   "coverage_68": 0.8425925925925926,
+   "coverage_95": 0.8981481481481481,
+   "coverage_95_ci95": [
+    0.8267733718798516,
+    0.9421712784112743
+   ],
+   "baseline_median_error_um": 0.09397347770867795
+  },
+  {
+   "pair": "all pairs",
+   "noise": 0.5,
+   "draws": 108,
+   "failed": 0,
+   "median_error_um": 0.024700672062619153,
+   "coverage_68": 0.8425925925925926,
+   "coverage_95": 0.8981481481481481,
+   "coverage_95_ci95": [
+    0.8267733718798516,
+    0.9421712784112743
+   ],
+   "baseline_median_error_um": 0.09397347770867795
+  },
+  {
+   "pair": "all pairs",
+   "noise": 1.0,
+   "draws": 108,
+   "failed": 0,
+   "median_error_um": 0.026011296540677922,
+   "coverage_68": 0.8518518518518519,
+   "coverage_95": 0.8981481481481481,
+   "coverage_95_ci95": [
+    0.8267733718798516,
+    0.9421712784112743
+   ],
+   "baseline_median_error_um": 0.09098818831277286
+  }
+ ]
+}

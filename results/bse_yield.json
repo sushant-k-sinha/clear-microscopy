@@ -1,0 +1,315 @@
+{
+ "protocol": "(fixed before the first run, Dec 17, 2026):\n- Data: the energy-dependence tables of the database (one CSV per material, measured backscatter coefficients eta in %\n  against beam energy from the literature), pure elements only, measurements between 10 and 20 keV (around the 15 kV\n  used for the three samples).\n- Model: Reuter's fit of eta against atomic number used in the Explain step (``physics.reuter_eta``).\n- Metrics: per element the mean measured eta and its spread across measurements; model error (bias and RMS) over all\n  elements and in the atomic-number band of brass (Z 25-35). The brass alpha/beta contrast is recomputed from the\n  measured Cu and Zn coefficients with Castaing's mass-fraction rule, with a bootstrap 95% interval over the\n  measurements (2000 resamples, seed 0), and compared with the model's 0.35%.",
+ "elements": [
+  {
+   "element": "Ag",
+   "z": 47,
+   "n": 22,
+   "eta_measured": 0.4046363636363637,
+   "eta_sd": 0.01726142259365404,
+   "eta_model": 0.40189909000000007
+  },
+  {
+   "element": "Al",
+   "z": 13,
+   "n": 25,
+   "eta_measured": 0.15480000000000002,
+   "eta_sd": 0.01536500352532772,
+   "eta_model": 0.15298951000000002
+  },
+  {
+   "element": "As",
+   "z": 33,
+   "n": 1,
+   "eta_measured": 0.317,
+   "eta_sd": NaN,
+   "eta_model": 0.32987371000000004
+  },
+  {
+   "element": "Au",
+   "z": 74,
+   "n": 19,
+   "eta_measured": 0.49200000000000005,
+   "eta_sd": 0.014019827229875393,
+   "eta_model": 0.47639992
+  },
+  {
+   "element": "B",
+   "z": 5,
+   "n": 2,
+   "eta_measured": 0.054,
+   "eta_sd": 0.0014142135623730963,
+   "eta_model": 0.05005375
+  },
+  {
+   "element": "Be",
+   "z": 4,
+   "n": 12,
+   "eta_measured": 0.04374999999999999,
+   "eta_sd": 0.005577959874688626,
+   "eta_model": 0.03567712
+  },
+  {
+   "element": "Bi",
+   "z": 83,
+   "n": 8,
+   "eta_measured": 0.4975,
+   "eta_sd": 0.022772163458297707,
+   "eta_model": 0.4958292100000001
+  },
+  {
+   "element": "C",
+   "z": 6,
+   "n": 13,
+   "eta_measured": 0.06584615384615386,
+   "eta_sd": 0.005304811555656399,
+   "eta_model": 0.06408328
+  },
+  {
+   "element": "Ca",
+   "z": 20,
+   "n": 3,
+   "eta_measured": 0.2303333333333333,
+   "eta_sd": 0.0011547005383792687,
+   "eta_model": 0.22684000000000004
+  },
+  {
+   "element": "Cd",
+   "z": 48,
+   "n": 2,
+   "eta_measured": 0.40149999999999997,
+   "eta_sd": 0.002121320343559605,
+   "eta_model": 0.40584736000000005
+  },
+  {
+   "element": "Co",
+   "z": 27,
+   "n": 5,
+   "eta_measured": 0.2984,
+   "eta_sd": 0.01101362792180668,
+   "eta_model": 0.28734289
+  },
+  {
+   "element": "Cr",
+   "z": 24,
+   "n": 5,
+   "eta_measured": 0.271,
+   "eta_sd": 0.007449832212875677,
+   "eta_model": 0.26293792000000005
+  },
+  {
+   "element": "Cu",
+   "z": 29,
+   "n": 22,
+   "eta_measured": 0.3194545454545455,
+   "eta_sd": 0.018094269739411913,
+   "eta_model": 0.30241687000000006
+  },
+  {
+   "element": "Fe",
+   "z": 26,
+   "n": 14,
+   "eta_measured": 0.28828571428571426,
+   "eta_sd": 0.00801372449113271,
+   "eta_model": 0.2794520800000001
+  },
+  {
+   "element": "Ge",
+   "z": 32,
+   "n": 7,
+   "eta_measured": 0.33414285714285713,
+   "eta_sd": 0.008091735937126856,
+   "eta_model": 0.3233334400000001
+  },
+  {
+   "element": "Hf",
+   "z": 72,
+   "n": 2,
+   "eta_measured": 0.4645,
+   "eta_sd": 0.0021213203435596836,
+   "eta_model": 0.47217184000000006
+  },
+  {
+   "element": "In",
+   "z": 49,
+   "n": 3,
+   "eta_measured": 0.419,
+   "eta_sd": 0.0,
+   "eta_model": 0.40966267000000006
+  },
+  {
+   "element": "Mg",
+   "z": 12,
+   "n": 4,
+   "eta_measured": 0.14500000000000002,
+   "eta_sd": 0.005099019513592777,
+   "eta_model": 0.14125024
+  },
+  {
+   "element": "Mn",
+   "z": 25,
+   "n": 2,
+   "eta_measured": 0.28900000000000003,
+   "eta_sd": 0.004242640687119249,
+   "eta_model": 0.27131875000000005
+  },
+  {
+   "element": "Mo",
+   "z": 42,
+   "n": 9,
+   "eta_measured": 0.3844444444444444,
+   "eta_sd": 0.0030867098629086915,
+   "eta_model": 0.37998904000000006
+  },
+  {
+   "element": "Nb",
+   "z": 41,
+   "n": 3,
+   "eta_measured": 0.373,
+   "eta_sd": 0.022538855339169276,
+   "eta_model": 0.37513843
+  },
+  {
+   "element": "Ni",
+   "z": 28,
+   "n": 9,
+   "eta_measured": 0.3182222222222222,
+   "eta_sd": 0.03151102099971445,
+   "eta_model": 0.29499616
+  },
+  {
+   "element": "Pd",
+   "z": 46,
+   "n": 2,
+   "eta_measured": 0.404,
+   "eta_sd": 0.0014142135623731356,
+   "eta_model": 0.39781288000000004
+  },
+  {
+   "element": "Pt",
+   "z": 78,
+   "n": 9,
+   "eta_measured": 0.48666666666666664,
+   "eta_sd": 0.015451537140362443,
+   "eta_model": 0.4848541599999999
+  },
+  {
+   "element": "Sb",
+   "z": 51,
+   "n": 7,
+   "eta_measured": 0.4247142857142857,
+   "eta_sd": 0.01110126547912874,
+   "eta_model": 0.4169143300000001
+  },
+  {
+   "element": "Si",
+   "z": 14,
+   "n": 11,
+   "eta_measured": 0.17990909090909088,
+   "eta_sd": 0.01289538324715125,
+   "eta_model": 0.16442152000000002
+  },
+  {
+   "element": "SiO2",
+   "z": 21,
+   "n": 1,
+   "eta_measured": 0.213,
+   "eta_sd": NaN,
+   "eta_model": 0.23626063000000005
+  },
+  {
+   "element": "Sm",
+   "z": 62,
+   "n": 2,
+   "eta_measured": 0.441,
+   "eta_sd": 0.0,
+   "eta_model": 0.44942824000000003
+  },
+  {
+   "element": "Sn",
+   "z": 50,
+   "n": 7,
+   "eta_measured": 0.40885714285714286,
+   "eta_sd": 0.022266780723973638,
+   "eta_model": 0.4133500000000001
+  },
+  {
+   "element": "Ta",
+   "z": 73,
+   "n": 7,
+   "eta_measured": 0.49371428571428577,
+   "eta_sd": 0.033772347098942154,
+   "eta_model": 0.4742901099999998
+  },
+  {
+   "element": "Te",
+   "z": 52,
+   "n": 7,
+   "eta_measured": 0.4311428571428571,
+   "eta_sd": 0.014792211592913487,
+   "eta_model": 0.4203606400000002
+  },
+  {
+   "element": "Ti",
+   "z": 22,
+   "n": 9,
+   "eta_measured": 0.2578888888888889,
+   "eta_sd": 0.0106000524107719,
+   "eta_model": 0.24541384
+  },
+  {
+   "element": "U",
+   "z": 92,
+   "n": 10,
+   "eta_measured": 0.5067,
+   "eta_sd": 0.023276359012716942,
+   "eta_model": 0.5186070399999999
+  },
+  {
+   "element": "V",
+   "z": 23,
+   "n": 2,
+   "eta_measured": 0.2625,
+   "eta_sd": 0.0021213203435596446,
+   "eta_model": 0.25430461000000004
+  },
+  {
+   "element": "W",
+   "z": 74,
+   "n": 17,
+   "eta_measured": 0.45641176470588235,
+   "eta_sd": 0.02812040812188146,
+   "eta_model": 0.47639992
+  },
+  {
+   "element": "Zn",
+   "z": 30,
+   "n": 3,
+   "eta_measured": 0.32633333333333336,
+   "eta_sd": 0.015044378795195691,
+   "eta_model": 0.30961
+  },
+  {
+   "element": "Zr",
+   "z": 40,
+   "n": 4,
+   "eta_measured": 0.37124999999999997,
+   "eta_sd": 0.007365459931328124,
+   "eta_model": 0.37012000000000006
+  }
+ ],
+ "n_elements": 37,
+ "bias_all": -0.004277101359407215,
+ "rms_all": 0.011342071694663218,
+ "rms_brass_band": 0.015430884270528177,
+ "brass_contrast_measured": 0.003198940262961368,
+ "brass_contrast_measured_ci95": [
+  0.00020559486619079026,
+  0.01029446801489197
+ ],
+ "brass_contrast_model": 0.003530038153937058,
+ "eta_cu_zn_measured": {
+  "Cu": 0.3194545454545455,
+  "Zn": 0.32633333333333336
+ }
+}

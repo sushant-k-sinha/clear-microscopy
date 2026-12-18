@@ -1,0 +1,25 @@
+{
+ "sample": "wire",
+ "request": "Find the Nb-rich filament bundles that stand most proud of the matrix and measure their relief",
+ "target": "bundle height above the surrounding Cu matrix (nm, AFM, plane removed)",
+ "feature_cols": [
+  "eds_nb",
+  "eds_sn",
+  "eds_cu",
+  "se_mean",
+  "se_texture",
+  "se_edges",
+  "nb_rich_fraction"
+ ],
+ "proxy_col": "eds_nb",
+ "tile_um": 2.0,
+ "cost_s": 160.0,
+ "cost_note": "50 lines at 0.5 Hz + 60 s approach and settle (line rate not stored for this scan: brass rate assumed)",
+ "notes": [
+  "No BSD on the wire: the cheap features are EDS fractions and SE only.",
+  "Relief: Nb-rich pixels minus a local (3 um) Cu-matrix reference; signed, so not logged."
+ ],
+ "log_values": null,
+ "goal": "top_k",
+ "threshold": null
+}

@@ -1,0 +1,812 @@
+{
+ "protocol": "(fixed before the first run, Dec 17, 2026):\n- Wrong scan-size metadata. For the three registered pairs that have a field-of-view check (brass AFM, polymer FIRE,\n  wire 20 um AFM), the moving channel's stated field is scaled about its centre by 1/3, 1/2, 2 and 3 (planted faults)\n  or left at 1 (clean control), with Gaussian noise of 0.5 times the image's standard deviation added (seeds 0-4).\n  The check is the shipped ``align.field_of_view_check``; a fault counts as caught when it reports a mismatch and its\n  best factor undoes the planted one within one step of its factor grid.\n- Structureless element maps. Every shipped element map of the brass and wire packages that the element-map audit\n  supports, as structured controls, against two kinds of planted noise map: Poisson counts with the map's mean, and\n  the map's own pixels randomly shuffled (same histogram, no structure); 20 seeds each. The check is the shipped\n  criterion (lag-1 autocorrelation below 0.05 flags a map as carrying no spatial information).\n- Reported: detection rate per fault with Wilson 95% intervals, and the false-alarm rate on the controls.\n- Not tested, because no check exists: swapped or unbalanced BSD quadrants, which would bias slopes silently.",
+ "summary": {
+  "field_of_view": {
+   "caught_by_factor": {
+    "0.333": {
+     "rate": 0.3333333333333333,
+     "n": 15,
+     "ci95": [
+      0.15176100694691236,
+      0.5828687484878701
+     ]
+    },
+    "0.5": {
+     "rate": 0.3333333333333333,
+     "n": 15,
+     "ci95": [
+      0.15176100694691236,
+      0.5828687484878701
+     ]
+    },
+    "2": {
+     "rate": 1.0,
+     "n": 15,
+     "ci95": [
+      0.7961107336956521,
+      1.0
+     ]
+    },
+    "3": {
+     "rate": 1.0,
+     "n": 15,
+     "ci95": [
+      0.7961107336956521,
+      1.0
+     ]
+    }
+   },
+   "caught_by_check": {
+    "brass: AFM field of view": {
+     "rate": 0.5,
+     "n": 20,
+     "ci95": [
+      0.2992949144298199,
+      0.7007050855701801
+     ]
+    },
+    "polymer: FIRE field of view": {
+     "rate": 1.0,
+     "n": 20,
+     "ci95": [
+      0.8388698745050667,
+      1.0
+     ]
+    },
+    "wire: AFM 20 um field of view": {
+     "rate": 0.5,
+     "n": 20,
+     "ci95": [
+      0.2992949144298199,
+      0.7007050855701801
+     ]
+    }
+   },
+   "false_alarm": {
+    "rate": 0.0,
+    "n": 15,
+    "ci95": [
+     -1.3877787807814457e-17,
+     0.20388926630434784
+    ]
+   }
+  },
+  "structureless_maps": {
+   "Poisson noise": {
+    "rate": 0.84375,
+    "n": 160,
+    "ci95": [
+     0.7795106867956354,
+     0.891869475507467
+    ]
+   },
+   "shipped map": {
+    "rate": 0.0,
+    "n": 8,
+    "ci95": [
+     0.0,
+     0.3244156195108769
+    ]
+   },
+   "shuffled pixels": {
+    "rate": 1.0,
+    "n": 160,
+    "ci95": [
+     0.9765529633499672,
+     1.0
+    ]
+   }
+  },
+  "lag1_of_shipped_maps": [
+   {
+    "map": "EDS/eds_Cu_element_map.tif",
+    "lag1": 0.821
+   },
+   {
+    "map": "EDS/eds_Zn_element_map.tif",
+    "lag1": 0.87
+   },
+   {
+    "map": "AFM_SEM_EDS/eds_Nb_60um_1000px.tif",
+    "lag1": 0.662
+   },
+   {
+    "map": "AFM_SEM_EDS/eds_Cu_60um_1000px.tif",
+    "lag1": 0.822
+   },
+   {
+    "map": "AFM_SEM_EDS/eds_Sn_60um_1000px.tif",
+    "lag1": 0.091
+   },
+   {
+    "map": "AFM_SEM_EDS/eds_Nb_700um_1000px.tif",
+    "lag1": 0.308
+   },
+   {
+    "map": "AFM_SEM_EDS/eds_Cu_700um_1000px.tif",
+    "lag1": 0.839
+   },
+   {
+    "map": "AFM_SEM_EDS/eds_Sn_700um_1000px.tif",
+    "lag1": 0.384
+   }
+  ]
+ },
+ "field_of_view_runs": [
+  {
+   "check": "brass: AFM field of view",
+   "factor": 0.3333333333333333,
+   "seed": 0,
+   "planted": true,
+   "flagged": false,
+   "best_factor": 0.25,
+   "caught": false
+  },
+  {
+   "check": "brass: AFM field of view",
+   "factor": 0.3333333333333333,
+   "seed": 1,
+   "planted": true,
+   "flagged": false,
+   "best_factor": 0.4,
+   "caught": false
+  },
+  {
+   "check": "brass: AFM field of view",
+   "factor": 0.3333333333333333,
+   "seed": 2,
+   "planted": true,
+   "flagged": false,
+   "best_factor": 0.3333333333333333,
+   "caught": false
+  },
+  {
+   "check": "brass: AFM field of view",
+   "factor": 0.3333333333333333,
+   "seed": 3,
+   "planted": true,
+   "flagged": false,
+   "best_factor": 0.25,
+   "caught": false
+  },
+  {
+   "check": "brass: AFM field of view",
+   "factor": 0.3333333333333333,
+   "seed": 4,
+   "planted": true,
+   "flagged": false,
+   "best_factor": 0.5,
+   "caught": false
+  },
+  {
+   "check": "brass: AFM field of view",
+   "factor": 0.5,
+   "seed": 0,
+   "planted": true,
+   "flagged": true,
+   "best_factor": 0.5,
+   "caught": false
+  },
+  {
+   "check": "brass: AFM field of view",
+   "factor": 0.5,
+   "seed": 1,
+   "planted": true,
+   "flagged": true,
+   "best_factor": 0.5,
+   "caught": false
+  },
+  {
+   "check": "brass: AFM field of view",
+   "factor": 0.5,
+   "seed": 2,
+   "planted": true,
+   "flagged": true,
+   "best_factor": 0.5,
+   "caught": false
+  },
+  {
+   "check": "brass: AFM field of view",
+   "factor": 0.5,
+   "seed": 3,
+   "planted": true,
+   "flagged": true,
+   "best_factor": 0.5,
+   "caught": false
+  },
+  {
+   "check": "brass: AFM field of view",
+   "factor": 0.5,
+   "seed": 4,
+   "planted": true,
+   "flagged": true,
+   "best_factor": 0.25,
+   "caught": false
+  },
+  {
+   "check": "brass: AFM field of view",
+   "factor": 1.0,
+   "seed": 0,
+   "planted": false,
+   "flagged": false,
+   "best_factor": 0.25,
+   "caught": null
+  },
+  {
+   "check": "brass: AFM field of view",
+   "factor": 1.0,
+   "seed": 1,
+   "planted": false,
+   "flagged": false,
+   "best_factor": 0.25,
+   "caught": null
+  },
+  {
+   "check": "brass: AFM field of view",
+   "factor": 1.0,
+   "seed": 2,
+   "planted": false,
+   "flagged": false,
+   "best_factor": 0.25,
+   "caught": null
+  },
+  {
+   "check": "brass: AFM field of view",
+   "factor": 1.0,
+   "seed": 3,
+   "planted": false,
+   "flagged": false,
+   "best_factor": 0.25,
+   "caught": null
+  },
+  {
+   "check": "brass: AFM field of view",
+   "factor": 1.0,
+   "seed": 4,
+   "planted": false,
+   "flagged": false,
+   "best_factor": 0.25,
+   "caught": null
+  },
+  {
+   "check": "brass: AFM field of view",
+   "factor": 2.0,
+   "seed": 0,
+   "planted": true,
+   "flagged": true,
+   "best_factor": 0.5,
+   "caught": true
+  },
+  {
+   "check": "brass: AFM field of view",
+   "factor": 2.0,
+   "seed": 1,
+   "planted": true,
+   "flagged": true,
+   "best_factor": 0.5,
+   "caught": true
+  },
+  {
+   "check": "brass: AFM field of view",
+   "factor": 2.0,
+   "seed": 2,
+   "planted": true,
+   "flagged": true,
+   "best_factor": 0.5,
+   "caught": true
+  },
+  {
+   "check": "brass: AFM field of view",
+   "factor": 2.0,
+   "seed": 3,
+   "planted": true,
+   "flagged": true,
+   "best_factor": 0.5,
+   "caught": true
+  },
+  {
+   "check": "brass: AFM field of view",
+   "factor": 2.0,
+   "seed": 4,
+   "planted": true,
+   "flagged": true,
+   "best_factor": 0.5,
+   "caught": true
+  },
+  {
+   "check": "brass: AFM field of view",
+   "factor": 3.0,
+   "seed": 0,
+   "planted": true,
+   "flagged": true,
+   "best_factor": 0.3333333333333333,
+   "caught": true
+  },
+  {
+   "check": "brass: AFM field of view",
+   "factor": 3.0,
+   "seed": 1,
+   "planted": true,
+   "flagged": true,
+   "best_factor": 0.3333333333333333,
+   "caught": true
+  },
+  {
+   "check": "brass: AFM field of view",
+   "factor": 3.0,
+   "seed": 2,
+   "planted": true,
+   "flagged": true,
+   "best_factor": 0.3333333333333333,
+   "caught": true
+  },
+  {
+   "check": "brass: AFM field of view",
+   "factor": 3.0,
+   "seed": 3,
+   "planted": true,
+   "flagged": true,
+   "best_factor": 0.3333333333333333,
+   "caught": true
+  },
+  {
+   "check": "brass: AFM field of view",
+   "factor": 3.0,
+   "seed": 4,
+   "planted": true,
+   "flagged": true,
+   "best_factor": 0.3333333333333333,
+   "caught": true
+  },
+  {
+   "check": "polymer: FIRE field of view",
+   "factor": 0.3333333333333333,
+   "seed": 0,
+   "planted": true,
+   "flagged": true,
+   "best_factor": 3.0,
+   "caught": true
+  },
+  {
+   "check": "polymer: FIRE field of view",
+   "factor": 0.3333333333333333,
+   "seed": 1,
+   "planted": true,
+   "flagged": true,
+   "best_factor": 3.0,
+   "caught": true
+  },
+  {
+   "check": "polymer: FIRE field of view",
+   "factor": 0.3333333333333333,
+   "seed": 2,
+   "planted": true,
+   "flagged": true,
+   "best_factor": 3.0,
+   "caught": true
+  },
+  {
+   "check": "polymer: FIRE field of view",
+   "factor": 0.3333333333333333,
+   "seed": 3,
+   "planted": true,
+   "flagged": true,
+   "best_factor": 3.0,
+   "caught": true
+  },
+  {
+   "check": "polymer: FIRE field of view",
+   "factor": 0.3333333333333333,
+   "seed": 4,
+   "planted": true,
+   "flagged": true,
+   "best_factor": 3.0,
+   "caught": true
+  },
+  {
+   "check": "polymer: FIRE field of view",
+   "factor": 0.5,
+   "seed": 0,
+   "planted": true,
+   "flagged": true,
+   "best_factor": 2.0,
+   "caught": true
+  },
+  {
+   "check": "polymer: FIRE field of view",
+   "factor": 0.5,
+   "seed": 1,
+   "planted": true,
+   "flagged": true,
+   "best_factor": 2.0,
+   "caught": true
+  },
+  {
+   "check": "polymer: FIRE field of view",
+   "factor": 0.5,
+   "seed": 2,
+   "planted": true,
+   "flagged": true,
+   "best_factor": 2.0,
+   "caught": true
+  },
+  {
+   "check": "polymer: FIRE field of view",
+   "factor": 0.5,
+   "seed": 3,
+   "planted": true,
+   "flagged": true,
+   "best_factor": 2.0,
+   "caught": true
+  },
+  {
+   "check": "polymer: FIRE field of view",
+   "factor": 0.5,
+   "seed": 4,
+   "planted": true,
+   "flagged": true,
+   "best_factor": 2.0,
+   "caught": true
+  },
+  {
+   "check": "polymer: FIRE field of view",
+   "factor": 1.0,
+   "seed": 0,
+   "planted": false,
+   "flagged": false,
+   "best_factor": 1.0,
+   "caught": null
+  },
+  {
+   "check": "polymer: FIRE field of view",
+   "factor": 1.0,
+   "seed": 1,
+   "planted": false,
+   "flagged": false,
+   "best_factor": 1.0,
+   "caught": null
+  },
+  {
+   "check": "polymer: FIRE field of view",
+   "factor": 1.0,
+   "seed": 2,
+   "planted": false,
+   "flagged": false,
+   "best_factor": 1.0,
+   "caught": null
+  },
+  {
+   "check": "polymer: FIRE field of view",
+   "factor": 1.0,
+   "seed": 3,
+   "planted": false,
+   "flagged": false,
+   "best_factor": 1.0,
+   "caught": null
+  },
+  {
+   "check": "polymer: FIRE field of view",
+   "factor": 1.0,
+   "seed": 4,
+   "planted": false,
+   "flagged": false,
+   "best_factor": 1.0,
+   "caught": null
+  },
+  {
+   "check": "polymer: FIRE field of view",
+   "factor": 2.0,
+   "seed": 0,
+   "planted": true,
+   "flagged": true,
+   "best_factor": 0.5,
+   "caught": true
+  },
+  {
+   "check": "polymer: FIRE field of view",
+   "factor": 2.0,
+   "seed": 1,
+   "planted": true,
+   "flagged": true,
+   "best_factor": 0.5,
+   "caught": true
+  },
+  {
+   "check": "polymer: FIRE field of view",
+   "factor": 2.0,
+   "seed": 2,
+   "planted": true,
+   "flagged": true,
+   "best_factor": 0.5,
+   "caught": true
+  },
+  {
+   "check": "polymer: FIRE field of view",
+   "factor": 2.0,
+   "seed": 3,
+   "planted": true,
+   "flagged": true,
+   "best_factor": 0.5,
+   "caught": true
+  },
+  {
+   "check": "polymer: FIRE field of view",
+   "factor": 2.0,
+   "seed": 4,
+   "planted": true,
+   "flagged": true,
+   "best_factor": 0.5,
+   "caught": true
+  },
+  {
+   "check": "polymer: FIRE field of view",
+   "factor": 3.0,
+   "seed": 0,
+   "planted": true,
+   "flagged": true,
+   "best_factor": 0.3333333333333333,
+   "caught": true
+  },
+  {
+   "check": "polymer: FIRE field of view",
+   "factor": 3.0,
+   "seed": 1,
+   "planted": true,
+   "flagged": true,
+   "best_factor": 0.3333333333333333,
+   "caught": true
+  },
+  {
+   "check": "polymer: FIRE field of view",
+   "factor": 3.0,
+   "seed": 2,
+   "planted": true,
+   "flagged": true,
+   "best_factor": 0.3333333333333333,
+   "caught": true
+  },
+  {
+   "check": "polymer: FIRE field of view",
+   "factor": 3.0,
+   "seed": 3,
+   "planted": true,
+   "flagged": true,
+   "best_factor": 0.3333333333333333,
+   "caught": true
+  },
+  {
+   "check": "polymer: FIRE field of view",
+   "factor": 3.0,
+   "seed": 4,
+   "planted": true,
+   "flagged": true,
+   "best_factor": 0.3333333333333333,
+   "caught": true
+  },
+  {
+   "check": "wire: AFM 20 um field of view",
+   "factor": 0.3333333333333333,
+   "seed": 0,
+   "planted": true,
+   "flagged": true,
+   "best_factor": 0.3333333333333333,
+   "caught": false
+  },
+  {
+   "check": "wire: AFM 20 um field of view",
+   "factor": 0.3333333333333333,
+   "seed": 1,
+   "planted": true,
+   "flagged": true,
+   "best_factor": 0.3333333333333333,
+   "caught": false
+  },
+  {
+   "check": "wire: AFM 20 um field of view",
+   "factor": 0.3333333333333333,
+   "seed": 2,
+   "planted": true,
+   "flagged": true,
+   "best_factor": 0.3333333333333333,
+   "caught": false
+  },
+  {
+   "check": "wire: AFM 20 um field of view",
+   "factor": 0.3333333333333333,
+   "seed": 3,
+   "planted": true,
+   "flagged": true,
+   "best_factor": 0.3333333333333333,
+   "caught": false
+  },
+  {
+   "check": "wire: AFM 20 um field of view",
+   "factor": 0.3333333333333333,
+   "seed": 4,
+   "planted": true,
+   "flagged": true,
+   "best_factor": 0.3333333333333333,
+   "caught": false
+  },
+  {
+   "check": "wire: AFM 20 um field of view",
+   "factor": 0.5,
+   "seed": 0,
+   "planted": true,
+   "flagged": true,
+   "best_factor": 0.25,
+   "caught": false
+  },
+  {
+   "check": "wire: AFM 20 um field of view",
+   "factor": 0.5,
+   "seed": 1,
+   "planted": true,
+   "flagged": true,
+   "best_factor": 0.25,
+   "caught": false
+  },
+  {
+   "check": "wire: AFM 20 um field of view",
+   "factor": 0.5,
+   "seed": 2,
+   "planted": true,
+   "flagged": true,
+   "best_factor": 0.25,
+   "caught": false
+  },
+  {
+   "check": "wire: AFM 20 um field of view",
+   "factor": 0.5,
+   "seed": 3,
+   "planted": true,
+   "flagged": true,
+   "best_factor": 0.25,
+   "caught": false
+  },
+  {
+   "check": "wire: AFM 20 um field of view",
+   "factor": 0.5,
+   "seed": 4,
+   "planted": true,
+   "flagged": true,
+   "best_factor": 0.25,
+   "caught": false
+  },
+  {
+   "check": "wire: AFM 20 um field of view",
+   "factor": 1.0,
+   "seed": 0,
+   "planted": false,
+   "flagged": false,
+   "best_factor": 0.25,
+   "caught": null
+  },
+  {
+   "check": "wire: AFM 20 um field of view",
+   "factor": 1.0,
+   "seed": 1,
+   "planted": false,
+   "flagged": false,
+   "best_factor": 1.0,
+   "caught": null
+  },
+  {
+   "check": "wire: AFM 20 um field of view",
+   "factor": 1.0,
+   "seed": 2,
+   "planted": false,
+   "flagged": false,
+   "best_factor": 0.25,
+   "caught": null
+  },
+  {
+   "check": "wire: AFM 20 um field of view",
+   "factor": 1.0,
+   "seed": 3,
+   "planted": false,
+   "flagged": false,
+   "best_factor": 0.25,
+   "caught": null
+  },
+  {
+   "check": "wire: AFM 20 um field of view",
+   "factor": 1.0,
+   "seed": 4,
+   "planted": false,
+   "flagged": false,
+   "best_factor": 0.25,
+   "caught": null
+  },
+  {
+   "check": "wire: AFM 20 um field of view",
+   "factor": 2.0,
+   "seed": 0,
+   "planted": true,
+   "flagged": true,
+   "best_factor": 0.5,
+   "caught": true
+  },
+  {
+   "check": "wire: AFM 20 um field of view",
+   "factor": 2.0,
+   "seed": 1,
+   "planted": true,
+   "flagged": true,
+   "best_factor": 0.5,
+   "caught": true
+  },
+  {
+   "check": "wire: AFM 20 um field of view",
+   "factor": 2.0,
+   "seed": 2,
+   "planted": true,
+   "flagged": true,
+   "best_factor": 0.5,
+   "caught": true
+  },
+  {
+   "check": "wire: AFM 20 um field of view",
+   "factor": 2.0,
+   "seed": 3,
+   "planted": true,
+   "flagged": true,
+   "best_factor": 0.5,
+   "caught": true
+  },
+  {
+   "check": "wire: AFM 20 um field of view",
+   "factor": 2.0,
+   "seed": 4,
+   "planted": true,
+   "flagged": true,
+   "best_factor": 0.5,
+   "caught": true
+  },
+  {
+   "check": "wire: AFM 20 um field of view",
+   "factor": 3.0,
+   "seed": 0,
+   "planted": true,
+   "flagged": true,
+   "best_factor": 0.3333333333333333,
+   "caught": true
+  },
+  {
+   "check": "wire: AFM 20 um field of view",
+   "factor": 3.0,
+   "seed": 1,
+   "planted": true,
+   "flagged": true,
+   "best_factor": 0.3333333333333333,
+   "caught": true
+  },
+  {
+   "check": "wire: AFM 20 um field of view",
+   "factor": 3.0,
+   "seed": 2,
+   "planted": true,
+   "flagged": true,
+   "best_factor": 0.3333333333333333,
+   "caught": true
+  },
+  {
+   "check": "wire: AFM 20 um field of view",
+   "factor": 3.0,
+   "seed": 3,
+   "planted": true,
+   "flagged": true,
+   "best_factor": 0.3333333333333333,
+   "caught": true
+  },
+  {
+   "check": "wire: AFM 20 um field of view",
+   "factor": 3.0,
+   "seed": 4,
+   "planted": true,
+   "flagged": true,
+   "best_factor": 0.3333333333333333,
+   "caught": true
+  }
+ ]
+}

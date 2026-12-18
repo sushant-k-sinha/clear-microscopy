@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "CLEAR: a physics-guided AI workflow for correlative SEM–EDS–AFM"
+abstract: >-
+  CLEAR checks correlative SEM, BSD, EDS and AFM data, links the channels, explains the contrast, anchors SEM heights
+  to AFM and recommends the next measurement. Built for challenge 1.22 of the ML for Microscopy Hackathon 3 on
+  correlative AFM-in-SEM data.
+authors:
+  - family-names: Sinha
+    given-names: Sushant
+    affiliation: "Department of Materials Science and Engineering, Texas A&M University"
+version: 1.0.0
+date-released: 2026-12-17
+license: MIT
+repository-code: "https://github.com/sushant-k-sinha/clear-microscopy"
+keywords:
+  - correlative microscopy
+  - scanning electron microscopy
+  - atomic force microscopy
+  - energy-dispersive X-ray spectroscopy
+  - autonomous microscopy

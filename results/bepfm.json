@@ -1,0 +1,1198 @@
+{
+ "protocol": "(fixed before the first run, Dec 17, 2026):\n- Data: the BE-PFM BiFeO3 image of Zenodo record 3667000 (128 x 128 pixels, a 102-bin band-excitation response and\n  a simple-harmonic-oscillator fit per pixel), read with h5py; candidates are 3 x 3 pixel blocks (1764).\n- Cheap features: response amplitude and phase at two frequencies either side of the mean resonance, as a\n  dual-frequency tracking scan would record, block-averaged with their local texture, and the amplitude ratio of the\n  two frequencies. Hidden value: the fitted resonance frequency (local contact stiffness), revealed one candidate at a\n  time.\n- Goal: the true top 25. Policies as on DKL-BEPS: random, rank by one channel (the amplitude ratio), the best single\n  channel in hindsight, a spatial GP without channel features, and ours. Budgets of 50, 100 and 150 measurements;\n  10 seeds; recall of the true top 25 and the value of the reported top 25.",
+ "candidates": 1764,
+ "k": 25,
+ "seeds": [
+  0,
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  9
+ ],
+ "policies": [
+  "random",
+  "greedy_proxy",
+  "greedy_oracle_proxy",
+  "spatial_gp",
+  "ours"
+ ],
+ "summary": [
+  {
+   "policy": "greedy_oracle_proxy",
+   "budget": 50,
+   "recall_mean": 0.84,
+   "recall_sd": 0.0,
+   "value_mean": 0.9937,
+   "fraction_measured": 0.0283
+  },
+  {
+   "policy": "greedy_oracle_proxy",
+   "budget": 100,
+   "recall_mean": 0.96,
+   "recall_sd": 0.0,
+   "value_mean": 0.9989,
+   "fraction_measured": 0.0567
+  },
+  {
+   "policy": "greedy_oracle_proxy",
+   "budget": 150,
+   "recall_mean": 1.0,
+   "recall_sd": 0.0,
+   "value_mean": 1.0,
+   "fraction_measured": 0.085
+  },
+  {
+   "policy": "greedy_proxy",
+   "budget": 50,
+   "recall_mean": 0.84,
+   "recall_sd": 0.0,
+   "value_mean": 0.9937,
+   "fraction_measured": 0.0283
+  },
+  {
+   "policy": "greedy_proxy",
+   "budget": 100,
+   "recall_mean": 0.96,
+   "recall_sd": 0.0,
+   "value_mean": 0.9989,
+   "fraction_measured": 0.0567
+  },
+  {
+   "policy": "greedy_proxy",
+   "budget": 150,
+   "recall_mean": 1.0,
+   "recall_sd": 0.0,
+   "value_mean": 1.0,
+   "fraction_measured": 0.085
+  },
+  {
+   "policy": "ours",
+   "budget": 50,
+   "recall_mean": 0.712,
+   "recall_sd": 0.0454,
+   "value_mean": 0.9846,
+   "fraction_measured": 0.0283
+  },
+  {
+   "policy": "ours",
+   "budget": 100,
+   "recall_mean": 0.896,
+   "recall_sd": 0.0207,
+   "value_mean": 0.996,
+   "fraction_measured": 0.0567
+  },
+  {
+   "policy": "ours",
+   "budget": 150,
+   "recall_mean": 0.92,
+   "recall_sd": 0.0,
+   "value_mean": 0.9973,
+   "fraction_measured": 0.085
+  },
+  {
+   "policy": "random",
+   "budget": 50,
+   "recall_mean": 0.02,
+   "recall_sd": 0.0283,
+   "value_mean": 0.4481,
+   "fraction_measured": 0.0283
+  },
+  {
+   "policy": "random",
+   "budget": 100,
+   "recall_mean": 0.06,
+   "recall_sd": 0.0573,
+   "value_mean": 0.6646,
+   "fraction_measured": 0.0567
+  },
+  {
+   "policy": "random",
+   "budget": 150,
+   "recall_mean": 0.076,
+   "recall_sd": 0.0548,
+   "value_mean": 0.7254,
+   "fraction_measured": 0.085
+  },
+  {
+   "policy": "spatial_gp",
+   "budget": 50,
+   "recall_mean": 0.132,
+   "recall_sd": 0.0801,
+   "value_mean": 0.7122,
+   "fraction_measured": 0.0283
+  },
+  {
+   "policy": "spatial_gp",
+   "budget": 100,
+   "recall_mean": 0.248,
+   "recall_sd": 0.1012,
+   "value_mean": 0.8015,
+   "fraction_measured": 0.0567
+  },
+  {
+   "policy": "spatial_gp",
+   "budget": 150,
+   "recall_mean": 0.304,
+   "recall_sd": 0.1019,
+   "value_mean": 0.8272,
+   "fraction_measured": 0.085
+  }
+ ],
+ "runs": [
+  {
+   "policy": "random",
+   "seed": 0,
+   "budget": 50,
+   "recall": 0.08,
+   "value": 0.4418
+  },
+  {
+   "policy": "random",
+   "seed": 0,
+   "budget": 100,
+   "recall": 0.16,
+   "value": 0.6566
+  },
+  {
+   "policy": "random",
+   "seed": 0,
+   "budget": 150,
+   "recall": 0.16,
+   "value": 0.7389
+  },
+  {
+   "policy": "greedy_proxy",
+   "seed": 0,
+   "budget": 50,
+   "recall": 0.84,
+   "value": 0.9937
+  },
+  {
+   "policy": "greedy_proxy",
+   "seed": 0,
+   "budget": 100,
+   "recall": 0.96,
+   "value": 0.9989
+  },
+  {
+   "policy": "greedy_proxy",
+   "seed": 0,
+   "budget": 150,
+   "recall": 1.0,
+   "value": 1.0
+  },
+  {
+   "policy": "greedy_oracle_proxy",
+   "seed": 0,
+   "budget": 50,
+   "recall": 0.84,
+   "value": 0.9937
+  },
+  {
+   "policy": "greedy_oracle_proxy",
+   "seed": 0,
+   "budget": 100,
+   "recall": 0.96,
+   "value": 0.9989
+  },
+  {
+   "policy": "greedy_oracle_proxy",
+   "seed": 0,
+   "budget": 150,
+   "recall": 1.0,
+   "value": 1.0
+  },
+  {
+   "policy": "spatial_gp",
+   "seed": 0,
+   "budget": 50,
+   "recall": 0.12,
+   "value": 0.7377
+  },
+  {
+   "policy": "spatial_gp",
+   "seed": 0,
+   "budget": 100,
+   "recall": 0.12,
+   "value": 0.798
+  },
+  {
+   "policy": "spatial_gp",
+   "seed": 0,
+   "budget": 150,
+   "recall": 0.36,
+   "value": 0.8402
+  },
+  {
+   "policy": "ours",
+   "seed": 0,
+   "budget": 50,
+   "recall": 0.72,
+   "value": 0.9887
+  },
+  {
+   "policy": "ours",
+   "seed": 0,
+   "budget": 100,
+   "recall": 0.88,
+   "value": 0.9951
+  },
+  {
+   "policy": "ours",
+   "seed": 0,
+   "budget": 150,
+   "recall": 0.92,
+   "value": 0.9973
+  },
+  {
+   "policy": "random",
+   "seed": 1,
+   "budget": 50,
+   "recall": 0.0,
+   "value": 0.5446
+  },
+  {
+   "policy": "random",
+   "seed": 1,
+   "budget": 100,
+   "recall": 0.0,
+   "value": 0.6523
+  },
+  {
+   "policy": "random",
+   "seed": 1,
+   "budget": 150,
+   "recall": 0.08,
+   "value": 0.7265
+  },
+  {
+   "policy": "greedy_proxy",
+   "seed": 1,
+   "budget": 50,
+   "recall": 0.84,
+   "value": 0.9937
+  },
+  {
+   "policy": "greedy_proxy",
+   "seed": 1,
+   "budget": 100,
+   "recall": 0.96,
+   "value": 0.9989
+  },
+  {
+   "policy": "greedy_proxy",
+   "seed": 1,
+   "budget": 150,
+   "recall": 1.0,
+   "value": 1.0
+  },
+  {
+   "policy": "greedy_oracle_proxy",
+   "seed": 1,
+   "budget": 50,
+   "recall": 0.84,
+   "value": 0.9937
+  },
+  {
+   "policy": "greedy_oracle_proxy",
+   "seed": 1,
+   "budget": 100,
+   "recall": 0.96,
+   "value": 0.9989
+  },
+  {
+   "policy": "greedy_oracle_proxy",
+   "seed": 1,
+   "budget": 150,
+   "recall": 1.0,
+   "value": 1.0
+  },
+  {
+   "policy": "spatial_gp",
+   "seed": 1,
+   "budget": 50,
+   "recall": 0.0,
+   "value": 0.6693
+  },
+  {
+   "policy": "spatial_gp",
+   "seed": 1,
+   "budget": 100,
+   "recall": 0.28,
+   "value": 0.7801
+  },
+  {
+   "policy": "spatial_gp",
+   "seed": 1,
+   "budget": 150,
+   "recall": 0.32,
+   "value": 0.8297
+  },
+  {
+   "policy": "ours",
+   "seed": 1,
+   "budget": 50,
+   "recall": 0.72,
+   "value": 0.9891
+  },
+  {
+   "policy": "ours",
+   "seed": 1,
+   "budget": 100,
+   "recall": 0.88,
+   "value": 0.9951
+  },
+  {
+   "policy": "ours",
+   "seed": 1,
+   "budget": 150,
+   "recall": 0.92,
+   "value": 0.9973
+  },
+  {
+   "policy": "random",
+   "seed": 2,
+   "budget": 50,
+   "recall": 0.0,
+   "value": 0.4343
+  },
+  {
+   "policy": "random",
+   "seed": 2,
+   "budget": 100,
+   "recall": 0.12,
+   "value": 0.7205
+  },
+  {
+   "policy": "random",
+   "seed": 2,
+   "budget": 150,
+   "recall": 0.16,
+   "value": 0.769
+  },
+  {
+   "policy": "greedy_proxy",
+   "seed": 2,
+   "budget": 50,
+   "recall": 0.84,
+   "value": 0.9937
+  },
+  {
+   "policy": "greedy_proxy",
+   "seed": 2,
+   "budget": 100,
+   "recall": 0.96,
+   "value": 0.9989
+  },
+  {
+   "policy": "greedy_proxy",
+   "seed": 2,
+   "budget": 150,
+   "recall": 1.0,
+   "value": 1.0
+  },
+  {
+   "policy": "greedy_oracle_proxy",
+   "seed": 2,
+   "budget": 50,
+   "recall": 0.84,
+   "value": 0.9937
+  },
+  {
+   "policy": "greedy_oracle_proxy",
+   "seed": 2,
+   "budget": 100,
+   "recall": 0.96,
+   "value": 0.9989
+  },
+  {
+   "policy": "greedy_oracle_proxy",
+   "seed": 2,
+   "budget": 150,
+   "recall": 1.0,
+   "value": 1.0
+  },
+  {
+   "policy": "spatial_gp",
+   "seed": 2,
+   "budget": 50,
+   "recall": 0.16,
+   "value": 0.7554
+  },
+  {
+   "policy": "spatial_gp",
+   "seed": 2,
+   "budget": 100,
+   "recall": 0.32,
+   "value": 0.8274
+  },
+  {
+   "policy": "spatial_gp",
+   "seed": 2,
+   "budget": 150,
+   "recall": 0.32,
+   "value": 0.8299
+  },
+  {
+   "policy": "ours",
+   "seed": 2,
+   "budget": 50,
+   "recall": 0.68,
+   "value": 0.9865
+  },
+  {
+   "policy": "ours",
+   "seed": 2,
+   "budget": 100,
+   "recall": 0.88,
+   "value": 0.9951
+  },
+  {
+   "policy": "ours",
+   "seed": 2,
+   "budget": 150,
+   "recall": 0.92,
+   "value": 0.9973
+  },
+  {
+   "policy": "random",
+   "seed": 3,
+   "budget": 50,
+   "recall": 0.04,
+   "value": 0.4304
+  },
+  {
+   "policy": "random",
+   "seed": 3,
+   "budget": 100,
+   "recall": 0.04,
+   "value": 0.6398
+  },
+  {
+   "policy": "random",
+   "seed": 3,
+   "budget": 150,
+   "recall": 0.04,
+   "value": 0.6872
+  },
+  {
+   "policy": "greedy_proxy",
+   "seed": 3,
+   "budget": 50,
+   "recall": 0.84,
+   "value": 0.9937
+  },
+  {
+   "policy": "greedy_proxy",
+   "seed": 3,
+   "budget": 100,
+   "recall": 0.96,
+   "value": 0.9989
+  },
+  {
+   "policy": "greedy_proxy",
+   "seed": 3,
+   "budget": 150,
+   "recall": 1.0,
+   "value": 1.0
+  },
+  {
+   "policy": "greedy_oracle_proxy",
+   "seed": 3,
+   "budget": 50,
+   "recall": 0.84,
+   "value": 0.9937
+  },
+  {
+   "policy": "greedy_oracle_proxy",
+   "seed": 3,
+   "budget": 100,
+   "recall": 0.96,
+   "value": 0.9989
+  },
+  {
+   "policy": "greedy_oracle_proxy",
+   "seed": 3,
+   "budget": 150,
+   "recall": 1.0,
+   "value": 1.0
+  },
+  {
+   "policy": "spatial_gp",
+   "seed": 3,
+   "budget": 50,
+   "recall": 0.04,
+   "value": 0.7251
+  },
+  {
+   "policy": "spatial_gp",
+   "seed": 3,
+   "budget": 100,
+   "recall": 0.24,
+   "value": 0.8271
+  },
+  {
+   "policy": "spatial_gp",
+   "seed": 3,
+   "budget": 150,
+   "recall": 0.4,
+   "value": 0.8565
+  },
+  {
+   "policy": "ours",
+   "seed": 3,
+   "budget": 50,
+   "recall": 0.68,
+   "value": 0.9703
+  },
+  {
+   "policy": "ours",
+   "seed": 3,
+   "budget": 100,
+   "recall": 0.88,
+   "value": 0.9951
+  },
+  {
+   "policy": "ours",
+   "seed": 3,
+   "budget": 150,
+   "recall": 0.92,
+   "value": 0.9973
+  },
+  {
+   "policy": "random",
+   "seed": 4,
+   "budget": 50,
+   "recall": 0.0,
+   "value": 0.455
+  },
+  {
+   "policy": "random",
+   "seed": 4,
+   "budget": 100,
+   "recall": 0.04,
+   "value": 0.6843
+  },
+  {
+   "policy": "random",
+   "seed": 4,
+   "budget": 150,
+   "recall": 0.04,
+   "value": 0.7169
+  },
+  {
+   "policy": "greedy_proxy",
+   "seed": 4,
+   "budget": 50,
+   "recall": 0.84,
+   "value": 0.9937
+  },
+  {
+   "policy": "greedy_proxy",
+   "seed": 4,
+   "budget": 100,
+   "recall": 0.96,
+   "value": 0.9989
+  },
+  {
+   "policy": "greedy_proxy",
+   "seed": 4,
+   "budget": 150,
+   "recall": 1.0,
+   "value": 1.0
+  },
+  {
+   "policy": "greedy_oracle_proxy",
+   "seed": 4,
+   "budget": 50,
+   "recall": 0.84,
+   "value": 0.9937
+  },
+  {
+   "policy": "greedy_oracle_proxy",
+   "seed": 4,
+   "budget": 100,
+   "recall": 0.96,
+   "value": 0.9989
+  },
+  {
+   "policy": "greedy_oracle_proxy",
+   "seed": 4,
+   "budget": 150,
+   "recall": 1.0,
+   "value": 1.0
+  },
+  {
+   "policy": "spatial_gp",
+   "seed": 4,
+   "budget": 50,
+   "recall": 0.04,
+   "value": 0.6617
+  },
+  {
+   "policy": "spatial_gp",
+   "seed": 4,
+   "budget": 100,
+   "recall": 0.04,
+   "value": 0.7359
+  },
+  {
+   "policy": "spatial_gp",
+   "seed": 4,
+   "budget": 150,
+   "recall": 0.04,
+   "value": 0.7531
+  },
+  {
+   "policy": "ours",
+   "seed": 4,
+   "budget": 50,
+   "recall": 0.8,
+   "value": 0.9914
+  },
+  {
+   "policy": "ours",
+   "seed": 4,
+   "budget": 100,
+   "recall": 0.92,
+   "value": 0.9973
+  },
+  {
+   "policy": "ours",
+   "seed": 4,
+   "budget": 150,
+   "recall": 0.92,
+   "value": 0.9973
+  },
+  {
+   "policy": "random",
+   "seed": 5,
+   "budget": 50,
+   "recall": 0.0,
+   "value": 0.5576
+  },
+  {
+   "policy": "random",
+   "seed": 5,
+   "budget": 100,
+   "recall": 0.0,
+   "value": 0.6679
+  },
+  {
+   "policy": "random",
+   "seed": 5,
+   "budget": 150,
+   "recall": 0.04,
+   "value": 0.7117
+  },
+  {
+   "policy": "greedy_proxy",
+   "seed": 5,
+   "budget": 50,
+   "recall": 0.84,
+   "value": 0.9937
+  },
+  {
+   "policy": "greedy_proxy",
+   "seed": 5,
+   "budget": 100,
+   "recall": 0.96,
+   "value": 0.9989
+  },
+  {
+   "policy": "greedy_proxy",
+   "seed": 5,
+   "budget": 150,
+   "recall": 1.0,
+   "value": 1.0
+  },
+  {
+   "policy": "greedy_oracle_proxy",
+   "seed": 5,
+   "budget": 50,
+   "recall": 0.84,
+   "value": 0.9937
+  },
+  {
+   "policy": "greedy_oracle_proxy",
+   "seed": 5,
+   "budget": 100,
+   "recall": 0.96,
+   "value": 0.9989
+  },
+  {
+   "policy": "greedy_oracle_proxy",
+   "seed": 5,
+   "budget": 150,
+   "recall": 1.0,
+   "value": 1.0
+  },
+  {
+   "policy": "spatial_gp",
+   "seed": 5,
+   "budget": 50,
+   "recall": 0.2,
+   "value": 0.6957
+  },
+  {
+   "policy": "spatial_gp",
+   "seed": 5,
+   "budget": 100,
+   "recall": 0.2,
+   "value": 0.7827
+  },
+  {
+   "policy": "spatial_gp",
+   "seed": 5,
+   "budget": 150,
+   "recall": 0.28,
+   "value": 0.8216
+  },
+  {
+   "policy": "ours",
+   "seed": 5,
+   "budget": 50,
+   "recall": 0.68,
+   "value": 0.9856
+  },
+  {
+   "policy": "ours",
+   "seed": 5,
+   "budget": 100,
+   "recall": 0.92,
+   "value": 0.9973
+  },
+  {
+   "policy": "ours",
+   "seed": 5,
+   "budget": 150,
+   "recall": 0.92,
+   "value": 0.9973
+  },
+  {
+   "policy": "random",
+   "seed": 6,
+   "budget": 50,
+   "recall": 0.04,
+   "value": 0.4756
+  },
+  {
+   "policy": "random",
+   "seed": 6,
+   "budget": 100,
+   "recall": 0.08,
+   "value": 0.7089
+  },
+  {
+   "policy": "random",
+   "seed": 6,
+   "budget": 150,
+   "recall": 0.08,
+   "value": 0.7522
+  },
+  {
+   "policy": "greedy_proxy",
+   "seed": 6,
+   "budget": 50,
+   "recall": 0.84,
+   "value": 0.9937
+  },
+  {
+   "policy": "greedy_proxy",
+   "seed": 6,
+   "budget": 100,
+   "recall": 0.96,
+   "value": 0.9989
+  },
+  {
+   "policy": "greedy_proxy",
+   "seed": 6,
+   "budget": 150,
+   "recall": 1.0,
+   "value": 1.0
+  },
+  {
+   "policy": "greedy_oracle_proxy",
+   "seed": 6,
+   "budget": 50,
+   "recall": 0.84,
+   "value": 0.9937
+  },
+  {
+   "policy": "greedy_oracle_proxy",
+   "seed": 6,
+   "budget": 100,
+   "recall": 0.96,
+   "value": 0.9989
+  },
+  {
+   "policy": "greedy_oracle_proxy",
+   "seed": 6,
+   "budget": 150,
+   "recall": 1.0,
+   "value": 1.0
+  },
+  {
+   "policy": "spatial_gp",
+   "seed": 6,
+   "budget": 50,
+   "recall": 0.16,
+   "value": 0.7041
+  },
+  {
+   "policy": "spatial_gp",
+   "seed": 6,
+   "budget": 100,
+   "recall": 0.32,
+   "value": 0.8012
+  },
+  {
+   "policy": "spatial_gp",
+   "seed": 6,
+   "budget": 150,
+   "recall": 0.32,
+   "value": 0.8315
+  },
+  {
+   "policy": "ours",
+   "seed": 6,
+   "budget": 50,
+   "recall": 0.64,
+   "value": 0.9675
+  },
+  {
+   "policy": "ours",
+   "seed": 6,
+   "budget": 100,
+   "recall": 0.92,
+   "value": 0.9973
+  },
+  {
+   "policy": "ours",
+   "seed": 6,
+   "budget": 150,
+   "recall": 0.92,
+   "value": 0.9973
+  },
+  {
+   "policy": "random",
+   "seed": 7,
+   "budget": 50,
+   "recall": 0.0,
+   "value": 0.444
+  },
+  {
+   "policy": "random",
+   "seed": 7,
+   "budget": 100,
+   "recall": 0.12,
+   "value": 0.6682
+  },
+  {
+   "policy": "random",
+   "seed": 7,
+   "budget": 150,
+   "recall": 0.12,
+   "value": 0.7392
+  },
+  {
+   "policy": "greedy_proxy",
+   "seed": 7,
+   "budget": 50,
+   "recall": 0.84,
+   "value": 0.9937
+  },
+  {
+   "policy": "greedy_proxy",
+   "seed": 7,
+   "budget": 100,
+   "recall": 0.96,
+   "value": 0.9989
+  },
+  {
+   "policy": "greedy_proxy",
+   "seed": 7,
+   "budget": 150,
+   "recall": 1.0,
+   "value": 1.0
+  },
+  {
+   "policy": "greedy_oracle_proxy",
+   "seed": 7,
+   "budget": 50,
+   "recall": 0.84,
+   "value": 0.9937
+  },
+  {
+   "policy": "greedy_oracle_proxy",
+   "seed": 7,
+   "budget": 100,
+   "recall": 0.96,
+   "value": 0.9989
+  },
+  {
+   "policy": "greedy_oracle_proxy",
+   "seed": 7,
+   "budget": 150,
+   "recall": 1.0,
+   "value": 1.0
+  },
+  {
+   "policy": "spatial_gp",
+   "seed": 7,
+   "budget": 50,
+   "recall": 0.24,
+   "value": 0.7706
+  },
+  {
+   "policy": "spatial_gp",
+   "seed": 7,
+   "budget": 100,
+   "recall": 0.36,
+   "value": 0.8419
+  },
+  {
+   "policy": "spatial_gp",
+   "seed": 7,
+   "budget": 150,
+   "recall": 0.4,
+   "value": 0.8691
+  },
+  {
+   "policy": "ours",
+   "seed": 7,
+   "budget": 50,
+   "recall": 0.72,
+   "value": 0.9886
+  },
+  {
+   "policy": "ours",
+   "seed": 7,
+   "budget": 100,
+   "recall": 0.88,
+   "value": 0.9951
+  },
+  {
+   "policy": "ours",
+   "seed": 7,
+   "budget": 150,
+   "recall": 0.92,
+   "value": 0.9973
+  },
+  {
+   "policy": "random",
+   "seed": 8,
+   "budget": 50,
+   "recall": 0.04,
+   "value": 0.3282
+  },
+  {
+   "policy": "random",
+   "seed": 8,
+   "budget": 100,
+   "recall": 0.04,
+   "value": 0.6527
+  },
+  {
+   "policy": "random",
+   "seed": 8,
+   "budget": 150,
+   "recall": 0.04,
+   "value": 0.7279
+  },
+  {
+   "policy": "greedy_proxy",
+   "seed": 8,
+   "budget": 50,
+   "recall": 0.84,
+   "value": 0.9937
+  },
+  {
+   "policy": "greedy_proxy",
+   "seed": 8,
+   "budget": 100,
+   "recall": 0.96,
+   "value": 0.9989
+  },
+  {
+   "policy": "greedy_proxy",
+   "seed": 8,
+   "budget": 150,
+   "recall": 1.0,
+   "value": 1.0
+  },
+  {
+   "policy": "greedy_oracle_proxy",
+   "seed": 8,
+   "budget": 50,
+   "recall": 0.84,
+   "value": 0.9937
+  },
+  {
+   "policy": "greedy_oracle_proxy",
+   "seed": 8,
+   "budget": 100,
+   "recall": 0.96,
+   "value": 0.9989
+  },
+  {
+   "policy": "greedy_oracle_proxy",
+   "seed": 8,
+   "budget": 150,
+   "recall": 1.0,
+   "value": 1.0
+  },
+  {
+   "policy": "spatial_gp",
+   "seed": 8,
+   "budget": 50,
+   "recall": 0.16,
+   "value": 0.6931
+  },
+  {
+   "policy": "spatial_gp",
+   "seed": 8,
+   "budget": 100,
+   "recall": 0.28,
+   "value": 0.808
+  },
+  {
+   "policy": "spatial_gp",
+   "seed": 8,
+   "budget": 150,
+   "recall": 0.28,
+   "value": 0.8099
+  },
+  {
+   "policy": "ours",
+   "seed": 8,
+   "budget": 50,
+   "recall": 0.72,
+   "value": 0.9881
+  },
+  {
+   "policy": "ours",
+   "seed": 8,
+   "budget": 100,
+   "recall": 0.88,
+   "value": 0.9951
+  },
+  {
+   "policy": "ours",
+   "seed": 8,
+   "budget": 150,
+   "recall": 0.92,
+   "value": 0.9973
+  },
+  {
+   "policy": "random",
+   "seed": 9,
+   "budget": 50,
+   "recall": 0.0,
+   "value": 0.3695
+  },
+  {
+   "policy": "random",
+   "seed": 9,
+   "budget": 100,
+   "recall": 0.0,
+   "value": 0.5947
+  },
+  {
+   "policy": "random",
+   "seed": 9,
+   "budget": 150,
+   "recall": 0.0,
+   "value": 0.6844
+  },
+  {
+   "policy": "greedy_proxy",
+   "seed": 9,
+   "budget": 50,
+   "recall": 0.84,
+   "value": 0.9937
+  },
+  {
+   "policy": "greedy_proxy",
+   "seed": 9,
+   "budget": 100,
+   "recall": 0.96,
+   "value": 0.9989
+  },
+  {
+   "policy": "greedy_proxy",
+   "seed": 9,
+   "budget": 150,
+   "recall": 1.0,
+   "value": 1.0
+  },
+  {
+   "policy": "greedy_oracle_proxy",
+   "seed": 9,
+   "budget": 50,
+   "recall": 0.84,
+   "value": 0.9937
+  },
+  {
+   "policy": "greedy_oracle_proxy",
+   "seed": 9,
+   "budget": 100,
+   "recall": 0.96,
+   "value": 0.9989
+  },
+  {
+   "policy": "greedy_oracle_proxy",
+   "seed": 9,
+   "budget": 150,
+   "recall": 1.0,
+   "value": 1.0
+  },
+  {
+   "policy": "spatial_gp",
+   "seed": 9,
+   "budget": 50,
+   "recall": 0.2,
+   "value": 0.7096
+  },
+  {
+   "policy": "spatial_gp",
+   "seed": 9,
+   "budget": 100,
+   "recall": 0.32,
+   "value": 0.8127
+  },
+  {
+   "policy": "spatial_gp",
+   "seed": 9,
+   "budget": 150,
+   "recall": 0.32,
+   "value": 0.8309
+  },
+  {
+   "policy": "ours",
+   "seed": 9,
+   "budget": 50,
+   "recall": 0.76,
+   "value": 0.9902
+  },
+  {
+   "policy": "ours",
+   "seed": 9,
+   "budget": 100,
+   "recall": 0.92,
+   "value": 0.9973
+  },
+  {
+   "policy": "ours",
+   "seed": 9,
+   "budget": 150,
+   "recall": 0.92,
+   "value": 0.9973
+  }
+ ]
+}

@@ -1,0 +1,450 @@
+{
+ "models": [
+  "claude-opus-5-5",
+  "claude-sonnet-5-5"
+ ],
+ "by_model": {
+  "claude-opus-5-5": {
+   "with_tools": {
+    "runs": 30,
+    "correct": 28,
+    "correct_rate": 0.933,
+    "correct_ci95": [
+     0.787,
+     0.982
+    ],
+    "mechanism": 28,
+    "mechanism_rate": 0.933,
+    "brier_score": 0.086
+   },
+   "recall_only": {
+    "runs": 30,
+    "correct": 19,
+    "correct_rate": 0.633,
+    "correct_ci95": [
+     0.455,
+     0.781
+    ],
+    "mechanism": 25,
+    "mechanism_rate": 0.833,
+    "brier_score": 0.219
+   },
+   "paired_tasks": 30,
+   "tools_better": 11,
+   "recall_better": 2,
+   "mcnemar_exact_p": 0.0224609375
+  },
+  "claude-sonnet-5-5": {
+   "with_tools": {
+    "runs": 30,
+    "correct": 29,
+    "correct_rate": 0.967,
+    "correct_ci95": [
+     0.833,
+     0.994
+    ],
+    "mechanism": 30,
+    "mechanism_rate": 1.0,
+    "brier_score": 0.058
+   },
+   "recall_only": {
+    "runs": 30,
+    "correct": 1,
+    "correct_rate": 0.033,
+    "correct_ci95": [
+     0.006,
+     0.167
+    ],
+    "mechanism": 16,
+    "mechanism_rate": 0.533,
+    "brier_score": 0.423
+   },
+   "paired_tasks": 30,
+   "tools_better": 28,
+   "recall_better": 0,
+   "mcnemar_exact_p": 7.450580596923828e-09
+  }
+ },
+ "by_task": {
+  "polymer_k": {
+   "tools": {
+    "runs": 10,
+    "correct": 10,
+    "correct_rate": 1.0,
+    "correct_ci95": [
+     0.722,
+     1.0
+    ],
+    "mechanism": 10,
+    "mechanism_rate": 1.0,
+    "brier_score": 0.107
+   },
+   "no_tools": {
+    "runs": 10,
+    "correct": 0,
+    "correct_rate": 0.0,
+    "correct_ci95": [
+     -0.0,
+     0.278
+    ],
+    "mechanism": 0,
+    "mechanism_rate": 0.0,
+    "brier_score": 0.239
+   }
+  },
+  "polymer_sum": {
+   "tools": {
+    "runs": 10,
+    "correct": 10,
+    "correct_rate": 1.0,
+    "correct_ci95": [
+     0.722,
+     1.0
+    ],
+    "mechanism": 10,
+    "mechanism_rate": 1.0,
+    "brier_score": 0.003
+   },
+   "no_tools": {
+    "runs": 10,
+    "correct": 5,
+    "correct_rate": 0.5,
+    "correct_ci95": [
+     0.237,
+     0.763
+    ],
+    "mechanism": 5,
+    "mechanism_rate": 0.5,
+    "brier_score": 0.271
+   }
+  },
+  "wire_cl": {
+   "tools": {
+    "runs": 10,
+    "correct": 10,
+    "correct_rate": 1.0,
+    "correct_ci95": [
+     0.722,
+     1.0
+    ],
+    "mechanism": 10,
+    "mechanism_rate": 1.0,
+    "brier_score": 0.067
+   },
+   "no_tools": {
+    "runs": 10,
+    "correct": 5,
+    "correct_rate": 0.5,
+    "correct_ci95": [
+     0.237,
+     0.763
+    ],
+    "mechanism": 10,
+    "mechanism_rate": 1.0,
+    "brier_score": 0.31
+   }
+  },
+  "wire_si": {
+   "tools": {
+    "runs": 10,
+    "correct": 10,
+    "correct_rate": 1.0,
+    "correct_ci95": [
+     0.722,
+     1.0
+    ],
+    "mechanism": 10,
+    "mechanism_rate": 1.0,
+    "brier_score": 0.019
+   },
+   "no_tools": {
+    "runs": 10,
+    "correct": 0,
+    "correct_rate": 0.0,
+    "correct_ci95": [
+     -0.0,
+     0.278
+    ],
+    "mechanism": 10,
+    "mechanism_rate": 1.0,
+    "brier_score": 0.563
+   }
+  },
+  "wire_ta": {
+   "tools": {
+    "runs": 10,
+    "correct": 8,
+    "correct_rate": 0.8,
+    "correct_ci95": [
+     0.49,
+     0.943
+    ],
+    "mechanism": 8,
+    "mechanism_rate": 0.8,
+    "brier_score": 0.172
+   },
+   "no_tools": {
+    "runs": 10,
+    "correct": 6,
+    "correct_rate": 0.6,
+    "correct_ci95": [
+     0.313,
+     0.832
+    ],
+    "mechanism": 6,
+    "mechanism_rate": 0.6,
+    "brier_score": 0.274
+   }
+  },
+  "wire_ti": {
+   "tools": {
+    "runs": 10,
+    "correct": 9,
+    "correct_rate": 0.9,
+    "correct_ci95": [
+     0.596,
+     0.982
+    ],
+    "mechanism": 10,
+    "mechanism_rate": 1.0,
+    "brier_score": 0.063
+   },
+   "no_tools": {
+    "runs": 10,
+    "correct": 4,
+    "correct_rate": 0.4,
+    "correct_ci95": [
+     0.168,
+     0.687
+    ],
+    "mechanism": 10,
+    "mechanism_rate": 1.0,
+    "brier_score": 0.268
+   }
+  }
+ },
+ "ablations": {
+  "tools_minus_detector_response": {
+   "tasks": [
+    "polymer_sum",
+    "wire_cl",
+    "wire_si",
+    "wire_ta",
+    "wire_ti"
+   ],
+   "ablated": {
+    "runs": 30,
+    "correct": 26,
+    "correct_rate": 0.867,
+    "correct_ci95": [
+     0.703,
+     0.947
+    ],
+    "mechanism": 26,
+    "mechanism_rate": 0.867,
+    "brier_score": 0.132
+   },
+   "full_toolbox": {
+    "runs": 50,
+    "correct": 47,
+    "correct_rate": 0.94,
+    "correct_ci95": [
+     0.838,
+     0.979
+    ],
+    "mechanism": 48,
+    "mechanism_rate": 0.96,
+    "brier_score": 0.065
+   },
+   "by_task": {
+    "polymer_sum": {
+     "ablated": {
+      "runs": 6,
+      "correct": 6,
+      "correct_rate": 1.0,
+      "correct_ci95": [
+       0.61,
+       1.0
+      ],
+      "mechanism": 6,
+      "mechanism_rate": 1.0,
+      "brier_score": 0.003
+     },
+     "full_toolbox": {
+      "runs": 10,
+      "correct": 10,
+      "correct_rate": 1.0,
+      "correct_ci95": [
+       0.722,
+       1.0
+      ],
+      "mechanism": 10,
+      "mechanism_rate": 1.0,
+      "brier_score": 0.003
+     }
+    },
+    "wire_cl": {
+     "ablated": {
+      "runs": 6,
+      "correct": 6,
+      "correct_rate": 1.0,
+      "correct_ci95": [
+       0.61,
+       1.0
+      ],
+      "mechanism": 6,
+      "mechanism_rate": 1.0,
+      "brier_score": 0.07
+     },
+     "full_toolbox": {
+      "runs": 10,
+      "correct": 10,
+      "correct_rate": 1.0,
+      "correct_ci95": [
+       0.722,
+       1.0
+      ],
+      "mechanism": 10,
+      "mechanism_rate": 1.0,
+      "brier_score": 0.067
+     }
+    },
+    "wire_si": {
+     "ablated": {
+      "runs": 6,
+      "correct": 6,
+      "correct_rate": 1.0,
+      "correct_ci95": [
+       0.61,
+       1.0
+      ],
+      "mechanism": 6,
+      "mechanism_rate": 1.0,
+      "brier_score": 0.031
+     },
+     "full_toolbox": {
+      "runs": 10,
+      "correct": 10,
+      "correct_rate": 1.0,
+      "correct_ci95": [
+       0.722,
+       1.0
+      ],
+      "mechanism": 10,
+      "mechanism_rate": 1.0,
+      "brier_score": 0.019
+     }
+    },
+    "wire_ta": {
+     "ablated": {
+      "runs": 6,
+      "correct": 2,
+      "correct_rate": 0.333,
+      "correct_ci95": [
+       0.097,
+       0.7
+      ],
+      "mechanism": 2,
+      "mechanism_rate": 0.333,
+      "brier_score": 0.528
+     },
+     "full_toolbox": {
+      "runs": 10,
+      "correct": 8,
+      "correct_rate": 0.8,
+      "correct_ci95": [
+       0.49,
+       0.943
+      ],
+      "mechanism": 8,
+      "mechanism_rate": 0.8,
+      "brier_score": 0.172
+     }
+    },
+    "wire_ti": {
+     "ablated": {
+      "runs": 6,
+      "correct": 6,
+      "correct_rate": 1.0,
+      "correct_ci95": [
+       0.61,
+       1.0
+      ],
+      "mechanism": 6,
+      "mechanism_rate": 1.0,
+      "brier_score": 0.027
+     },
+     "full_toolbox": {
+      "runs": 10,
+      "correct": 9,
+      "correct_rate": 0.9,
+      "correct_ci95": [
+       0.596,
+       0.982
+      ],
+      "mechanism": 10,
+      "mechanism_rate": 1.0,
+      "brier_score": 0.063
+     }
+    }
+   }
+  },
+  "tools_minus_simulate_bse": {
+   "tasks": [
+    "polymer_k"
+   ],
+   "ablated": {
+    "runs": 10,
+    "correct": 8,
+    "correct_rate": 0.8,
+    "correct_ci95": [
+     0.49,
+     0.943
+    ],
+    "mechanism": 8,
+    "mechanism_rate": 0.8,
+    "brier_score": 0.149
+   },
+   "full_toolbox": {
+    "runs": 10,
+    "correct": 10,
+    "correct_rate": 1.0,
+    "correct_ci95": [
+     0.722,
+     1.0
+    ],
+    "mechanism": 10,
+    "mechanism_rate": 1.0,
+    "brier_score": 0.107
+   },
+   "by_task": {
+    "polymer_k": {
+     "ablated": {
+      "runs": 10,
+      "correct": 8,
+      "correct_rate": 0.8,
+      "correct_ci95": [
+       0.49,
+       0.943
+      ],
+      "mechanism": 8,
+      "mechanism_rate": 0.8,
+      "brier_score": 0.149
+     },
+     "full_toolbox": {
+      "runs": 10,
+      "correct": 10,
+      "correct_rate": 1.0,
+      "correct_ci95": [
+       0.722,
+       1.0
+      ],
+      "mechanism": 10,
+      "mechanism_rate": 1.0,
+      "brier_score": 0.107
+     }
+    }
+   }
+  }
+ }
+}

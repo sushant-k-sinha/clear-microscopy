@@ -1,0 +1,245 @@
+channel,id,polarity,area_um2,x_um,y_um,label,p_label,composition_share,relief_share
+SE,1,bright,0.4825,529.2,-265.8,missing evidence,,,
+SE,2,bright,1.267,523.2,-265.1,missing evidence,,,
+SE,3,bright,0.3891,527,-265.4,missing evidence,,,
+SE,4,bright,0.1743,537.1,-264.7,missing evidence,,,
+SE,5,bright,1.086,533.3,-264,missing evidence,,,
+SE,6,bright,8.028,524.7,-260.8,missing evidence,,,
+SE,7,bright,0.1619,541.7,-263.9,missing evidence,,,
+SE,8,bright,13.42,529.4,-259.9,missing evidence,,,
+SE,9,bright,0.5385,534.6,-263.3,missing evidence,,,
+SE,10,bright,0.6226,542.3,-262.7,missing evidence,,,
+SE,11,bright,0.2584,520.3,-262.8,missing evidence,,,
+SE,12,bright,1.606,536.8,-261.3,missing evidence,,,
+SE,13,bright,1.086,523,-260.7,relief,0.9583,0.0008958,0.7893
+SE,14,bright,1.111,541.2,-259.1,missing evidence,,,
+SE,15,bright,0.2802,543.4,-259.7,missing evidence,,,
+SE,16,bright,0.716,519.9,-258.9,unexplained,1,0.0155,0.05114
+SE,17,bright,0.3611,543.3,-258.5,missing evidence,,,
+SE,18,bright,0.9992,528.3,-256.4,relief,1,-0.1276,1.138
+SE,19,bright,1.675,523.3,-255.6,relief,1,0.01723,0.8084
+SE,20,bright,0.2553,521.8,-256.3,relief,1,0.1364,0.9392
+SE,21,bright,0.1961,521.6,-255.6,relief,0.5833,0.01454,0.4843
+SE,22,bright,0.9899,522.5,-253.4,relief,1,-0.07356,0.9455
+SE,23,bright,0.4109,540,-252.8,missing evidence,,,
+SE,24,bright,0.2397,527.5,-252.6,relief,0.875,0.06683,0.6062
+SE,25,bright,0.358,536.3,-252.4,unexplained,1,-0.03295,-0.6941
+SE,26,bright,0.4856,522,-251.3,relief,0.9583,0.06435,0.9423
+SE,27,bright,0.2739,539.5,-251.1,missing evidence,,,
+SE,28,bright,2.167,521.2,-247.6,relief,1,0.02907,1.148
+SE,29,bright,0.9837,520.3,-244.9,relief,1,0.03388,1.193
+SE,30,bright,0.2459,524.9,-243.9,relief,0.8333,-0.05471,0.9291
+SE,31,bright,0.3922,533.9,-242.6,relief,0.5833,-0.02012,0.4906
+SE,32,bright,0.1525,520.1,-238.9,missing evidence,,,
+SE,33,dark,0.6911,526.3,-265.3,missing evidence,,,
+SE,34,dark,0.4358,534.3,-265,missing evidence,,,
+SE,35,dark,0.4576,532.6,-264,missing evidence,,,
+SE,36,dark,0.33,534,-263.4,missing evidence,,,
+SE,37,dark,0.2023,532,-263.2,missing evidence,,,
+SE,38,dark,0.2179,532.5,-262.9,missing evidence,,,
+SE,39,dark,2.213,533.7,-261.9,missing evidence,,,
+SE,40,dark,0.3424,544.1,-262.5,missing evidence,,,
+SE,41,dark,16.8,527.7,-259.9,relief,1,-0.04428,1.03
+SE,42,dark,0.2521,541.7,-261.6,missing evidence,,,
+SE,43,dark,0.6506,536,-261.2,relief,0.75,0.1469,1.062
+SE,44,dark,0.2739,523.6,-261.2,unexplained,0.7083,-0.04768,0.3121
+SE,45,dark,0.4918,522.5,-259.9,relief,0.6667,-0.0205,0.5052
+SE,46,dark,0.2926,536.6,-260,unexplained,0.75,-0.06336,0.281
+SE,47,dark,0.7689,532.7,-259.3,relief,1,0.1036,0.8179
+SE,48,dark,1.121,540.8,-258.7,missing evidence,,,
+SE,49,dark,0.2895,523.4,-259,relief,1,0.03981,1.409
+SE,50,dark,0.3082,535.8,-259,relief,0.5,0.05317,0.5017
+SE,51,dark,0.1992,519.3,-258.8,unexplained,1,-0.04829,-0.6116
+SE,52,dark,0.2646,522.9,-257.4,relief,1,-0.04589,1.174
+SE,53,dark,0.2055,539.2,-257.3,missing evidence,,,
+SE,54,dark,0.551,521,-255.4,unexplained,0.625,-0.02022,0.4805
+SE,55,dark,0.5479,522.3,-255.1,relief,1,-0.06496,0.8793
+SE,56,dark,0.1588,528.7,-253.8,relief,0.9167,0.01855,0.7638
+SE,57,dark,0.1837,528.1,-253,relief,0.7917,-0.07086,0.8125
+SE,58,dark,0.6039,521.6,-251.7,relief,1,-0.02069,2.12
+SE,59,dark,0.3611,535.9,-252.7,unexplained,1,0.06978,-0.1022
+SE,60,dark,0.1992,527,-252.4,relief,1,-0.01926,0.8381
+SE,61,dark,0.1619,533.1,-251.8,unexplained,1,-0.08419,0.06964
+SE,62,dark,0.193,540.7,-251.5,missing evidence,,,
+SE,63,dark,0.2023,528.8,-250.4,relief,0.5417,-0.001571,0.5651
+SE,64,dark,0.5167,520.9,-249.4,relief,0.875,0.01299,0.7414
+SE,65,dark,0.2055,532.1,-249.6,relief,0.75,0.06736,0.6026
+SE,66,dark,0.2397,523.7,-248.6,relief,1,-0.06999,0.8006
+SE,67,dark,0.3051,528.7,-248.3,unexplained,1,0.08598,0.02683
+SE,68,dark,0.8311,520.4,-247.2,relief,1,-0.01205,1.016
+SE,69,dark,0.165,533.5,-242.5,relief,0.875,0.0352,0.7162
+SE,70,dark,0.2366,517.8,-241.7,missing evidence,,,
+SE,71,dark,0.3269,540.3,-240.6,missing evidence,,,
+BSD sum,1,bright,0.2957,527.1,-265.2,missing evidence,,,
+BSD sum,2,bright,0.3331,533.5,-264.4,missing evidence,,,
+BSD sum,3,bright,0.6537,534.9,-263,missing evidence,,,
+BSD sum,4,bright,0.607,533.5,-263.3,missing evidence,,,
+BSD sum,5,bright,0.6506,536.1,-261.9,missing evidence,,,
+BSD sum,6,bright,0.772,535.5,-260.8,relief,0.9167,0.1049,1.13
+BSD sum,7,bright,1.566,529.2,-260.9,unexplained,0.7917,0.01693,0.3314
+BSD sum,8,bright,0.4234,523.2,-260.4,unexplained,0.7917,-0.02397,0.1512
+BSD sum,9,bright,0.5292,522.7,-259.4,unexplained,0.9583,0.05391,0.2041
+BSD sum,10,bright,0.3798,527.5,-259.3,relief,0.5833,-0.0003077,0.4728
+BSD sum,11,bright,0.1712,519.6,-259.2,unexplained,1,0.4402,-6.205
+BSD sum,12,bright,0.5697,521.7,-256.4,unexplained,1,-0.1526,0.254
+BSD sum,13,bright,0.3549,521.9,-254.2,relief,0.75,0.06258,0.9772
+BSD sum,14,bright,0.3829,522.5,-252.9,unexplained,0.9167,0.1215,-0.02431
+BSD sum,15,bright,0.3237,536.4,-252.3,unexplained,1,0.1128,-1.424
+BSD sum,16,bright,0.1588,518.4,-241.3,relief,0.7083,-0.006014,0.9304
+BSD sum,17,dark,0.5883,526.4,-265.3,missing evidence,,,
+BSD sum,18,dark,0.4981,527.7,-265.2,missing evidence,,,
+BSD sum,19,dark,0.2055,542.4,-264.5,missing evidence,,,
+BSD sum,20,dark,1.015,533.6,-263.7,missing evidence,,,
+BSD sum,21,dark,0.2708,541.7,-263.5,missing evidence,,,
+BSD sum,22,dark,0.2677,543.8,-263.3,missing evidence,,,
+BSD sum,23,dark,0.1556,532.6,-263.1,missing evidence,,,
+BSD sum,24,dark,14.67,528.1,-259.7,missing evidence,,,
+BSD sum,25,dark,0.7409,541.9,-262.1,missing evidence,,,
+BSD sum,26,dark,0.3735,519.5,-262.6,missing evidence,,,
+BSD sum,27,dark,0.1992,544.3,-262.6,missing evidence,,,
+BSD sum,28,dark,0.1525,524.2,-261.8,missing evidence,,,
+BSD sum,29,dark,0.744,523.2,-261.6,unexplained,1,0.003997,-0.6493
+BSD sum,30,dark,1.046,537,-260.8,unexplained,0.6667,-0.08007,0.6249
+BSD sum,31,dark,0.1774,540.3,-260.2,missing evidence,,,
+BSD sum,32,dark,0.1743,536.9,-260.2,unexplained,1,0.0189,-1.186
+BSD sum,33,dark,0.3113,522.7,-259.9,unexplained,0.9167,0.04679,0.2192
+BSD sum,34,dark,1.36,535.4,-259.2,unexplained,1,0.01228,-0.362
+BSD sum,35,dark,0.9401,540.8,-258.9,missing evidence,,,
+BSD sum,36,dark,0.5946,519.5,-258.7,unexplained,1,0.03351,-0.0007356
+BSD sum,37,dark,0.1899,539.5,-258.2,missing evidence,,,
+BSD sum,38,dark,0.6226,539,-257.3,missing evidence,,,
+BSD sum,39,dark,0.1619,520,-256.8,relief,0.6667,0.1394,0.6044
+BSD sum,40,dark,0.7035,521.2,-255.6,unexplained,1,0.03848,0.2712
+BSD sum,41,dark,0.5043,522.5,-255.5,unexplained,0.9583,0.1097,0.1663
+BSD sum,42,dark,0.2023,529.5,-254.8,unexplained,1,-9.607e-05,0.07433
+BSD sum,43,dark,0.1556,528.8,-253.8,unexplained,1,-0.01297,0.05619
+BSD sum,44,dark,0.1743,538.8,-253.6,missing evidence,,,
+BSD sum,45,dark,0.1556,519,-253.3,unexplained,1,0.06977,0.04936
+BSD sum,46,dark,1.083,537.1,-252.9,unexplained,1,-0.0581,-0.05016
+BSD sum,47,dark,0.3237,527.1,-252.5,unexplained,0.5833,0.006313,0.4082
+BSD sum,48,dark,0.2553,533.2,-251.9,unexplained,0.5417,0.1073,0.4165
+BSD sum,49,dark,0.3051,539,-251.5,missing evidence,,,
+BSD sum,50,dark,0.4202,525.3,-251.8,unexplained,0.9167,-0.03862,0.2744
+BSD sum,51,dark,0.2272,529.1,-251.7,unexplained,0.6667,-0.01697,0.533
+BSD sum,52,dark,0.3611,532,-251.2,unexplained,1,0.122,0.02717
+BSD sum,53,dark,0.2957,517.4,-251.3,missing evidence,,,
+BSD sum,54,dark,0.2521,521.5,-251,relief,0.8333,0.1078,1.022
+BSD sum,55,dark,0.3518,523,-250.5,unexplained,1,-0.003701,-0.2142
+BSD sum,56,dark,0.2366,529,-250.5,unexplained,1,-0.059,0.2832
+BSD sum,57,dark,0.2304,539.7,-250,missing evidence,,,
+BSD sum,58,dark,0.165,538.8,-249.2,missing evidence,,,
+BSD sum,59,dark,0.1992,543.8,-248.6,missing evidence,,,
+BSD sum,60,dark,0.4638,528.8,-248.4,unexplained,1,-0.1219,-0.006707
+BSD sum,61,dark,0.5292,541.5,-247.3,missing evidence,,,
+BSD sum,62,dark,0.2272,538.2,-247.1,unexplained,0.7917,0.09344,0.2621
+BSD sum,63,dark,0.4545,521,-246,unexplained,0.9167,-0.04034,0.2562
+BSD sum,64,dark,0.2988,519.1,-246,unexplained,1,-0.02169,0.05506
+BSD sum,65,dark,0.4607,533.5,-242.8,unexplained,1,-0.05239,0.09537
+BSD sum,66,dark,0.302,517.8,-241.8,missing evidence,,,
+BSD sum,67,dark,0.4047,540.6,-240.5,missing evidence,,,
+BSD sum,68,dark,0.2459,525.5,-239.7,missing evidence,,,
+BSD x-slope,1,bright,0.8654,526.2,-265.5,missing evidence,,,
+BSD x-slope,2,bright,0.2086,522,-265.6,missing evidence,,,
+BSD x-slope,3,bright,1.482,532.3,-263.7,missing evidence,,,
+BSD x-slope,4,bright,3.437,533.6,-262.1,missing evidence,,,
+BSD x-slope,5,bright,18.69,527.3,-260.3,missing evidence,,,
+BSD x-slope,6,bright,0.6319,543.9,-262.6,missing evidence,,,
+BSD x-slope,7,bright,0.358,541.6,-261.5,missing evidence,,,
+BSD x-slope,8,bright,0.688,523.5,-261.1,relief,1,-0.008681,0.8722
+BSD x-slope,9,bright,1.077,536.2,-260.5,relief,0.8333,-0.002642,0.7417
+BSD x-slope,10,bright,0.7253,522.2,-259.9,relief,0.9583,0.0004035,0.6078
+BSD x-slope,11,bright,0.9214,532.6,-258.8,relief,1,0.03133,0.9871
+BSD x-slope,12,bright,0.8841,540.2,-258.9,missing evidence,,,
+BSD x-slope,13,bright,2.126,522.5,-256.4,relief,1,-0.01039,0.974
+BSD x-slope,14,bright,0.4202,519.1,-258.8,unexplained,0.9167,-0.005502,-0.001565
+BSD x-slope,15,bright,0.1525,539.1,-257.2,missing evidence,,,
+BSD x-slope,16,bright,1.005,520.7,-255.4,unexplained,0.875,-0.001953,0.4448
+BSD x-slope,17,bright,0.523,528.4,-254.2,relief,1,0.004624,0.6309
+BSD x-slope,18,bright,0.2428,528,-253.1,relief,0.8333,-0.009056,0.6119
+BSD x-slope,19,bright,0.5136,535.7,-252.9,unexplained,1,0.006544,0.352
+BSD x-slope,20,bright,0.3362,526.9,-252.6,relief,1,0.004392,0.6554
+BSD x-slope,21,bright,0.2708,538.5,-252.3,missing evidence,,,
+BSD x-slope,22,bright,0.1837,533,-251.9,unexplained,0.75,-0.02023,0.382
+BSD x-slope,23,bright,0.4483,532,-249.7,relief,0.875,0.005599,0.6035
+BSD x-slope,24,bright,0.3082,523.6,-248.5,relief,1,-0.01752,1.023
+BSD x-slope,25,bright,0.2055,520.8,-246.2,relief,0.5833,0.004894,0.5377
+BSD x-slope,26,bright,0.3144,533.3,-242.7,relief,0.9583,0.006142,0.6768
+BSD x-slope,27,bright,0.2615,517.6,-241.8,missing evidence,,,
+BSD x-slope,28,bright,0.2179,540.1,-240.7,missing evidence,,,
+BSD x-slope,29,bright,0.2304,525.2,-239.8,missing evidence,,,
+BSD x-slope,30,dark,0.4638,526.8,-265.3,missing evidence,,,
+BSD x-slope,31,dark,0.2459,532,-265.2,missing evidence,,,
+BSD x-slope,32,dark,0.3611,542.6,-264.6,missing evidence,,,
+BSD x-slope,33,dark,0.7471,533.2,-263.9,missing evidence,,,
+BSD x-slope,34,dark,0.4234,534.5,-263.3,missing evidence,,,
+BSD x-slope,35,dark,0.9899,542.2,-262.3,missing evidence,,,
+BSD x-slope,36,dark,13.83,529.1,-259.4,missing evidence,,,
+BSD x-slope,37,dark,0.2304,522.9,-261.2,relief,0.9583,-0.0158,0.9365
+BSD x-slope,38,dark,0.3985,536.6,-261.3,relief,0.8333,0.0104,0.9549
+BSD x-slope,39,dark,0.302,537.8,-260.7,relief,0.9167,0.06626,1.687
+BSD x-slope,40,dark,0.4514,522.9,-260.1,unexplained,0.9167,0.00725,0.3445
+BSD x-slope,41,dark,0.6008,540.6,-259.4,missing evidence,,,
+BSD x-slope,42,dark,0.6319,519.9,-258.7,unexplained,1,0.006979,-0.2295
+BSD x-slope,43,dark,0.6257,543.2,-258,missing evidence,,,
+BSD x-slope,44,dark,0.33,528.3,-255.9,unexplained,0.5417,-0.003668,0.3915
+BSD x-slope,45,dark,0.1961,521.6,-255.2,relief,0.875,-0.004052,0.6687
+BSD x-slope,46,dark,0.3455,532.1,-254.1,relief,0.6667,0.00352,0.499
+BSD x-slope,47,dark,0.2677,529.1,-253.8,unexplained,0.75,0.0007048,0.4273
+BSD x-slope,48,dark,0.5385,540,-252.9,missing evidence,,,
+BSD x-slope,49,dark,0.2646,536.6,-252.7,unexplained,1,0.002651,-0.2058
+BSD x-slope,50,dark,0.3206,527.4,-252.5,unexplained,0.7083,0.009962,0.3512
+BSD x-slope,51,dark,0.4483,525.6,-251.6,relief,0.875,0.002116,0.5216
+BSD x-slope,52,dark,0.1743,529.2,-248.3,unexplained,1,-0.00732,-0.07776
+BSD x-slope,53,dark,0.4202,542.5,-247.6,missing evidence,,,
+BSD x-slope,54,dark,0.4669,533.8,-242.7,relief,0.6667,-0.007321,0.4868
+BSD x-slope,55,dark,0.2864,540.8,-240.8,missing evidence,,,
+BSD x-slope,56,dark,0.3424,525.8,-239.7,missing evidence,,,
+BSD y-slope,1,bright,0.9899,531.1,-264.6,missing evidence,,,
+BSD y-slope,2,bright,0.9214,533.4,-263.5,missing evidence,,,
+BSD y-slope,3,bright,0.9059,538.4,-263.1,missing evidence,,,
+BSD y-slope,4,bright,1.625,532.2,-262.9,missing evidence,,,
+BSD y-slope,5,bright,0.2988,524.7,-262,missing evidence,,,
+BSD y-slope,6,bright,0.1525,523.2,-261.8,unexplained,0.9167,0.03554,0.1314
+BSD y-slope,7,bright,1.18,535.6,-261.1,relief,0.875,0.03617,0.7786
+BSD y-slope,8,bright,13.36,528.1,-258.7,relief,1,-0.05469,0.9929
+BSD y-slope,9,bright,0.2241,526.1,-261,unexplained,0.6667,-0.01238,0.5276
+BSD y-slope,10,bright,0.1899,523.7,-261,unexplained,1,-0.01403,-0.5539
+BSD y-slope,11,bright,0.3269,537.8,-260,relief,0.9167,0.09967,0.9685
+BSD y-slope,12,bright,1.118,522.1,-259.6,unexplained,1,-0.001955,0.1693
+BSD y-slope,13,bright,1.367,541.2,-258.3,missing evidence,,,
+BSD y-slope,14,bright,0.4856,519.4,-258.4,unexplained,1,-0.06704,-0.6941
+BSD y-slope,15,bright,0.9619,521.8,-254.9,relief,0.875,0.01448,0.6425
+BSD y-slope,16,bright,0.3735,529.7,-254.3,unexplained,1,0.006109,0.2174
+BSD y-slope,17,bright,1.51,536.8,-252.6,unexplained,1,-0.007235,-0.2961
+BSD y-slope,18,bright,0.2117,527.1,-252.1,unexplained,1,-0.03796,0.2505
+BSD y-slope,19,bright,0.33,534.7,-251.7,unexplained,0.9583,-0.01938,0.02848
+BSD y-slope,20,bright,0.3798,528.9,-250.2,unexplained,1,-0.007384,0.1649
+BSD y-slope,21,bright,1.202,541.6,-247,missing evidence,,,
+BSD y-slope,22,bright,0.5634,520.7,-247,unexplained,0.75,-0.03241,0.4982
+BSD y-slope,23,bright,0.3175,521,-246,relief,1,-0.0345,1.349
+BSD y-slope,24,bright,0.386,519.1,-245.5,relief,0.5833,-0.005684,0.6362
+BSD y-slope,25,bright,0.3518,523.9,-243.7,relief,0.8333,0.0246,0.9216
+BSD y-slope,26,bright,0.1588,533.6,-242.2,unexplained,0.7917,-0.02721,0.1543
+BSD y-slope,27,bright,0.2366,518,-241.5,missing evidence,,,
+BSD y-slope,28,bright,0.3922,540.3,-240.3,missing evidence,,,
+BSD y-slope,29,dark,0.6537,526.5,-265.8,missing evidence,,,
+BSD y-slope,30,dark,1.264,533.5,-264.1,missing evidence,,,
+BSD y-slope,31,dark,16.4,528,-261.2,missing evidence,,,
+BSD y-slope,32,dark,1.479,537,-261.1,missing evidence,,,
+BSD y-slope,33,dark,1.479,523.2,-260.3,unexplained,1,0.04034,0.3478
+BSD y-slope,34,dark,0.3424,521.3,-260.2,unexplained,0.75,0.03415,0.4821
+BSD y-slope,35,dark,1.88,541.3,-259,missing evidence,,,
+BSD y-slope,36,dark,0.5043,519.5,-259,unexplained,1,-0.002371,-0.1422
+BSD y-slope,37,dark,0.3922,531.1,-257.5,relief,0.7083,0.02461,0.7132
+BSD y-slope,38,dark,0.6444,525.5,-257.1,unexplained,0.75,0.07607,0.3038
+BSD y-slope,39,dark,1.628,521.8,-256,unexplained,0.875,0.03301,0.4521
+BSD y-slope,40,dark,1.647,529.5,-255.2,unexplained,1,-0.001685,0.3688
+BSD y-slope,41,dark,2.413,535.2,-252.8,unexplained,1,0.004874,0.206
+BSD y-slope,42,dark,1.183,526.2,-252.8,relief,0.9167,0.009063,0.6919
+BSD y-slope,43,dark,0.2335,525.1,-252,unexplained,0.5833,0.005513,0.4768
+BSD y-slope,44,dark,0.1681,532,-251.7,unexplained,1,-0.003888,-0.03364
+BSD y-slope,45,dark,0.386,529,-250.8,unexplained,0.5833,0.000685,0.5162
+BSD y-slope,46,dark,0.4514,528.7,-248.8,unexplained,1,0.006054,0.4379
+BSD y-slope,47,dark,0.744,520.7,-247.8,unexplained,0.7083,0.03277,0.4023
+BSD y-slope,48,dark,0.1556,519.9,-246,relief,1,0.05173,1.484
+BSD y-slope,49,dark,0.5012,518,-242.1,missing evidence,,,

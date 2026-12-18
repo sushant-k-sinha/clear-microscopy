@@ -1,0 +1,90 @@
+{
+ "description": "Single-scattering electron Monte Carlo (Joy 1995: screened Rutherford elastic scattering, Joy-Luo stopping power) of a PS film on Si and of bulk brass at 15 kV, surface tilted 3 deg, four-segment detector ring at 20-36 deg polar angle. k is the slope constant of the simulated quadrant asymmetry, k = tan(tilt) / Dx. The simulation was run once; this file holds the results the analysis uses.",
+ "beam_kv": 15.0,
+ "tilt_deg": 3.0,
+ "ring_polar_deg": [
+  20,
+  36
+ ],
+ "k_brass": 1.9695522642190306,
+ "k_brass_err": 0.13269702339477296,
+ "measured_k_ratio_polymer_over_brass": 4.361719060883407,
+ "k_ratio_by_thickness": [
+  {
+   "thickness_nm": 25.0,
+   "k": 4.801437802438937,
+   "k_err": 0.4194062902996273,
+   "k_ratio": 2.437832135590882,
+   "k_ratio_err": 0.2689287067424927
+  },
+  {
+   "thickness_nm": 50.0,
+   "k": 5.195907860891217,
+   "k_err": 0.4923671880974665,
+   "k_ratio": 2.638116263927378,
+   "k_ratio_err": 0.30673532661874375
+  },
+  {
+   "thickness_nm": 75.0,
+   "k": 5.968238758271698,
+   "k_err": 0.6511415241403804,
+   "k_ratio": 3.03025152807419,
+   "k_ratio_err": 0.3885621234120857
+  },
+  {
+   "thickness_nm": 100.0,
+   "k": 6.092651672873803,
+   "k_err": 1.4684910897641816,
+   "k_ratio": 3.0934196484954253,
+   "k_ratio_err": 0.7741779645213078
+  },
+  {
+   "thickness_nm": 150.0,
+   "k": 5.364646363673256,
+   "k_err": 0.5296208887233538,
+   "k_ratio": 2.723789797881019,
+   "k_ratio_err": 0.32555576998879493
+  },
+  {
+   "thickness_nm": 200.0,
+   "k": 5.1328288082268845,
+   "k_err": 0.4866593986210026,
+   "k_ratio": 2.606089161214597,
+   "k_ratio_err": 0.3031230946268029
+  },
+  {
+   "thickness_nm": 250.0,
+   "k": 5.634568897718425,
+   "k_err": 0.5893340458524708,
+   "k_ratio": 2.860837460412685,
+   "k_ratio_err": 0.3559287643470745
+  },
+  {
+   "thickness_nm": 300.0,
+   "k": 4.697020546308785,
+   "k_err": 0.8889633602516113,
+   "k_ratio": 2.384816403016984,
+   "k_ratio_err": 0.47909919688050395
+  },
+  {
+   "thickness_nm": 400.0,
+   "k": 3.4159238496094626,
+   "k_err": 0.33745796477612944,
+   "k_ratio": 1.7343656787721493,
+   "k_ratio_err": 0.2073904071263923
+  }
+ ],
+ "peak_thickness_nm": 100.0,
+ "peak_k_ratio": 3.0934196484954253,
+ "consistent_thickness_nm": [
+  100.0
+ ],
+ "darkening_per_100nm": {
+  "predicted_at_inferred_thickness": -0.050187810038865695,
+  "range_over_thickness": [
+   -0.08303558239316666,
+   -0.04562484398469202
+  ],
+  "measured_polymer": -0.08267755298602085
+ }
+}

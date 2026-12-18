@@ -1,0 +1,684 @@
+{
+ "brass": [
+  {
+   "pair": "brass: SE vs BSD sum (control)",
+   "fixed": "SE",
+   "moving": "BSD sum",
+   "offset_um": [
+    0.03001,
+    -0.01
+   ],
+   "cov_um2": [
+    [
+     0.00034,
+     0.0
+    ],
+    [
+     0.0,
+     0.00034
+    ]
+   ],
+   "sigma_um": [
+    0.01857,
+    0.01856
+   ],
+   "ncc_registered": 0.55092,
+   "ncc_nominal": 0.51163,
+   "trust": "high",
+   "similarity": {
+    "t_um": [
+     0.05344,
+     0.01123
+    ],
+    "scale": 0.99997,
+    "rot_deg": 0.0637,
+    "pivot_um": [
+     530.73005,
+     -252.5
+    ],
+    "cov": [
+     [
+      0.00041,
+      0.0,
+      0.0,
+      -2e-05
+     ],
+     [
+      0.0,
+      0.00041,
+      0.0,
+      0.0
+     ],
+     [
+      0.0,
+      0.0,
+      0.0,
+      -0.0
+     ],
+     [
+      -2e-05,
+      0.0,
+      -0.0,
+      0.00302
+     ]
+    ],
+    "preferred": false
+   },
+   "transform": {
+    "shift_um": [
+     0.03001,
+     -0.01
+    ],
+    "scale": 1.0,
+    "rot_deg": 0.0,
+    "center": null
+   }
+  },
+  {
+   "pair": "brass: AFM height -> BSD height",
+   "fixed": "BSD SFS height",
+   "moving": "AFM height",
+   "offset_um": [
+    -10.77409,
+    6.30189
+   ],
+   "cov_um2": [
+    [
+     0.00485,
+     -0.00036
+    ],
+    [
+     -0.00036,
+     0.00321
+    ]
+   ],
+   "sigma_um": [
+    0.06962,
+    0.05664
+   ],
+   "ncc_registered": 0.74958,
+   "ncc_nominal": -0.02587,
+   "trust": "high",
+   "similarity": {
+    "t_um": [
+     -10.41729,
+     6.29222
+    ],
+    "scale": 0.9774,
+    "rot_deg": -1.47603,
+    "pivot_um": [
+     522.57743,
+     -253.17043
+    ],
+    "cov": [
+     [
+      0.00312,
+      -8e-05,
+      -0.0001,
+      -0.00689
+     ],
+     [
+      -8e-05,
+      0.00156,
+      1e-05,
+      -0.00024
+     ],
+     [
+      -0.0001,
+      1e-05,
+      3e-05,
+      0.00039
+     ],
+     [
+      -0.00689,
+      -0.00024,
+      0.00039,
+      0.10123
+     ]
+    ],
+    "preferred": true
+   },
+   "transform": {
+    "shift_um": [
+     -10.41729,
+     6.29222
+    ],
+    "scale": 0.9774,
+    "rot_deg": -1.47603,
+    "center": [
+     522.57743,
+     -253.17043
+    ]
+   }
+  },
+  {
+   "pair": "brass: EDS counts -> BSD height",
+   "fixed": "BSD SFS height",
+   "moving": "EDS total counts",
+   "offset_um": [
+    -4.5862,
+    -2.16214
+   ],
+   "cov_um2": [
+    [
+     0.09625,
+     -0.05252
+    ],
+    [
+     -0.05252,
+     0.09988
+    ]
+   ],
+   "sigma_um": [
+    0.31023,
+    0.31604
+   ],
+   "ncc_registered": 0.77462,
+   "ncc_nominal": -0.0854,
+   "trust": "medium",
+   "similarity": null,
+   "transform": {
+    "shift_um": [
+     -4.5862,
+     -2.16214
+    ],
+    "scale": 1.0,
+    "rot_deg": 0.0,
+    "center": null
+   }
+  }
+ ],
+ "polymer": [
+  {
+   "pair": "polymer: SE 7.5 kV vs BSD composition (control)",
+   "fixed": "BSD composition",
+   "moving": "SE 7.5 kV",
+   "offset_um": [
+    0.48999,
+    -0.13283
+   ],
+   "cov_um2": [
+    [
+     0.00051,
+     0.0
+    ],
+    [
+     0.0,
+     0.00185
+    ]
+   ],
+   "sigma_um": [
+    0.02262,
+    0.043
+   ],
+   "ncc_registered": 0.55333,
+   "ncc_nominal": -0.04639,
+   "trust": "high",
+   "similarity": {
+    "t_um": [
+     0.48261,
+     -0.14166
+    ],
+    "scale": 0.99986,
+    "rot_deg": -0.17052,
+    "pivot_um": [
+     -514.86999,
+     -58.85002
+    ],
+    "cov": [
+     [
+      0.00101,
+      2e-05,
+      0.0,
+      0.0
+     ],
+     [
+      2e-05,
+      0.00104,
+      0.0,
+      0.0
+     ],
+     [
+      0.0,
+      0.0,
+      0.0,
+      -0.0
+     ],
+     [
+      0.0,
+      0.0,
+      -0.0,
+      0.0091
+     ]
+    ],
+    "preferred": false
+   },
+   "transform": {
+    "shift_um": [
+     0.48999,
+     -0.13283
+    ],
+    "scale": 1.0,
+    "rot_deg": 0.0,
+    "center": null
+   }
+  },
+  {
+   "pair": "polymer: FIRE stiffness -> BSD composition",
+   "fixed": "BSD composition",
+   "moving": "FIRE log-stiffness",
+   "offset_um": [
+    -2.8996,
+    4.00832
+   ],
+   "cov_um2": [
+    [
+     0.00145,
+     2e-05
+    ],
+    [
+     2e-05,
+     0.0028
+    ]
+   ],
+   "sigma_um": [
+    0.03809,
+    0.0529
+   ],
+   "ncc_registered": 0.5903,
+   "ncc_nominal": 0.02033,
+   "trust": "high",
+   "similarity": {
+    "t_um": [
+     -2.87745,
+     3.93447
+    ],
+    "scale": 0.98371,
+    "rot_deg": 0.57209,
+    "pivot_um": [
+     -511.80549,
+     -62.78409
+    ],
+    "cov": [
+     [
+      0.00206,
+      -1e-05,
+      -1e-05,
+      -0.00026
+     ],
+     [
+      -1e-05,
+      0.00196,
+      0.0,
+      -9e-05
+     ],
+     [
+      -1e-05,
+      0.0,
+      2e-05,
+      2e-05
+     ],
+     [
+      -0.00026,
+      -9e-05,
+      2e-05,
+      0.0776
+     ]
+    ],
+    "preferred": true
+   },
+   "transform": {
+    "shift_um": [
+     -2.87745,
+     3.93447
+    ],
+    "scale": 0.98371,
+    "rot_deg": 0.57209,
+    "center": [
+     -511.80549,
+     -62.78409
+    ]
+   }
+  },
+  {
+   "pair": "polymer: AFM topography -> FIRE topography",
+   "fixed": "FIRE topography",
+   "moving": "AFM topography",
+   "offset_um": [
+    0.175,
+    -0.02554
+   ],
+   "cov_um2": [
+    [
+     0.00103,
+     0.0
+    ],
+    [
+     0.0,
+     0.00059
+    ]
+   ],
+   "sigma_um": [
+    0.03213,
+    0.02421
+   ],
+   "ncc_registered": 0.6967,
+   "ncc_nominal": 0.56247,
+   "trust": "high",
+   "similarity": {
+    "t_um": [
+     0.18967,
+     -0.02419
+    ],
+    "scale": 1.00006,
+    "rot_deg": -0.29216,
+    "pivot_um": [
+     -513.81076,
+     -58.80354
+    ],
+    "cov": [
+     [
+      0.00072,
+      -0.0,
+      -0.0,
+      -5e-05
+     ],
+     [
+      -0.0,
+      0.00071,
+      0.0,
+      -0.00013
+     ],
+     [
+      -0.0,
+      0.0,
+      1e-05,
+      -0.0
+     ],
+     [
+      -5e-05,
+      -0.00013,
+      -0.0,
+      0.02417
+     ]
+    ],
+    "preferred": false
+   },
+   "transform": {
+    "shift_um": [
+     0.175,
+     -0.02554
+    ],
+    "scale": 1.0,
+    "rot_deg": 0.0,
+    "center": null
+   }
+  },
+  {
+   "pair": "polymer: broad AFM -> broad BSD height",
+   "fixed": "broad BSD height",
+   "moving": "broad AFM topography",
+   "offset_um": [
+    -1.72155,
+    0.44794
+   ],
+   "cov_um2": [
+    [
+     0.10049,
+     -0.01698
+    ],
+    [
+     -0.01698,
+     0.09558
+    ]
+   ],
+   "sigma_um": [
+    0.317,
+    0.30916
+   ],
+   "ncc_registered": 0.69222,
+   "ncc_nominal": 0.50664,
+   "trust": "medium",
+   "similarity": {
+    "t_um": [
+     -1.79754,
+     0.52864
+    ],
+    "scale": 0.9948,
+    "rot_deg": 0.00068,
+    "pivot_um": [
+     -693.97768,
+     58.3358
+    ],
+    "cov": [
+     [
+      0.02711,
+      -0.0003,
+      0.0,
+      -3e-05
+     ],
+     [
+      -0.0003,
+      0.02926,
+      -0.0,
+      -3e-05
+     ],
+     [
+      0.0,
+      -0.0,
+      0.00037,
+      0.0
+     ],
+     [
+      -3e-05,
+      -3e-05,
+      0.0,
+      1.2203
+     ]
+    ],
+    "preferred": false
+   },
+   "transform": {
+    "shift_um": [
+     -1.72155,
+     0.44794
+    ],
+    "scale": 1.0,
+    "rot_deg": 0.0,
+    "center": null
+   }
+  }
+ ],
+ "wire": [
+  {
+   "pair": "wire: AFM 20 um -> SE 60 um",
+   "fixed": "SE 60 um",
+   "moving": "AFM 20 um",
+   "offset_um": [
+    5.26331,
+    18.68701
+   ],
+   "cov_um2": [
+    [
+     0.00389,
+     4e-05
+    ],
+    [
+     4e-05,
+     0.00571
+    ]
+   ],
+   "sigma_um": [
+    0.06237,
+    0.07555
+   ],
+   "ncc_registered": 0.33282,
+   "ncc_nominal": -0.02251,
+   "trust": "medium",
+   "similarity": {
+    "t_um": [
+     5.04131,
+     18.82722
+    ],
+    "scale": 0.99956,
+    "rot_deg": 2.6193,
+    "pivot_um": [
+     -5.86532,
+     -38.52723
+    ],
+    "cov": [
+     [
+      0.00101,
+      -0.0,
+      -0.0,
+      -1e-05
+     ],
+     [
+      -0.0,
+      0.00101,
+      0.0,
+      1e-05
+     ],
+     [
+      -0.0,
+      0.0,
+      1e-05,
+      -0.0
+     ],
+     [
+      -1e-05,
+      1e-05,
+      -0.0,
+      0.02589
+     ]
+    ],
+    "preferred": true
+   },
+   "transform": {
+    "shift_um": [
+     5.04131,
+     18.82722
+    ],
+    "scale": 0.99956,
+    "rot_deg": 2.6193,
+    "center": [
+     -5.86532,
+     -38.52723
+    ]
+   }
+  },
+  {
+   "pair": "wire: EDS Nb 60 um -> SE 60 um",
+   "fixed": "SE 60 um",
+   "moving": "EDS Nb 60 um",
+   "offset_um": [
+    -1.375,
+    -0.67668
+   ],
+   "cov_um2": [
+    [
+     0.00438,
+     0.0
+    ],
+    [
+     0.0,
+     0.00575
+    ]
+   ],
+   "sigma_um": [
+    0.0662,
+    0.07584
+   ],
+   "ncc_registered": 0.87485,
+   "ncc_nominal": 0.11711,
+   "trust": "high",
+   "similarity": {
+    "t_um": [
+     -1.38431,
+     -0.70948
+    ],
+    "scale": 0.99431,
+    "rot_deg": 0.25954,
+    "pivot_um": [
+     -4.15141,
+     -36.4859
+    ],
+    "cov": [
+     [
+      0.00299,
+      -0.0,
+      -0.0,
+      -1e-05
+     ],
+     [
+      -0.0,
+      0.00297,
+      0.0,
+      -1e-05
+     ],
+     [
+      -0.0,
+      0.0,
+      0.0,
+      -0.0
+     ],
+     [
+      -1e-05,
+      -1e-05,
+      -0.0,
+      0.01333
+     ]
+    ],
+    "preferred": true
+   },
+   "transform": {
+    "shift_um": [
+     -1.38431,
+     -0.70948
+    ],
+    "scale": 0.99431,
+    "rot_deg": 0.25954,
+    "center": [
+     -4.15141,
+     -36.4859
+    ]
+   }
+  },
+  {
+   "pair": "wire: 'AFM 60 um' (as labelled) -> SE 60 um",
+   "fixed": "SE 60 um",
+   "moving": "AFM 'labelled 60 um'",
+   "offset_um": [
+    5.44286,
+    6.32998
+   ],
+   "cov_um2": [
+    [
+     0.06491,
+     -0.00538
+    ],
+    [
+     -0.00538,
+     0.03892
+    ]
+   ],
+   "sigma_um": [
+    0.25477,
+    0.19729
+   ],
+   "ncc_registered": 0.03755,
+   "ncc_nominal": -0.00089,
+   "trust": "low",
+   "similarity": null,
+   "transform": {
+    "shift_um": [
+     5.44286,
+     6.32998
+    ],
+    "scale": 1.0,
+    "rot_deg": 0.0,
+    "center": null
+   }
+  }
+ ]
+}

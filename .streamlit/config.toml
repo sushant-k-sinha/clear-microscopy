@@ -1,0 +1,52 @@
+[server]
+enableStaticServing = true
+
+[browser]
+gatherUsageStats = false
+
+[client]
+toolbarMode = "minimal"
+
+[theme]
+base = "light"
+primaryColor = "#1f4e9c"
+backgroundColor = "#FCFBF8"
+secondaryBackgroundColor = "#F2EFE8"
+textColor = "#1F2430"
+linkColor = "#1f4e9c"
+linkUnderline = false
+borderColor = "#DDD8CE"
+showWidgetBorder = true
+showSidebarBorder = true
+baseRadius = "0.25rem"
+buttonRadius = "0.25rem"
+baseFontSize = 15
+font = "sans-serif"
+headingFont = "STIX Two Text, serif"
+headingFontWeights = [600, 600, 600, 600, 600, 600]
+codeFont = "monospace"
+blueColor = "#1f4e9c"
+redColor = "#9B3B2E"
+greenColor = "#4F7A52"
+orangeColor = "#8A6A1F"
+violetColor = "#7A5677"
+grayColor = "#5A6270"
+chartCategoricalColors = ["#1f4e9c", "#b2182b", "#000000", "#9a9a9a"]
+
+[[theme.fontFaces]]
+family = "STIX Two Text"
+url = "app/static/fonts/STIXTwoText.ttf"
+weight = "400 700"
+style = "normal"
+
+[[theme.fontFaces]]
+family = "STIX Two Text"
+url = "app/static/fonts/STIXTwoText-Italic.ttf"
+weight = "400 700"
+style = "italic"
+
+
+[theme.sidebar]
+backgroundColor = "#F2EFE8"
+secondaryBackgroundColor = "#FCFBF8"
+borderColor = "#DDD8CE"
